@@ -2,6 +2,38 @@ CHANGELOG
 =========
 
 
+2.0.6 (XXXX-XX-XX)
+------------------
+
+**Added support for new extensions**:
+
+* [`ernestdefoe/maintenance`](https://github.com/ernestdefoe/maintenance) (60% complete)
+* [`forumaker/steam-oauth`](https://github.com/forumaker/Steam-Oauth) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`datlechin/flarum-birthdays`](https://github.com/datlechin/flarum-birthdays) (17 added, 2 changed, 62% complete)
+* [`ernestdefoe/theme-toggle`](https://github.com/ernestdefoe/theme-toggle) (5 added, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (6 added, 100% complete)
+* [`fof/ban-ips`](https://github.com/FriendsOfFlarum/ban-ips) (6 added, 100% complete)
+* [`fof/categories`](https://github.com/FriendsOfFlarum/categories) (6 added, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (31 added, 64% complete)
+* [`fof/filter`](https://github.com/FriendsOfFlarum/filter) (1 changed, 100% complete)
+* [`fof/github-sponsors`](https://github.com/FriendsOfFlarum/github-sponsors) (3 added, 23% complete)
+* [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (21 added, 62% complete)
+* [`fof/links`](https://github.com/FriendsOfFlarum/links) (6 added, 4 changed, 54% complete)
+* [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (47 added, 93% complete)
+* [`fof/sentry`](https://github.com/FriendsOfFlarum/sentry) (2 added, 24% complete)
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (11 added, 1 changed, 85% complete)
+* [`fof/user-bio`](https://github.com/FriendsOfFlarum/user-bio) (1 changed, 100% complete)
+* [`forumaker/vk-oauth`](https://github.com/forumaker/VK-Oauth) (5 added, 100% complete)
+* [`rysstad/blocked-usernames`](https://github.com/Pawlemann/flarum-blocked-usernames) (1 added, 33% complete)
+
+
+All changes: [2.0.5...2.0.6](https://github.com/flarum-lang/estonian/compare/2.0.5...2.0.6).
+
+
 2.0.5 (2026-12-01)
 ------------------
 
