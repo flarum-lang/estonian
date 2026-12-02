@@ -3,6 +3,18 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 fof-oauth:
+  admin:
+    settings:
+      providers:
+        vk:
+          client_id_label: 'Kliendi ID'
+          client_secret_label: 'Salajane võti'
+          description: 'Loo rakendus saidil https://id.vk.ru/about/business/'
+  forum:
+    log_in:
+      with_vk_button: 'Logi sisse VK-ga'
+    providers:
+      vk: VK
   lib:
     providers:
       vk: VK

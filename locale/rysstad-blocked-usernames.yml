@@ -5,3 +5,4 @@
 rysstad-blocked-usernames:
   admin:
     blocked_usernames_label: 'Blokeeritud kasutajanimed'
+    message_label: Veateade

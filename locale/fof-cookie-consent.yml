@@ -5,10 +5,51 @@
 fof-cookie-consent:
   admin:
     settings:
+      appearance_title: Välimus
       backgroundColor: Taust
       buttonBackgroundColor: Taust
       buttonTextColor: Tekst
       configuration_title: 'Seadistamise valikud'
+      layout: Paigutus
+      layouts:
+        bar: Riba
+        bar_inline: 'Riba (teksti sees)'
+        box: Kast
+        box_inline: 'Kast (teksti sees)'
+        box_wide: 'Kast (lai)'
+        cloud: Pilv
+        cloud_inline: 'Pilv (teksti sees)'
       learnMoreLinkUrl: Link
+      position: Asukoht
+      positions:
+        bottom_center: 'All keskel'
+        bottom_left: 'All vasakul'
+        bottom_right: 'All paremal'
+        middle_center: Keskel
+        middle_left: 'Keskel vasakul'
+        middle_right: 'Keskel paremal'
+        top_center: 'Üleval keskel'
+        top_left: 'Üleval vasakul'
+        top_right: 'Üleval paremal'
       textColor: Tekst
+      theme_dismiss_title: 'Nuppude värvid'
       theme_popup_title: 'Hüpikakna värvid'
+  forum:
+    banner:
+      accept: Nõus
+      decline: Keeldu
+      learn_more: 'Loe lisa'
+      preferences: 'Halda eelistusi'
+    categories:
+      analytics:
+        title: Analüütika
+      marketing:
+        title: Turundus
+      necessary:
+        title: 'Rangelt vajalik'
+    preferences:
+      cookie_table:
+        description: Eesmärk
+        name: Küpsised
+      save: 'Salvesta eelistused'
+      title: 'Küpsise eelistused'

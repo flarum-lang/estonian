@@ -4,6 +4,9 @@
 
 fof-sentry:
   admin:
+    sections:
+      general: 'Üldised seaded'
+      user_context: 'Kasutaja kontekst'
     sentry_settings: 'Sentry seaded'
     settings:
       dsn_backend_label: 'Sentry DSN (ainult admin)'

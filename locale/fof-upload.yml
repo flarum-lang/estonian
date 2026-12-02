@@ -45,7 +45,7 @@ fof-upload:
         key: 'Ligipääsuvõtme ID'
         provider: Teenusepakkuja
         region: Regioon
-        secret: Salasõna
+        secret: 'Salajane ligipääsu võti'
         title: 'S3 salvestusruum'
         use_path_style_endpoint: 'Kasuta asukoha-stiilis linke'
       client_extension:
@@ -84,14 +84,20 @@ fof-upload:
       preferences:
         max_file_size: 'Maksimaalne failisuurus'
         mime_add_custom: 'Kohandatud muster…'
+        mime_add_prompt: 'Lisa faililiigid…'
+        mime_add_subtype: 'Lisa failiforming'
+        mime_add_subtype_placeholder: 'nt. webp'
         mime_column_display: 'Näidatakse kui'
         mime_column_display_help: 'Kuidas seda postituses näidatakse. Eelvaatena, allalaadimise nupuna jne.'
         mime_column_pattern: Failitüüp
+        mime_edit_pattern: 'Muuda mustrit'
+        mime_remove_subtype: 'Eemalda {subtype}'
         mime_type_add: 'Lisa see failitüüp'
         mime_type_permission_placeholder: 'Valikuline, nt. pildid'
         mime_type_regex_placeholder: 'nt. ^pilt/(jpeg|png|gif)$'
         mime_type_remove: 'Eemalda see failitüüp'
         mime_types: Failitüübid
+        mime_use_simple: 'Kasuta lihtsat redaktorit'
         php_ini_values: 'Sinu <code>php.ini</code> väärtused on <code>post_max_size={post}</code> ja <code>upload_max_filesize={upload}</code>. Veendu, et siin määratud suurused oleksid väiksemad, kui need suurused või siis kohanda neid seadeid vastavalt oma vajadustele. Kui kasutad <code>Nginx</code>-i, siis veendu, et seade <code>client_max_body_size</code> suurus oleks sinu maksimaalse suurusega kooskõlas ja sinu vajadustele vastav.'
         title: 'Üldised eelistused'
       qiniu:
@@ -127,6 +133,7 @@ fof-upload:
       delete_own_uploads_label: 'Omaenda üleslaadimiste kustutamine'
       delete_uploads_of_others_label: 'Peida ja kustuta kasutajate üleslaadimised'
       download_label: 'Laadi failid alla'
+      upload_mime_label: 'Laadi üles {label}'
       upload_shared_label: 'Jagatud failide üleslaadimine, peitmine ja kustutamine'
       view_user_uploads_label: 'Kasutaja üleslaadimiste vaatamine'
     shared-uploads:
@@ -139,6 +146,8 @@ fof-upload:
       advanced: Lisavalikud
       files: Failid
       images: Pildid
+      storage: Säilituskoht
+      unsaved_changes: 'Sellel vahekaardil on salvestama muudatusi'
       unsaved_hint: 'Mõned muudatused on salvestamata.'
     templates:
       bbcode-image: 'BB-koodi pildi mall'
@@ -186,6 +195,8 @@ fof-upload:
       user_uploads: 'Kasutaja üleslaadimised'
     display_name:
       insert: Sisesta
+      title: 'Anna sellele allalaadimisele nimi'
+      title_plural: 'Anna neile allalaadimistele nimed'
       use_file_name: 'Kasuta failinimesid'
     media_manager: Failihaldur
     states:

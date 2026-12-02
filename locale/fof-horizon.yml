@@ -5,6 +5,7 @@
 fof-horizon:
   admin:
     settings:
+      supervisor_title: 'Töötaja seaded'
       trim_completed: 'Kärbi lõpetatud tööd'
       trim_completed_help: "Seda tabelit kasutatakse Horizon töölaual lõpetatud tööde näitamiseks.\n"
       trim_failed: 'Kärbi ebaõnnestunud töid'
@@ -22,12 +23,16 @@ fof-horizon:
     stats:
       auto_refresh: 'Automaatne värskendamine'
       data:
+        failed-jobs: 'Ebaõnnestunud tööd'
         failed-last-seconds: 'Ebaõnnestunud tööd viimase sekundi jooksul'
         jobs-past-hour: 'Töid viimase tunni jooksul'
         jobs-per-minute: 'Töid minutis'
         max-runtime: 'Maks. käivitusaeg'
         max-throughput: 'Maks. läbilaskevõime'
+        max-wait: 'Maksimaalne ootamine'
         max-wait-time: 'Maks. ootamise aeg'
+        pending-jobs: 'Ootel tööd'
+        recent-jobs: Tööd
         redis-blocked-clients: 'Blokeeritud kliente'
         redis-connected-clients: 'Ühendatud kliente'
         redis-max-memory: 'Redis maks. mälu'
@@ -36,11 +41,32 @@ fof-horizon:
         redis-ops-per-sec: 'Toimingud sekundis'
         redis-peak-memory: 'Redis mälu kõrgeim kasutus'
         redis-used-memory: 'Kasutatud Redis mälu'
+        slowest-queue: 'Aeglaseimad järjekorrad'
         status:
           inactive: Mitteaktiivne
           label: Staatus
           running: Käimas
         total-processes: 'Protsesse kokku'
+      error:
+        title: 'Ühenduse viga'
       full_dashboard: 'Horizon töölaud'
       heading: 'Järjekorra ülevaade'
+      health:
+        critical: Kriitiline
+        excellent: Suurepärane
+        good: Hea
+        poor: Vilets
+        tooltip_heading: 'Tervis: {score}/100'
+      horizon_max_wait_none: Pole
+      period:
+        day: 'viimane päev'
+        hour: 'viimane tund'
+      queue_heading: Järjekord
       refresh: Värskenda
+      status:
+        inactive: Mitteaktiivne
+        paused: Peatatud
+        running: Käimas
+      tile:
+        max_wait: 'Maks. ootamine'
+        status: Staatus

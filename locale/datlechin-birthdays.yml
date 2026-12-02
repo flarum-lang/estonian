@@ -6,22 +6,31 @@ datlechin-birthdays:
   admin:
     permissions:
       edit_own_birthday_label: 'Muuda oma sünnipäeva'
-      view_birthday_label: 'Vaata sünnipäeva'
+      view_birthday_label: 'Vaata sünnipäevasid'
     settings:
       date_format_help: 'Kasuta <a>dayjs</a> kuupäeva vormingut. Vaikimisi vormingu kasutamiseks jäta lahter tühjaks.'
       date_format_label: 'Kuupäeva vorming'
       date_none_year_label: 'Kuupäeva vorming ilma aastata'
-      min_age_help: 'Minimaalne vanud registreerimiseks'
+      min_age_help: 'Minimaalne vanus registreerimiseks'
       min_age_label: 'Minimaalne vanus'
       required_help: 'Selle valiku töötamiseks peab valik ''Luba liitumisel sünnipäeva määramine'' olema sisse lülitatud'
       required_label: 'Nõua sünnipäeva sisestamine'
       set_on_registration_label: 'Luba liitumisel sünnipäeva määramine'
+      sign_up_options:
+        optional: 'Küsi, valikuline'
+        required: 'Küsi, kohustuslik'
+    users:
+      birthday_column: '=> datlechin-birthdays.lib.birthday_label'
+      no_birthday: Määramata
   api:
     invalid_age_message: 'Sinu vanus peab olema vähemalt {minAge} aastat.'
     invalid_dob_message: 'Vigane sünnipäev'
   forum:
+    badge:
+      birthday_tooltip: 'Täna on sünnipäev'
     change_birthday:
       submit_button: '=> core.ref.save_changes'
+      title: '=> datlechin-birthdays.forum.settings.change_birthday_button'
     change_dob:
       date_of_birth_text: Sünnipäev
       submit_button: 'Salvesta muudatused'
@@ -29,12 +38,19 @@ datlechin-birthdays:
     edit_user:
       dob_heading: '=> datlechin-birthdays.ref.date_of_birth'
     nav:
+      birthdays_link: '=> datlechin-birthdays.forum.page.title'
       nav_item: 'Tänased sünnipäevad'
     page:
       discussion_count: '{count, plural, one {Vestlus: #} other {Vestlusi: #}}'
+      empty_text: 'Järgmisel nädalal sünnipäevi pole.'
       load_more_button: '=> core.ref.load_more'
       post_count: '{count, plural, one {Postitus: #} other {Postitusi: #}}'
+      title: Sünnipäevad
+      today_heading: Täna
+      tomorrow_heading: Homme
     settings:
+      add_birthday_button: 'Lisa sünnipäev'
+      change_birthday_button: 'Muuda sünnipäeva'
       change_dob_label: 'Muuda sündimise kuupäeva'
       dob_heading: '=> datlechin-birthdays.ref.date_of_birth'
       show_dob_date_label: 'Näita sündimise päeva ja kuud'
@@ -43,5 +59,12 @@ datlechin-birthdays:
     user:
       age_text: 'Vanus: {age}'
       birthday_text: 'Sünnipäev: {date}'
+    user_card:
+      age_text: 'Vanus {age}'
+      birthday_text: 'Sünnipäev {date}'
+  lib:
+    birthday_label: Sünnipäev
+    datetime_formats:
+      birthdayWithYear: LL
   ref:
     date_of_birth: Sünnipäev

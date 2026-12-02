@@ -12,3 +12,7 @@ fof-github-sponsors:
       api_token_label: 'API kontrollkood'
       group_label: 'Grupp, millesse määrata'
       login_label: 'Logi sisse'
+      onetime_group_none: Pole
+    status:
+      heading: 'Sünkroonimise staatus'
+      test_button: 'Testi ühendust'

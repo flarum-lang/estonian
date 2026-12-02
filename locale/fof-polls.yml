@@ -2,6 +2,20 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-polls/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      poll:
+        created: 'Loodi küsitlus {title}'
+        deleted: 'Kustutati küsitlus {title}'
+        published: 'Avaldati küsitlus {title}'
+        unpublished: 'Peideti küsitlus {title}'
+        updated: 'Uuendati küsitlust {title}'
+        voted: 'Küsitlusele {title} vastati'
+      poll_group:
+        created: 'Loodi küsitluste grupp {name}'
+        deleted: 'Kustutati küsitluste grupp {name}'
+        updated: 'Uuendati küsitluste grupp {name}'
 fof-polls:
   admin:
     permissions:
@@ -18,6 +32,9 @@ fof-polls:
       view_results_without_voting: 'Vaata tulemusi ilma hääletamata'
       vote: 'Vasta küsitlusele'
     settings:
+      discussion_polls:
+        heading: 'Vestluse küsitlused'
+      enable_discussion_polls: 'Lülita küsitluste kasutamine sisse'
       enable_global_polls: 'Lülita sisse üldiste küsitluste kasutamine'
       enable_global_polls_help: 'Üldised küsitlused pole seotud ühegi konkreetse postitusega ja neid võib näha eraldi küsitluste leheküljelt.'
       enabled_poll_groups: 'Lülita vestluste grupid sisse'
@@ -38,10 +55,20 @@ fof-polls:
     compose:
       add_title: 'Lisa küsitlus'
       continue_editing: 'Jätka muutmist'
+      draft_saved: 'Mustand on salvestatud'
       edit_title: 'Muuda küsitlust'
       polls_manager: 'Küsitluste haldamine'
       polls_preview: 'Vaata küsitlust'
+      publish: Avalda
+      save_as_draft: 'Salvesta mustandina'
+      schedule: Ajasta
+      schedule_datetime_label: Avaldatud
+      schedule_publication: 'Ajastatud avaldamine'
+      schedule_publication_edit: 'Muuda ajastatud avaldamist'
+      schedule_submit: Ajastata
+      submit: OK
       success: 'Küsitlus on salvestatud.'
+      update_draft: 'Uuenda mustandit'
     composer_discussion:
       add_poll: '=> fof-polls.forum.moderation.add'
       edit_poll: '=> fof-polls.forum.moderation.edit'
@@ -53,6 +80,7 @@ fof-polls:
       add_title: 'Lisa küsitlus'
       allow_change_vote_label: 'Luba kasutajatel oma vastust muuta'
       allow_multiple_votes_label: 'Luba inimestel valida mitu valikuvarianti'
+      date_clear: 'Eemalda lõpu kuupäev'
       date_placeholder: 'Küsitluse lõpu kuupäev (valikuline)'
       delete: Kustuta
       edit_title: 'Muuda küsitlust'
@@ -78,11 +106,13 @@ fof-polls:
         label: 'Küsitluse vastuse pilt'
       public_poll_label: 'Luba inimestel näha, kes vastasid'
       question_placeholder: Küsimus
+      settings_label: Vastamine
       submit: Saada
       subtitle_placeholder: 'Alampealkiri/Kirjeldus (valikuline)'
       tooltip:
         options:
           add-button: 'Lisa vastus'
+          remove-button: 'Eemalda vastus'
     moderation:
       add: 'Lisa küsitlus'
       delete: 'Eemalda küsitlus'
@@ -96,15 +126,27 @@ fof-polls:
     poll:
       cannot_change_vote: 'Sa ei saa oma vastust pärast vastamist enam muuta.'
       cannot_start_poll_button: 'Küsitluse käivitamine ebaõnnestus'
+      draft_label: Mustand
+      scheduled_label: 'Ajastatud {date}'
       start_poll_button: 'Alusta üldist küsitlust'
       submit_button: Vasta
       total_votes: 'Anti {count, plural, one {# hääl} other {# häält}}'
     poll_controls:
+      cancel_schedule_label: 'Tühista ajastatud avaldamine'
+      cancel_schedule_success: 'Ajastatud avaldamine tühistati.'
       delete_confirmation: 'Oled sa kindel, et soovid seda küsitlust kustutada?'
       delete_error_message: 'Küsitluse kustutamisel läks midagi valesti.'
       delete_label: Kustuta
       delete_success_message: 'Küsitlus on kustutatud.'
       edit_label: Muuda
+      edit_schedule_publish_label: 'Muuda ajastatud avaldamist'
+      publish_label: 'Avalda kohe'
+      publish_success: 'Küsitlus on avaldatud.'
+      schedule_publish_label: 'Ajasta avaldamine'
+      unpublish_confirmation: 'Kas teha see küsitlus tagasi mustandiks? See pole seejärel enam nähtav.'
+      unpublish_error_has_votes: 'Ei saa peita. Küsitlusele on juba vastatud. Alternatiivina võid selle hoopis kustutada.'
+      unpublish_label: 'Mine tagasi mustandisse'
+      unpublish_success: 'Küsitlus tehti mustandiks.'
       view_label: Vaata
     poll_ended: 'Küsitlus on lõppenud.'
     poll_form:
@@ -115,7 +157,10 @@ fof-polls:
         add_title: 'Lisa küsitluse grupp'
         delete: 'Kustuta küsitluse grupp'
         edit_title: 'Muuda küsitluse gruppi'
+        error: 'Küsitluse grupi salvestamisel tekkis tõrge. Palun võta ühendust saidi adminiga.'
         groups_manager: 'Küsitluste gruppide haldamine'
+        name_label: Nimi
+        name_required: 'Küsitluse grupil peab olema nimi.'
         save_changes: '=> core.ref.save_changes'
         success: 'Küsitluste grupp on salvestatud.'
         view_group: 'Vaata küsitluste gruppe'
@@ -140,6 +185,17 @@ fof-polls:
     polls_list:
       empty_text: 'Näib, et siin pole ühtegi üldist kogukonna küsitlust.'
       load_more_button: '=> core.ref.load_more'
+      sort_dropdown:
+        least_voted: 'Vähim hääletatud'
+        most_voted: 'Enim hääletatud'
+        newest: Uusimad
+        oldest: Vanimad
+        sort_dropdown:
+          default: '=> fof-polls.forum.polls_list.sort_dropdown.newest'
+      status_filter:
+        all: Kõik
+        draft: Mustandid
+        published: Avaldatud
     polls_page:
       title: Küsitlused
     public_poll: 'Vaata vastajaid'
