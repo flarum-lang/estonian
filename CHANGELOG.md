@@ -20,7 +20,7 @@ CHANGELOG
 * [`fof/categories`](https://github.com/FriendsOfFlarum/categories) (6 added, 100% complete)
 * [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (31 added, 64% complete)
 * [`fof/filter`](https://github.com/FriendsOfFlarum/filter) (1 changed, 100% complete)
-* [`fof/github-sponsors`](https://github.com/FriendsOfFlarum/github-sponsors) (3 added, 23% complete)
+* [`fof/github-sponsors`](https://github.com/FriendsOfFlarum/github-sponsors) (5 added, 28% complete)
 * [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (21 added, 62% complete)
 * [`fof/links`](https://github.com/FriendsOfFlarum/links) (6 added, 4 changed, 54% complete)
 * [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (47 added, 93% complete)
