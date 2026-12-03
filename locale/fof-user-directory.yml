@@ -23,6 +23,7 @@ fof-user-directory:
       load_more_button: '=> core.ref.load_more'
       nav: 'Kasutajate nimekiri'
       refresh_tooltip: '=> core.forum.index.refresh_tooltip'
+      sort_toggle_accessible_label: 'Muuda kasutajate nimekirja sorteerimist'
       usercard:
         discussion-count: '{count, plural, one { {count} vestlus} other {{count} vestlust}}'
         post-count: '{count, plural, one { {count} postitus} other {{count} postitust}}'

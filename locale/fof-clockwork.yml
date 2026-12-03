@@ -7,3 +7,8 @@ fof-clockwork:
     dashboard:
       button_label: 'Ava Clockwork'
       section_label: Clockwork
+    settings:
+      disable_auth_help: 'Kui see on sisse lülitatud, siis kõik päringud profileeritakse ja Clockwork on nähtav ilma sisse logimata. Lülita see sisse ainult ajutiselt veatuvastuseks.'
+      disable_auth_label: 'Lülita autentimine välja'
+      disable_auth_warning: 'Hoiatus: autentimine on välja lülitatud. Clockwork vaataja ja profiiliinfo on avalikult ligipääsetav. Lülita see välja, kui veatuvastus on lõpetatud.'
+      section_label: Seaded

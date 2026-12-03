@@ -17,6 +17,11 @@ fof-blog:
       allow_comments_label: 'Luba kommentaarid'
       blog_heading: Blogi
       categories_heading: Kategooriad
+      categories_modal:
+        close: Sulge
+        no_tags: 'Sul pole praegu ühtegi silti.'
+        tag_name_column: 'Sildi nimi'
+        visit_blog: 'Külasta oma blogi.'
       default_article_image_label: 'Vaikimisi artikli pilt'
       default_article_image_text: 'Kui pilti pole valitud, siis näita vaikimis artikli pilti.'
       featured_count_label: 'Maks. esiletõstetud postitusi'
@@ -25,6 +30,8 @@ fof-blog:
       hide_tags_in_taglist_label: 'Peida sildid siltide nimekirja'
       no_categories_selected: 'Kategooriaid pole valitud'
       redirects_heading: Ümbersuunamised
+      redirects_options:
+        none: 'Ümbersuunamisi pole'
       require_review_label: 'Blogi postitused nõuavad ülevaatamist'
       require_review_text: 'Artikli postitamisel pole see kohe nähtav ning moderaator peab selle enne üle vaatama.'
       select_categories_button: 'Vali blogi kategooriad'
@@ -95,3 +102,7 @@ fof-blog:
         title: 'Ümbersuunamine sinu blogi artiklile...'
     validation:
       missing_id: 'Puuduv ID'
+  lib:
+    gambits:
+      blog:
+        key: blogi

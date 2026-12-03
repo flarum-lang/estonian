@@ -4,5 +4,23 @@
 
 fof-discord-autolink:
   forum:
+    event:
+      active: 'Toimub praegu'
+      canceled: 'See sündmus tühistati'
+      completed: 'See sündmus on lõppenud'
+      heading: 'Sind on kutsutud sündmusele'
+      interested: '{count} huvitatud'
     invite:
       heading: 'Sind on kutsutud liituma serveriga'
+      invalid_heading: 'Sind on kutsutud liituma serveriga, aga …'
+      invalid_text: 'See kutse võib olla aegunud või sul pole luba liituda.'
+      invalid_title: 'Vigane kutse'
+      join: Liitu
+      members: '{count} liiget'
+      online: '{count} saidil'
+      partnered: 'Discord partner'
+      verified: Kinnitatud
+    label:
+      channel: 'Discordi kanal'
+      event: 'Discordi sündmus'
+      message: 'Discordi sõnum'

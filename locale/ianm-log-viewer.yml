@@ -11,6 +11,9 @@ ianm-log-viewer:
       max-file-size-help: 'Kui logifail ületab selle suuruse, siis see jagatakse mitmeks osaks. Failideks jagamise väljalülitamiseks sisesta 0. Vaikeväärtus on 1MB. Maksimaalne lubatud suurus on 150MB.'
       purge-days: 'Kustuta logifailid nii mitme päeva pärast'
       purge-days-help: 'Sõltub sellest, kas Flarumi ajastaja on aktiivne. 0 tähendab, et see on välja lülitatud.'
+    tabs:
+      logs: Logid
+      settings: Seaded
     viewer:
       available_logs_heading: 'Saadaolevad failid'
       confirm_delete: 'Oled sa kindel, et soovid selle logifaili kustutada? Seda toimingut ei saa tagasi võtta.'
@@ -19,5 +22,10 @@ ianm-log-viewer:
       file_contents_heading: 'Faili sisu'
       file_size: 'Suurus (baitides): {size}'
       last_updated: 'Viimati uuendatud: {updated}'
+      list_failed: 'Logifaili laadimine ebaõnnestus.'
       no_file_selected: 'Vali logifail, et selle sisu näha.'
+      no_log_files: 'Ühtegi logifaili ei leitud.'
+      retry: 'Proovi uuesti'
+      scroll_to_bottom: 'Keri alla'
+      scroll_to_top: 'Keri üles'
       view_log: 'Vaata logifaili'

@@ -6,10 +6,24 @@ forumaker-magicread:
   admin:
     settings:
       enable_counter: 'Redaktoris kasutatud märkide arvu näitamine'
-      enable_pagination: 'Lehekülgedeks jagmine vestluse sees'
+      enable_counter_help: 'Lisab vestluse tekstiakna üles paremale nurka märkide loenduri'
+      enable_discussion_pager: 'Kerimisriba asemel näidatakse lehekülgedeks jagamist'
+      enable_discussion_pager_help: 'Eemaldab vestluse kerimisriba, lisab lehe algusesse ja lõppu lehekülgedeks jagamise valiku ning lülitab automaatse kerimise välja'
+      enable_pagination: 'Lisa navigeerimine kerimisriba alla'
+      enable_pagination_help: 'Vestluse kerimisriba on nähtav ja lisab selle alla lehekülje valiku'
       enable_readmore: 'Loe lisa eelvaade profiili lehel'
+      enable_readmore_help: 'Peidab profiili lehelt pikad postitused ja lisab nupud nende laiendamiseks'
       section_main: Seaded
+      section_pagination: 'Lehekülgedeks jagamine'
   forum:
     counter:
       label: Kirjamärke
+    pager:
+      first: 'Tagasi algusesse'
+      go: Mine
+      input_label: 'Mine lehele'
+      last: 'Mine viimasele lehele'
+      next: 'Järgmine leht'
+      page: Leht
+      prev: 'Eelmine leht'
     read_more: 'Loe lisa'

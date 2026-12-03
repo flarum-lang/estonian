@@ -6,3 +6,20 @@ ffans-clipboardjs:
   admin:
     settings:
       codeLang_label: 'Näita keele koodi'
+      copy_enable_label: 'Luba kopeerimise režiim'
+      themes:
+        cnblog: cnBlogs
+        csdn: CSDN
+        default: 'Vaikimisi Clipboardjs'
+        github: GitHub
+        jianshu: 'Jian Shu'
+        lingcoder: LingCoder
+        segmentfault: SegmentFault
+      themes_label: 'Kopeerimise nupu stiil'
+  forum:
+    action_copy: Kopeeri
+    action_cut: Lõika
+    error_btn: Viga
+    msg: 'Vajuta tegevuse {action} jaoks nuppu {actionKey}'
+    no_support: 'Tuge pole'
+    ok_btn: Kopeeritud

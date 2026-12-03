@@ -5,4 +5,33 @@
 forumaker-magicslider:
   admin:
     settings:
+      add_slide: 'Lisa slaid'
+      autoplay: 'Automaatse esitamise intervall'
+      autoplay_help: '0 lülitab automaatse slaidivahetuse välja. Väärtus on sekundites'
+      clicks: 'Klikke sellel slaidil'
+      confirm_delete: 'Kasu kustutada see slaid?'
+      delete: Kustuta
+      disable_desktop: 'Lülita slaidid töölaual välja'
+      disable_desktop_help: 'Peida ekraanidel, mis on laiemad kui 768 pikslit'
+      disable_mobile: 'Lülita slaidid mobiilil välja'
+      disable_mobile_help: 'Peida ekraanidel, mis on kitsamad kui 768 pikslit'
+      drag: 'Järjekorra muutmiseks lohista'
+      fit_to_layout: 'Lisa slaidid peamisele paigutuse laiusele'
+      fit_to_layout_help: 'Kui see on sisse lülitatud, siis slaidide laius on täpselt peamise siltide või vestluse konteineri laius'
+      height: Kõrgus
+      height_help: 'Fikseeritud kõrgus selle ekraanitüübi jaoks'
+      hide_on_tag_pages: 'Peida slaidid siltide leheküljel'
+      hide_on_tag_pages_help: 'Näita slaidide asemel Flarumi enda siltide teksti ja kirjeldust'
+      image_placeholder: 'Pildi URL'
+      link_placeholder: 'Lingi URL'
+      new_tab: 'Ava uuel vahekaardil'
+      padding: 'Väline polster'
+      padding_help: 'Slaideri ploki ümber olev ruum'
+      radius: 'Piirjoone raadius'
+      radius_help: 'Nurga ümarus'
+      section_behavior: KÄitumine
       section_desktop: Töölaud
+      section_mobile: Mobiil
+      section_slides: Slaidid
+      upload: Fail
+      upload_error: 'Pildi üleslaadimine ebaõnnestus'

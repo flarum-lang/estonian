@@ -4,4 +4,29 @@
 
 shebaoting-avatar:
   admin:
+    description: 'Redaktor loeb SVG-d ja ressursse vaadata lisaprogrammi kaustast.'
     title: 'Flarumi avatar'
+  forum:
+    editor:
+      apply: Rakenda
+      back: Tagasi
+      cancel: Loobu
+      clear: Tühjenda
+      colors:
+        background: Taust
+        body: Keha
+        eyes: Silmad
+        hair: Juuksed
+      load_error: 'Avatari ressursside laadimine ebaõnnestus.'
+      load_more: 'Laadi rohkem'
+      reset: Nulli
+      save: Salvesta
+      save_error: 'Avatari salvestamine ebaõnnestus.'
+      saved: 'Avatar on salvestatud.'
+      sign_in_title: 'Logi sisse, et stiliseerida oma avatari.'
+      tabs:
+        Outfits: Riided
+        Tops: Särgid
+      title: 'Stiliseeri avatar'
+    nav:
+      edit_avatar: 'Siliseeri avatar'

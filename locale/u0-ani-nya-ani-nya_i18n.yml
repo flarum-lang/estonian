@@ -5,4 +5,13 @@
 ani-nya-i18n:
   admin:
     page:
+      auto_translate_label: 'Lülita automaatne tõlkimine sisse'
+      engine_label: Tõlkemootor
+      openai_base_url_label: 'OpenAI baas URL'
+      openai_key_label: 'OoenAI API võti'
+      openai_model_label: 'OpenAI mudel'
+      target_lang_label: 'Vaikimisi sihtkeel'
       title: 'Automaatse tõlkimise seaded'
+  forum:
+    original_label: Algne
+    translated_label: Tõlge

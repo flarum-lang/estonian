@@ -7,14 +7,17 @@ prm-messages:
     permissions:
       start_label: 'Saada privaatsõnumeid'
     settings:
+      public_chat_help: 'Kui see on sisse lülitatud, siis saavad kasutajad vestelda jadatud kiirvestluses. Kui see on välja lülitatud, siis lehekülg ja menüü on peidetud.'
       public_chat_label: 'Avalik vestlus'
   forum:
     back: Sisse
     chat:
       delete: Kustuta
+      disabled: 'Avalik kiirvestlus on välja lülitatud.'
       empty: 'Sõnumeid pole veel. Ole esimene kirjutama.'
       header: Kiirvestlus
       intro: 'Jagatud ruum, kui kõik liikmed saavad vestlusest osa võtta.'
+      login: 'Logi sisse, et kirjutada kiirvestlusesse.'
       placeholder: 'Sõnum kõigile... (saatmiseks vajuta sisestusklahvi)'
       title: 'Avalik vestlus'
     compose: 'Uus sõnum'

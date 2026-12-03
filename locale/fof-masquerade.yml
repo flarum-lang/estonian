@@ -6,6 +6,11 @@ flarum-audit:
   lib:
     browser:
       masquerade:
+        field_created: 'Loodi profiili väli "{name}"'
+        field_deleted: 'Kustutati profiili väli "{name}"'
+        field_permanently_deleted: 'Profiil väli "{name}" on jäädavalt kustutatud'
+        field_restored: 'Taastatud profiili väli "{name}"'
+        field_updated: 'Uuendati profiili välja "{name}"'
         profile_updated: 'Uuendatud kasutaja {username} profiili väljad'
 flarum-gdpr:
   lib:
@@ -18,24 +23,36 @@ fof-masquerade:
   admin:
     buttons:
       add-field: 'Loo väli'
-      delete-field: 'Kustuta väli'
+      add-option: 'Lisa valik'
+      delete-field: 'Liiguta prügikasti'
+      delete-field-permanently: 'Kustuta väli "{field}" jäädavalt'
+      delete-option: 'Kustuta valik'
       edit-field: 'Salvesta muudatused'
+      restore-field: 'Taasta väli "{field}"'
     fields:
       add: 'Lisa väli {field}'
+      create: 'Loo väli'
+      delete-confirmation: 'Kas liigutada väli "{field}" prügikasti?'
+      delete-permanently-confirmation: 'Kas kustutada jäädavalt väli "{field}" ja kõik selle vastused? Seda ei saa hiljem tühistada.'
       description: 'Välja kirjeldus'
       description-help: "Valikuline kirjeldus, mis selgitab, miks seda välja vaja on.\n"
-      edit: 'Lisa väli {field}'
+      edit: 'Muuda välja "{field}"'
       force-user-to-completion: 'Sunni kasutaja profiil täitma'
+      hide-empty-fields: 'Peida tühjad väljad'
       icon: Ikoon
       icon-help: "Näita ikoonina kasutaja sisestatud väärtuse ees. Ikoone näed <a>FontAwesome veebisaidilt</a>. Kasuta ikooninimesid eesliitega \"fa-\" näiteks nii \"fas fa-info\".\n"
+      is_restricted: 'Piira välja nähtavust'
       name: 'Välja nimi'
       name-help: "Avalikult nähtav (mittetõlgitav) välja silt.\n"
       on_bio: 'Näita selle välja vastust kasutaja lühikirjelduses'
       option-comma-warning: 'Valiku sildis ei tohi olla koma (",").'
       option-new: 'Uus valik'
       options: Valikud
+      permissions: 'Välja nähtavus'
+      permissions-alert: 'Õiguste seaded on nähtavad muutmisel pärast välja loomist.'
       required: 'Märgi väli kohustuslikuks'
       title: Väljad
+      trash: Prügikasti
       type: Liik
       validation: Kontrollimine
       validation-help: "Märgi toetatud <a>Laravel kontrollimise reeglid</a>. Nt: \"string|min:5\" või \"url\".\n"
@@ -65,3 +82,10 @@ fof-masquerade:
       select:
         none-optional: 'Ühtegi valikut pole tehtud (valikuline)'
         none-required: 'Palun tee valik (nõutud)'
+    profile:
+      empty-text: 'See kasutaja pole veel ühtegi profiil välja täitnud.'
+  lib:
+    gambits:
+      answer:
+        hint: 'kasutajaprofiili väärtused'
+        key: vastus

@@ -2,12 +2,19 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-split/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      discussion:
+        split_away: '{post_count} postitust vestlusest {discussion} liigutati uude vestlusesse {new_discussion}'
+        split_into: 'Liigutas {post_count} postitust uude vestlusesse {discussion}'
 fof-split:
   admin:
     permissions:
       split_discussion_label: 'Vestluste poolitamine'
   api:
     errors:
+      end_before_start: 'Jagamine peab lõppema postitusega, millega see algab või mõnega selle järel.'
       first_post: 'Vestluse esimest postituse juurest ei saa vestlust kaheks jagada.'
   forum:
     modal:

@@ -5,4 +5,25 @@
 forumaker-magic-dice:
   admin:
     settings:
+      clearOnEdit: 'Genereeri postituse muutmisel uusi numbreid'
+      icons:
+        color: Värv
+        d10: d10
+        d20: d20
+        d6: d6
+        icon: 'Ikooni klass'
+        preview: Eelvaade
       section_main: Seaded
+  forum:
+    composer:
+      rollDie: 'Maagiline täring'
+    settings:
+      diceSkin:
+        circle: Orbiit
+        classic: Klassikaline
+        gradient: Päikeseloojang
+        hc: Kontrastne
+        heading: 'Täringu stiil'
+        neon: Neoon
+    tooltip:
+      preview: 'Juhuslik veeretamine salvestamisel'

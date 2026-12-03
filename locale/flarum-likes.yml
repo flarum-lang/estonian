@@ -6,6 +6,10 @@ flarum-likes:
   admin:
     permissions:
       like_posts_label: 'Postituste meeldivaks märkimine'
+    sections:
+      liking:
+        description: 'Lisareeglid selle kohta, kes saavad postitusi meeldivaks märkida sõltumata üldistest õigustest.'
+        label: 'Postituse linkimine'
     settings:
       like_own_posts_help: 'Kui see on sisse lülitatud, siis saavad kasutajad märkida ka omaenda postitusi meeldivaks. Selle vältimiseks lülita see valik välja.'
       like_own_posts_label: 'Kasutajad võivad märkida oma postitusi meeldivaks'
@@ -27,3 +31,9 @@ flarum-likes:
       notify_post_liked_label: 'Kellelegi meeldib üks minu postitustest'
     user:
       likes_link: Meeldimised
+  lib:
+    gambits:
+      posts:
+        likedBy:
+          hint: 'Kasutajanimi või kasutaja ID'
+          key: meeldis
