@@ -7,28 +7,51 @@ CHANGELOG
 
 **Added support for new extensions**:
 
+* [`ekumanov/flarum-ext-markdown-tables`](https://github.com/ekumanov/flarum-ext-markdown-tables) (100% complete)
+* [`ernestdefoe/aurora`](https://github.com/ernestdefoe/aurora) (100% complete)
 * [`ernestdefoe/maintenance`](https://github.com/ernestdefoe/maintenance) (60% complete)
+* [`ernestdefoe/since`](https://github.com/ernestdefoe/since) (100% complete)
 * [`forumaker/steam-oauth`](https://github.com/forumaker/Steam-Oauth) (100% complete)
+* [`huseyinfiliz/simple-dark-mode`](https://github.com/huseyinfiliz/simple-dark-mode) (42% complete)
+* [`jslirola/flarum-registration-policy`](https://github.com/jslirola/flarum-registration-policy) (33% complete)
+* [`linkrobins/toc`](https://github.com/linkrobins/toc) (100% complete)
+* [`ramon/auth-modals`](https://github.com/ram0ng1/auth-modals) (28% complete)
 
 
 **Updated translations for extensions**:
 
 * [`datlechin/flarum-birthdays`](https://github.com/datlechin/flarum-birthdays) (17 added, 2 changed, 62% complete)
 * [`ernestdefoe/theme-toggle`](https://github.com/ernestdefoe/theme-toggle) (5 added, 100% complete)
+* [`flarum/likes`](https://github.com/flarum/likes) (4 added, 100% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (6 added, 100% complete)
 * [`fof/ban-ips`](https://github.com/FriendsOfFlarum/ban-ips) (6 added, 100% complete)
+* [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (6 added, 83% complete)
 * [`fof/categories`](https://github.com/FriendsOfFlarum/categories) (6 added, 100% complete)
+* [`fof/clockwork`](https://github.com/FriendsOfFlarum/clockwork) (4 added, 100% complete)
 * [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (31 added, 64% complete)
+* [`fof/discord-autolink`](https://github.com/FriendsOfFlarum/discord-autolink) (16 added, 100% complete)
+* [`fof/discussion-views`](https://github.com/FriendsOfFlarum/discussion-views) (3 added, 100% complete)
 * [`fof/filter`](https://github.com/FriendsOfFlarum/filter) (1 changed, 100% complete)
 * [`fof/github-sponsors`](https://github.com/FriendsOfFlarum/github-sponsors) (5 added, 28% complete)
 * [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (21 added, 62% complete)
 * [`fof/links`](https://github.com/FriendsOfFlarum/links) (6 added, 4 changed, 54% complete)
+* [`fof/masquerade`](https://github.com/FriendsOfFlarum/masquerade) (20 added, 2 changed, 100% complete)
 * [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (47 added, 93% complete)
 * [`fof/sentry`](https://github.com/FriendsOfFlarum/sentry) (2 added, 24% complete)
+* [`fof/split`](https://github.com/FriendsOfFlarum/split) (3 added, 100% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (11 added, 1 changed, 85% complete)
 * [`fof/user-bio`](https://github.com/FriendsOfFlarum/user-bio) (1 changed, 100% complete)
+* [`fof/user-directory`](https://github.com/FriendsOfFlarum/user-directory) (1 added, 100% complete)
+* [`forumaker/magicdice`](https://github.com/forumaker/magicdice) (15 added, 100% complete)
+* [`forumaker/magicread`](https://github.com/forumaker/magicread) (13 added, 1 changed, 100% complete)
+* [`forumaker/magicslider`](https://github.com/forumaker/magicslider) (29 added, 100% complete)
 * [`forumaker/vk-oauth`](https://github.com/forumaker/VK-Oauth) (5 added, 100% complete)
+* [`ianm/log-viewer`](https://github.com/imorland/flarum-ext-log-viewer) (7 added, 100% complete)
+* [`prm/messages`](https://github.com/smmpanelscripts1/prm-messages) (3 added, 100% complete)
 * [`rysstad/blocked-usernames`](https://github.com/Pawlemann/flarum-blocked-usernames) (1 added, 33% complete)
+* [`shebaoting/flarum-avatar`](https://github.com/shebaoting/flarum-avatar) (20 added, 75% complete)
+* [`u0-ani-nya/ani-nya_i18n`](https://github.com/u0-ani-nya/ani-nya_i18n) (8 added, 100% complete)
+* [`xxb5724/clipboardjs`](https://github.com/Xiaoxiaobai5724/clipboardjs) (15 added, 100% complete)
 
 
 All changes: [2.0.5...2.0.6](https://github.com/flarum-lang/estonian/compare/2.0.5...2.0.6).
