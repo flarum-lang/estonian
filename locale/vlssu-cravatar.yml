@@ -29,3 +29,5 @@ vlssu-flarum-cravatar:
   forum:
     settings:
       edit-cravatar: 'Halda avatari lehel cravatar.cn'
+      use-cravatar: 'Kasuta Cravatari avatari'
+      use-uploaded: 'Kasuta üles laaditud avatari'

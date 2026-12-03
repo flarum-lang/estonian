@@ -3,8 +3,13 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 jslirola-registration-policy:
+  admin:
+    settings:
+      block_token_unconfirmed_label: 'Keeldu sisse logimisest, kui e-posti aadress on kinnitamata'
   forum:
     pending_confirmation:
       close_button: Selge
       notice: 'Sisse logimiseks kinnita oma e-posti aadress: saatsime lingi aadressile {email}.'
       spam_hint: 'Kui see ei saabu mõne minuti jooksul, siis vaata oma räpsposti kausta.'
+      text: 'Sinu konto on loodud, aga sa pole veel sisse loginud. Saatsime sulle kinnitamise lingi aadressile: {email}. Vajuta sellele lingile, et oma konto aktiveerida ja sisse logida.'
+      title: 'Kontrolli oma e-posti'
