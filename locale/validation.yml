@@ -18,6 +18,8 @@ validation:
   current_password: 'Parool on vale.'
   distinct: ':attribute peab erinema olemasolevatest väärtustest.'
   exists: 'Valitud :attribute pole õige.'
+  file_too_large: ':attribute on liiga suur.'
+  file_upload_failed: ':attribute üleslaadimine ebaõnnestus.'
   filled: ':attribute peab olema väärtustatud.'
   in: 'Valitud :attribute pole õige.'
   not_in: 'Valitud :attribute pole õige.'
