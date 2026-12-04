@@ -5,6 +5,11 @@ CHANGELOG
 2.0.6 (XXXX-XX-XX)
 ------------------
 
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
 **Added support for new extensions**:
 
 * [`andrexdd/read-time`](https://github.com/andrexdd/flarum-read-time) (71% complete)
