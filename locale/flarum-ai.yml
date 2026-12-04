@@ -8,10 +8,85 @@ flarum-ai:
       add_button: 'Lisa ühendus'
       default_badge: Vaikimisi
       default_label: 'Vaikimisi ühendus'
+      default_locked_badge: 'Vaikeväärtus, määra failis config.php'
       edit_button: '=> core.ref.edit'
+      heading: Ühendused
+      key_new_text: 'Uus võti, pole veel salvestatud'
+      key_required_message: '"{name}" vajab API võtit.'
       key_saved_text: 'Võti on salvestatud'
       locked_text: 'Määra failis config.php'
       make_default_button: 'Tee vaikrväärtuseks'
+      no_key_text: 'Võtit pole'
       remove_button: '=> core.ref.remove'
+      test_button: Test
+    drivers:
+      anthropic: Anthropic
+      bedrock: 'Amazon Bedrock'
+      deepseek: DeepSeek
+      gemini: 'Google Gemini'
+      groq: Groq
+      mistral: Mistral
+      ollama: Ollama
+      openai: OpenAI
+      openai-compatible: 'OpenAI-ühilduv server'
+      openrouter: OpenRouter
+      xai: xAI
     edit_connection:
+      add_title: 'Lisa ühendus'
+      driver_label: Teenusepakkuja
+      edit_title: 'Muuda {name}'
+      key_label: 'API võti'
+      key_optional_help: 'Seda teenusepakkujat saab kasutada ilma võtmeta.'
+      key_saved_placeholder: 'Salvestatud. Jäta tühjaks, et seda säilitada.'
+      model_label: 'Vaikimisi mudel'
+      name_label: Nimi
+      region_label: 'AWS regioon'
+      remove_key_button: 'Eemalda salvestatud võti'
       submit_button: '=> core.ref.okay'
+      test_button: Test
+      url_label: 'API URL'
+      url_optional_help: 'Jäta tühjaks, et kasutada teenusepakkuja enda aadressi.'
+    features:
+      agent_default_placeholder: 'Lisaprogrammi vaikeväärtus'
+      connection_default_option: 'Vaikimisi ühendus'
+      connection_label: Ühendus
+      heading: Funktsioonid
+      model_label: Mudel
+      model_placeholder: 'Ühenduse vaikeväärtus'
+      temperature_label: Temperatuur
+    limits:
+      heading: Piirangud
+    models:
+      check_button: 'Kontrolli kohe'
+      dashboard_button: 'Mali muud mudelid'
+      heading: Mudelid
+      no_features_text: 'funktsioone pole'
+      not_offered_text: '{connection} ei paku mudelit {model}.'
+      refresh_button: 'Laadi mudelite nimekiri uuesti'
+    server:
+      heading: Server
+      queue_label: Taustatöö
+    streaming:
+      again_button: 'Kontrolli uuesti'
+    tabs:
+      connections: Ühendused
+      features: Funktsioonid
+      usage: Kasutamine
+    test:
+      again_button: 'Testi uuesti'
+      default_model_text: 'vaikimisi mudel'
+      error:
+        failed_text: 'Test ebaõnnestus.'
+      ms_text: '{ms} ms'
+      provider_text: 'Teenusepakkuja ütles: {message}'
+      seconds_text: '{seconds} s'
+      title: 'Testimine {name}'
+    usage:
+      by_connection_heading: 'Ühenduse järgi'
+      by_feature_heading: 'Funktsiooni järgi'
+      calls_column: Päringuid
+      days_heading: 'Viimased 30 päeva'
+      heading: 'Kasutamine kuus {month}'
+      load_error_text: 'Kasutamise koguarvude laadimine ebaõnnestus.'
+      name_column: Nimi
+      retry_button: 'Proovi uuesti'
