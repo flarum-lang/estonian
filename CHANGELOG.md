@@ -40,6 +40,7 @@ CHANGELOG
 
 * [`datlechin/flarum-birthdays`](https://github.com/datlechin/flarum-birthdays) (17 added, 2 changed, 62% complete)
 * [`ernestdefoe/theme-toggle`](https://github.com/ernestdefoe/theme-toggle) (5 added, 100% complete)
+* [`flarum/ai`](https://github.com/flarum/ai) (65 added, 40% complete)
 * [`flarum/likes`](https://github.com/flarum/likes) (4 added, 100% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (6 added, 100% complete)
 * [`fof/ban-ips`](https://github.com/FriendsOfFlarum/ban-ips) (6 added, 100% complete)
