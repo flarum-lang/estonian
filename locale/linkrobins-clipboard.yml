@@ -6,6 +6,7 @@ linkrobins-clipboard:
   admin:
     settings:
       codeLang_label: 'Näita koodiplokkidel keele koodi'
+      copy_enable_label: 'Kasuta koodiplokkides kopeerimise nuppu'
       themes:
         cnblog: cnBlogs
         csdn: CSDN
@@ -14,6 +15,7 @@ linkrobins-clipboard:
         jianshu: 'Jian Shu'
         lingcoder: LingCoder
         segmentfault: SegmentFault
+      themes_label: 'Kopeerimise nupu stiil'
   forum:
     action_copy: Kopeeri
     copy_code_aria: 'Kopeeri kood'
