@@ -35,6 +35,7 @@ flarum-ai:
       add_title: 'Lisa ühendus'
       driver_label: Teenusepakkuja
       edit_title: 'Muuda {name}'
+      guardrail_help: 'Bedrocki kaitsepiire, mida kontrollitakse iga selle ühenduse kaudu agendi kirjutatud vastuse puhul (ei kehti manustuste ega piltide puhul). Jäta tühjaks, kui ei soovi kasutada. Versioon on number või jäta tühjaks, et kasutada mustandit.'
       key_label: 'API võti'
       key_optional_help: 'Seda teenusepakkujat saab kasutada ilma võtmeta.'
       key_saved_placeholder: 'Salvestatud. Jäta tühjaks, et seda säilitada.'
@@ -56,6 +57,7 @@ flarum-ai:
       temperature_label: Temperatuur
     limits:
       heading: Piirangud
+      help: 'Iga ühenduse piirangud määratakse ühenduse enda juures ja iga funktsiooni piirangud vahekaardil „Funktsioonid“. Päevi ja kuid arvestatakse UTC-aja järgi. Päringud, mis on piirangu täitumise hetkel juba käimas, viiakse siiski lõpuni, mistõttu võib piirang veidi ületatud saada.'
     models:
       check_button: 'Kontrolli kohe'
       dashboard_button: 'Mali muud mudelid'
@@ -66,8 +68,10 @@ flarum-ai:
     server:
       heading: Server
       queue_label: Taustatöö
+      scheduler_never_text: 'Tööde ajastaja pole veel kordagi käivitunud, mistõttu ei kontrollita kasutatavaid mudeleid iga päev ega kustutata vanu kasutuskirjeid. Lisa cron-töö, mis käivitab iga minuti järel käsu php flarum schedule:run.'
     streaming:
       again_button: 'Kontrolli uuesti'
+      buffered_text: 'See server hoiab voogedastatavaid vastuseid kinni ja saadab need välja alles pärast valmimist, mistõttu näidatakse vastuseid alles lõpus. Lülita selle saidi puhul puhverdamine välja kõikjal, kus see on lubatud: PHP output_buffering või zlib.output_compression, Apache mod_deflate (või flushpackets=on, kui kasutad PHP-FPM-i mod_proxy_fcgi taga), nginxi fastcgi_buffering või proxy_buffering ning saidi ees olev puhverserver või CDN.'
     tabs:
       connections: Ühendused
       features: Funktsioonid

@@ -8,33 +8,64 @@ flarum-audit:
       title: Audit
     limitedSettings:
       configure: Seadista
+      title: 'Piiratud ligipääsuseaded'
     permissions:
       view: 'Vaata auditi logi'
     settings:
       limitedIpAddress: 'Vaata IP aadressi'
+    tabs:
+      log: Logi
   forum:
     link:
       all-audit: 'Auditi logi'
       discussion-audit: 'Auditi logi'
       user-audit: 'Auditi logi (konto muudatused)'
+    modal:
+      all-title: 'Auditi logi'
+      user-title: 'Kasutaja auditi logi'
   lib:
     browser:
       client:
+        access_token: 'Ligipääsu kontrollkood'
         api_key: 'API võti'
         cli: Käsurida
+        mcp: MCP
         session: Veebisessioon
         unknown: 'Tundmatu klient'
+      controls:
+        filterClient: 'Näita selle kliendi liigi logisid'
+        filterIp: 'Näita selle IP logisid'
+        hideRaw: 'Peida toorlogi'
+        showRaw: 'Näita toorlogi'
+        title: Juhtnupud
+      core: tuum
       deletedResource:
+        discussion: 'Vestlus {id}'
+        group: 'Grupp {id}'
+        post: 'Postitus {id}'
         tag: 'Silt #{id}'
         user: 'Kasutaja #{id}'
+      discussion:
+        deleted: 'Kustutatud vestlused {discussion}'
+        hidden: 'Peida vestlus {discussion}'
+        restored: 'Vestlus {discussion} taastati'
+      empty: 'Tulemusi pole'
+      extension:
+        disabled: 'Lisaprogrammi {package} lülitati välja'
+        enabled: 'Lisaprogramm {package} lülitati sisse'
       filterApply: Rakenda
       filterClear: 'Tühjenda filter'
+      filterPlaceholder: 'Filtreeri logi'
       filters:
         client: 'Kuidas päring tehti.'
+        user: 'Kasutaja, keda toiming mõjutas, kasutajanime järgi.'
       filtersHint: 'Filtrid:'
       genericResource:
         comment: Kommentaar
         post: Postitus
+      group:
+        created: 'Loodi grupp {name}'
+        deleted: 'Grupp {name} kustutati'
       loadMore: 'Laadi rohkem'
       noReason: '(põhjust pole)'
       noValue: '(väärtust pole)'
@@ -42,4 +73,10 @@ flarum-audit:
         everyone: '=> core.admin.permissions_controls.everyone_button'
         members: '=> core.admin.permissions_controls.members_button'
       refresh: Värskenda
+      setting_changed: 'Muudeti sätet {key}'
+      user:
+        avatar_removed: 'Kasutaja {username} avatar eemaldati'
+        created: 'Loodi kasutaja {username} konto'
+        deleted: 'Kustutati {username}'
+        password_changed: 'Muutis kasutaja {username} parooli'
       withoutActor: '=> core.group.guest'

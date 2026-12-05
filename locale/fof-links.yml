@@ -17,6 +17,10 @@ fof-links:
       title: 'Loo link'
       title_label: Pealkiri
       title_placeholder: Pealkiri
+      type:
+        label:
+          help: 'Näita sildina. Kasuta lingigrupi nimena.'
+          label: 'Ei lähe kuhugi'
       url_description: 'Jäta tühjaks, et näidata sildina.'
       url_label: URL
       url_placeholder: URL
@@ -29,7 +33,9 @@ fof-links:
         help-disabled: 'Salvesta link enne, kui muudad selle nähtavuse seadeid.'
         label: 'Kes seda näevad'
     links:
+      audience_everyone: 'Nähtav kõigile'
       create_button: 'Loo link'
+      edit_accessible_label: 'Muuda {title}'
       flag:
         guest_only: 'Ainult külalised'
         new_tab: 'Uus vahekaart'
@@ -39,6 +45,9 @@ fof-links:
     settings:
       heading: Seaded
       show_icons_only_on_tablet: 'Näita ikoone ainult tahvlite ekraanidel'
+  forum:
+    header:
+      toggle_dropdown_accessible_label: 'Näita {title} linke'
   ref:
     create_link: 'Loo link'
     links: Lingid

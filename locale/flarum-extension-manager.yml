@@ -4,6 +4,11 @@
 
 flarum-extension-manager:
   admin:
+    actions:
+      add: Lisa
+      cancel: Loobu
+      remove: Eemalda
+      save: Salvesta
     auth_config:
       add_label: 'Uus autentimisviis'
       add_modal:
@@ -55,6 +60,7 @@ flarum-extension-manager:
           stable: 'Stabiilne (soovitatud)'
         recommended: soovitatud
         short:
+          rc: 'Väljalaske kandidaadid'
           stable: 'ainult lõpetatud'
       remove_repository_label: 'Eemalda {name}'
       repositories:
@@ -107,6 +113,14 @@ flarum-extension-manager:
       update_soft_label: 'Pehme uuendus'
       version_unknown: 'tundmatu versioon'
     file_permissions: "Lisaprogrammide haldur vajab kirjutusõigust järgnevates failides ja kaustades: composer.json, composer.lock, vendor, storage, storage/.composer\n"
+    host:
+      in_process_limits: 'Piirangud: Composer jagab päringu mälu- ja ajapiirangut, mistõttu võtab esimene uuendus kauem aega, kuni Composeri vahemälu on alles tühi (mõõdetud foorumis, kus on 346 paketti ja 22 privaatset GitHubi hoidlat: esimesel korral umbes {cold} sekundit, soojendatud vahemäluga umbes {warm} sekundit), ning privaatsed Giti hoidlad vajavad GitHubi luba või Composeri hoidlat, kuna git ei saa siin töötada.'
+      php_setting_clear: Tühjenda
+      php_setting_save: Salvesta
+      status:
+        fail: Probleem
+        ok: OK
+        warn: Hoiatus
     major_updater:
       description: "Peamised Flarumi uuendused pole tagasiühilduvad, mis tähendab, et sinu praegu paigaldatud lisaprogrammid ja käsitsi tehtud muudatused ei pruugi selle uue versiooniga töötada. Palun veendu, et oled teinud varukoopia oma andmebaasist ja failidest enne, kui sa jätkad.\n"
       dry_run: Prooviuuendus
@@ -116,6 +130,22 @@ flarum-extension-manager:
         why: 'Otsi lisainfot'
       title: 'Suur Flarumi {version} uuendus on saadaval'
       update: Uuenda
+    page:
+      try_again: 'Proovi uuesti'
+    run:
+      dismiss: Eira
+      done: 'Uuendamine on lõpetatud'
+      phases:
+        fetch: Allalaadimine
+        finalise: Lõpetamine
+      phases_label: Edenemine
+      steps:
+        caches: 'Vahemälude tühjendamine'
+        check_file_permissions: 'Faili õiguste kontrollimine'
+      target:
+        install: '{packages} paigaldamine'
+        remove: 'Paketi {packages} eemaldamine'
+      working: Uuendamine
     sections:
       discover:
         compat:
@@ -124,7 +154,10 @@ flarum-extension-manager:
           unknown: 'ei saanud kontrollida'
         extension:
           badges:
+            abandoned: Hüljatud
             flarum: Flarum
+          install_replacement: 'Paigalda {replacement}'
+          replaced: asendatud
         loading_more: Laadimine…
         search: Otsi...
         search_button: Otsi
@@ -185,16 +218,25 @@ flarum-extension-manager:
       task_retention_days: 'Ülesande säilitamise aeg päevades'
       task_retention_days_help: "Päevade arv, mil lõpetatud ülesandeid hoitakse andmebaasis alles. Vanemad ülesanded kustutatakse. Kõikide ülesannete alleshoidmiseks sisesta 0.\n"
       title: Seaded
+    trash:
+      days: päeva
+      last_never: 'Mitte veel'
+      pruning: Puhastamine…
+      runs: uuendused
+      saved: Salvestatud.
     update_successful: 'Flarum on uuendatud.'
     updater:
       banner:
+        details: 'See ei tähenda alati, et saad selle kohe paigaldada — mis veel muutuma peab ja kas miski seda takistab, selgitatakse välja alles paigaldamise käivitamisel.{checked, select, yes { Viimati kontrollitud {when}.} other {}}{uncheckable, plural, =0 {} one { # paketti ei olnud võimalik üldse kontrollida.} other { # paketti ei olnud võimalik üldse kontrollida.}}'
         dismiss: 'Mitte nüüd'
         open: Vaata
       check_for_updates: 'Kontrolli uuendusi'
       check_now: 'Kontrolli kohe'
       checking: Kontrollimine…
       core:
+        confirm: 'Kas uuendada Flarum versioonilt {from} versioonile {to}?{count, plural, =0 {} one { Sellega koos uuendatakse ka # allpool loetletud laiendus, kuna selle praegune versioon ei toeta uut Flarumit.} other { Sellega koos uuendatakse ka # allpool loetletud laiendust, kuna nende praegused versioonid ei toeta uut Flarumit.}} Kui sait pärast seda ei tööta, taastatakse eelmine seis.'
         loading: 'Flarumi kontrollimine…'
+        overrides: '{count, plural, one {See lisaprogramm asendab osa Flarumist endast, seega ei piisa üksnes märkest, et see toetab Flarumi versiooni {version}: selle koopia on külmutatud selle Flarumi versiooni järgi, mille jaoks see loodi.} other {Need lisaprogrammid asendavad osasid Flarumist endast, seega ei piisa üksnes märkest, et need toetavad Flarumi versiooni {version}: nende koopiad on külmutatud selle Flarumi versiooni järgi, mille jaoks need loodi.}} Kui uuendus rikub saidi, taastatakse eelmine seis. Uuri esmalt {count, plural, one {autorilt} other {autoritelt}} või eemalda {count, plural, one {see} other {need}} uuendamise ajaks; üksnes keelamisest ei piisa, sest Composer laadib koopia ikkagi.'
       flarum: 'Flarumi tuum'
       global_update_successful: 'Kõik paketid on uuendatud.'
       last_update_checked_at: 'Viimane uuenduste kontroll: '
@@ -204,3 +246,20 @@ flarum-extension-manager:
       updater_title: Uuendused
     why_not_modal:
       title: 'Mis see ei uuenda'
+  api:
+    capability:
+      memory: 'Mälu: {memory}'
+      unlimited: piiramatu
+    composer:
+      downloaded: '{package} laaditi alla'
+      limit_joiner: 'ja '
+      needs_git: 'Composer pidi käivitama programmi git (Giti või kataloogitee hoidla jaoks), kuid see majutusteenus ei luba PHP-l teisi programme käivitada. GitHubi või GitLabi hoidla puhul lisa juurdepääsuluba jaotises Laienduste haldur → Allikad, et Composer kasutaks giti asemel nende API-t; muul juhul paigalda pakett Composeri hoidlast (Packagist, Private Packagist või Satis).'
+    health:
+      no_response: 'vastust pole'
+    process:
+      the_command: käsk
+      the_command_start: Käsk
+    run:
+      finished: Lõpetatud
+      starting: Alustamine
+    unknown_action: 'Tundmatu toiming.'

@@ -3,5 +3,27 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-latest-replies:
+  admin:
+    settings:
+      count: 'Kui palju ridasid'
+      count_help: '3 ja 20 vahel.'
+      mode: 'Iga rida on'
+      mode_post: 'Üks postituse kohta'
+      placement: 'Kus seda näidatakse'
+      placement_sidebar: Külgriba
+      placement_top: 'Vestluste nimekirja kohal'
+      tag_any: 'Ükskõik milline'
+      tag_never: 'Mitte kunagi'
+      tag_only: 'Ainult need'
+      tags: Sildid
+  forum:
+    deleted_user: 'Kustutatud kasutaja'
+    empty: 'Vastuseid pole veel.'
+    hide: Peida
+    hide_label: 'Peida viimased vastused'
+    show: Näita
+    show_label: 'Näita viimaseid vastuseid'
+    started: '{name} alustas'
   lib:
     title: 'Viimased vastused'
+    widget_count: 'Kui palju'
