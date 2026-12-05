@@ -52,7 +52,7 @@ CHANGELOG
 * [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (6 added, 83% complete)
 * [`fof/categories`](https://github.com/FriendsOfFlarum/categories) (6 added, 100% complete)
 * [`fof/clockwork`](https://github.com/FriendsOfFlarum/clockwork) (4 added, 100% complete)
-* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (31 added, 64% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (31 added, 63% complete)
 * [`fof/discord-autolink`](https://github.com/FriendsOfFlarum/discord-autolink) (16 added, 100% complete)
 * [`fof/discussion-views`](https://github.com/FriendsOfFlarum/discussion-views) (3 added, 100% complete)
 * [`fof/filter`](https://github.com/FriendsOfFlarum/filter) (1 changed, 100% complete)
