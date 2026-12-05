@@ -35,7 +35,7 @@ CHANGELOG
 * [`huseyinfiliz/stickiest`](https://github.com/huseyinfiliz/stickiest) (6% complete)
 * [`jslirola/flarum-registration-policy`](https://github.com/jslirola/flarum-registration-policy) (66% complete)
 * [`linkrobins/birdseye`](https://github.com/linkrobins/birdseye) (61% complete)
-* [`linkrobins/clipboard`](https://github.com/linkrobins/clipboard) (68% complete)
+* [`linkrobins/clipboard`](https://github.com/linkrobins/clipboard) (78% complete)
 * [`linkrobins/countdown-widget`](https://github.com/linkrobins/countdown-widget) (100% complete)
 * [`linkrobins/toc`](https://github.com/linkrobins/toc) (100% complete)
 * [`linkrobins/wiki`](https://github.com/linkrobins/flarum-wiki) (56% complete)
@@ -44,6 +44,7 @@ CHANGELOG
 * [`quasimo/flarum-ext-carousel-grids`](https://github.com/Quasimo/flarum-ext-carousel-grids) (86% complete)
 * [`ralkage/flarum-ext-account-lockout`](https://github.com/Ralkage/flarum-ext-account-lockout) (29% complete)
 * [`ramon/auth-modals`](https://github.com/ram0ng1/auth-modals) (28% complete)
+* [`ramon/verified`](https://github.com/ram0ng1/verified) (34% complete)
 
 
 **Updated translations for extensions**:
@@ -82,6 +83,8 @@ CHANGELOG
 * [`glowingblue/password-strength`](https://github.com/glowingblue/flarum-ext-password-strength) (9 added, 100% complete)
 * [`ianm/log-viewer`](https://github.com/imorland/flarum-ext-log-viewer) (7 added, 100% complete)
 * [`justoverclock/related-discussions`](https://flarum.org/extension/justoverclock/related-discussions) (4 added, 100% complete)
+* [`linkrobins/support`](https://github.com/linkrobins/support) (213 added, 53% complete)
+* [`pianotell/flarum-ext-flamoji`](https://github.com/PrimateCoder/flarum-flamoji) (43 added, 59% complete)
 * [`prm/messages`](https://github.com/smmpanelscripts1/prm-messages) (3 added, 100% complete)
 * [`rysstad/blocked-usernames`](https://github.com/Pawlemann/flarum-blocked-usernames) (5 added, 100% complete)
 * [`shebaoting/flarum-avatar`](https://github.com/shebaoting/flarum-avatar) (20 added, 75% complete)
