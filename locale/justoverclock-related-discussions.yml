@@ -16,5 +16,9 @@ justoverclock-related-discussions:
     deleted: Kustutatud
     hasBestAnswer: Lahendatud
     hasBestAnswer-title: 'Vestlus on märgitud lahendatuks'
+    noRelatedFound: 'Seotud vestlusi ei leitud...'
+    participants: osalejat
     postedOn: 'aeg:'
+    postnumber: 'vastuste arv'
     reldiscussion: 'Soovitatud vestlused:'
+    repliedOn: 'viimane vastus'
