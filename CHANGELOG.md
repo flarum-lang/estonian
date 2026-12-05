@@ -70,7 +70,7 @@ CHANGELOG
 * [`fof/links`](https://github.com/FriendsOfFlarum/links) (11 added, 4 changed, 63% complete)
 * [`fof/masquerade`](https://github.com/FriendsOfFlarum/masquerade) (20 added, 2 changed, 100% complete)
 * [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (47 added, 93% complete)
-* [`fof/sentry`](https://github.com/FriendsOfFlarum/sentry) (2 added, 24% complete)
+* [`fof/sentry`](https://github.com/FriendsOfFlarum/sentry) (2 added, 1 changed, 24% complete)
 * [`fof/split`](https://github.com/FriendsOfFlarum/split) (3 added, 100% complete)
 * [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (11 added, 1 changed, 85% complete)
 * [`fof/user-bio`](https://github.com/FriendsOfFlarum/user-bio) (1 changed, 100% complete)
@@ -87,6 +87,7 @@ CHANGELOG
 * [`shebaoting/flarum-avatar`](https://github.com/shebaoting/flarum-avatar) (20 added, 75% complete)
 * [`u0-ani-nya/ani-nya_i18n`](https://github.com/u0-ani-nya/ani-nya_i18n) (8 added, 100% complete)
 * [`vlssu/flarum-cravatar`](https://github.com/vlssu/flarum-cravatar) (2 added, 76% complete)
+* [`walsgit/flarum-discussion-cards`](https://github.com/WalsGit/flarum-discussion-cards) (1 changed, 26% complete)
 * [`xxb5724/clipboardjs`](https://github.com/Xiaoxiaobai5724/clipboardjs) (15 added, 100% complete)
 
 
