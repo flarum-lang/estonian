@@ -5,3 +5,4 @@
 ernestdefoe-studio:
   admin:
     accent_label: 'Aktsendi värv'
+    ground_label: 'Lehe taust (hele režiim)'

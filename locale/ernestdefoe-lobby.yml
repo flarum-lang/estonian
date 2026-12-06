@@ -5,4 +5,6 @@
 ernestdefoe-lobby:
   admin:
     settings:
+      accent_blue: Sinine
+      accent_green: Roheline
       accent_label: 'Aktsendi värv'

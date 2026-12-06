@@ -51,7 +51,9 @@ shebaoting-dependency-collector:
       pending_approval: 'Ootab heakskiitu'
       unfavorite_button_label: 'Eemalda lemmikutest'
     list:
+      all_tags: 'Kõik kategooriad'
       empty_text: 'Ühtegi sõltuvust ei leitud.'
+      filter_by_tag: 'Filtreeri kategooria järgi'
       my_favorites_button: 'Minu lemmikud'
       submit_button: 'Sisesta sõltuvus'
     modal:

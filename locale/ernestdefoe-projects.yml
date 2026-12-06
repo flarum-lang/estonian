@@ -4,4 +4,6 @@
 
 ernestdefoe-projects:
   api:
+    field_required: '{field} on nõutud.'
+    image_invalid: 'Pildi URL pole korrektne.'
     title_required: 'Pealkiri on nõutud.'

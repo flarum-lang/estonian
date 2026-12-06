@@ -5,6 +5,7 @@
 huseyinfiliz-diff:
   forum:
     deleteButton: '=> core.forum.post_controls.delete_button'
+    deletedText: (kustutatud)
     differences:
       currentContent: '=> huseyinfiliz-diff.ref.currentContent'
       originalContent: '=> huseyinfiliz-diff.ref.originalContent'

@@ -4,4 +4,6 @@
 
 ernestdefoe-logo-manager:
   admin:
+    enabled: 'Lülita logode haldur sisse'
+    tab_logo: Logo
     title: 'Logo haldur'

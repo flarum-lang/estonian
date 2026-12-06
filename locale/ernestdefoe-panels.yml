@@ -4,4 +4,7 @@
 
 ernestdefoe-panels:
   forum:
+    all: Kõik
     nav: Koomiks
+    nav_singular: Koomiks
+    new: UUS

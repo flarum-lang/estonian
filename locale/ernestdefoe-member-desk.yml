@@ -5,4 +5,5 @@
 ernestdefoe-member-desk:
   admin:
     page:
+      member_title: Liige
       title: Kasutajad

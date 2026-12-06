@@ -6,3 +6,4 @@ ernestdefoe-surveyor:
   admin:
     sections:
       dashboard: Töölaud
+      links: 'Lingi taastamine'

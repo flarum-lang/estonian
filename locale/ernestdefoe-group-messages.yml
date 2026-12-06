@@ -5,4 +5,7 @@
 ernestdefoe-group-messages:
   forum:
     compose:
+      cannot_reply_text: 'Ei saa sõnumitele vastata'
       group_button: 'Uue grupi sõnum'
+      group_title: 'Uue grupi sõnum'
+      name_label: 'Grupi nimi'

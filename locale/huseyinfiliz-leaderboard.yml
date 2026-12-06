@@ -6,3 +6,5 @@ huseyinfiliz-leaderboard:
   admin:
     tabs:
       general: Üldine
+      maintenance: Hooldus
+      points: Punktid

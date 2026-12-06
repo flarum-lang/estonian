@@ -5,4 +5,6 @@
 ernestdefoe-cuecard:
   admin:
     permissions:
+      manage_global: 'Loo ja muuda üldiseid makrosid'
+      save_personal: 'Salvesta isiklikud makrod'
       use: 'Sisesta üldised makrod'

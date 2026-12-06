@@ -5,4 +5,6 @@
 ernestdefoe-social-groups:
   forum:
     groups:
+      empty_title: 'Gruppe pole veel'
+      search_placeholder: 'Otsi gruppe…'
       title: Grupid

@@ -4,4 +4,7 @@
 
 ernestdefoe-depot:
   forum:
+    nav:
+      all: 'Kõik failid'
+      link: Allalaadimised
     title: Allalaadimised

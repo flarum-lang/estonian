@@ -6,3 +6,6 @@ datlechin-ai-summarize:
   admin:
     permissions:
       summarize_label: 'Kirjuta AI kokkuvõtteid'
+      view_label: 'Vaata AI kokkuvõtteid'
+    settings:
+      auto_per_hour_label: 'Automaatsed kokkuvõtted tunnis'

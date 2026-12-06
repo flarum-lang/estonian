@@ -5,4 +5,7 @@
 huseyinfiliz-language-detection:
   admin:
     dashboard:
+      tab_countries: Riigid
+      tab_languages: Keeled
+      tab_missing: Puudub
       tab_overview: Ülevaade

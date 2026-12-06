@@ -3,6 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 prm-moderation:
+  admin:
+    permissions:
+      ticket_label: 'Ava kasutajatoe pöördumised'
   forum:
     discussion_controls:
       warn: 'Hoiata autorit'

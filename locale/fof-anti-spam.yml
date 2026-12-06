@@ -62,6 +62,10 @@ fof-anti-spam:
         sfs_lookup_help: 'Kui see on sisse lülitatud, siis kontrollitakse sinu foorumisse uute liitunud kasutajate puhul StopForumSpam andmebaasi. Kui kasutajat ei leitud (kasutajanimi, IP aadress, e-post) ja see andmepunkt on sisse lülitatud koos sinu poolt soovitud SFS kindluse tasemega, siis blokeeritakse kasutaja liitumine.'
         sfs_lookup_label: 'Kontrolli liitumisi'
         username_label: 'Kasutajanime spämmikontroll'
+    tabs:
+      content_filter: 'Sisu filter'
+      sign_ups: Liitumised
+      stopforumspam: StopForumSpam
   forum:
     message:
       stopforumspam:

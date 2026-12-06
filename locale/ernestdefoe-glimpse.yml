@@ -4,4 +4,6 @@
 
 ernestdefoe-glimpse:
   admin:
+    hours:
+      6: '6 tundi'
     lifetime: 'Lood kaovad pärast'

@@ -4,4 +4,6 @@
 
 ernestdefoe-member-map:
   admin:
+    permissions:
+      view: 'Vaata liikmete kaarti'
     widget: 'Kus me oleme'

@@ -5,4 +5,5 @@
 ernestdefoe-wardrobe:
   admin:
     settings:
+      flarum_title: 'Flarum (teemat pole)'
       themes_label: 'Teemad, mille hulgast kasutajad saavad valida'

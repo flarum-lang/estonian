@@ -5,4 +5,6 @@
 ramon-backup:
   admin:
     errors:
+      cancel_default: Loobu
+      confirm_default: Kinnita
       generic: 'Midagi läks valesti. Proovi uuesti.'

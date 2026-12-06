@@ -5,4 +5,6 @@
 michaelbelgium-ai-autoreply:
   admin:
     settings:
+      api_key_label: 'API võti'
+      platform_help: 'Vali, mis AI platformi kasutada.'
       platform_label: Platform

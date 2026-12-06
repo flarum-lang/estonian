@@ -5,4 +5,5 @@
 ernestdefoe-steward:
   admin:
     settings:
+      relay_url_label: 'Teenuse URL'
       site_key_label: 'Saidi võti'

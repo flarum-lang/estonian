@@ -7,6 +7,8 @@ huseyinfiliz-notificationhub:
     permissions:
       send_all: 'Saada teavitused kõigile kasutajatele'
       send_user: 'Saada teavitused ühksikutele kasutajatele'
+    recipient_kinds:
+      user: '=> huseyinfiliz-notificationhub.forum.recipient_kinds.user'
     settings:
       add_button: 'Lisa teavituse liik'
       add_notification_type: 'Lisa teavituse liik'

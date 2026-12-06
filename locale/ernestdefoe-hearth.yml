@@ -5,4 +5,5 @@
 ernestdefoe-hearth:
   admin:
     colors:
+      accent_label: Aktsent
       title: Värvid

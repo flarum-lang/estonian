@@ -5,4 +5,5 @@
 tryhackx-magnet-link:
   admin:
     settings:
+      activated_only_label: 'Ainult aktiveeritud kasutajad'
       guest_visible_label: 'Nähtav külalistele'

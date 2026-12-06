@@ -87,6 +87,7 @@ walsgit-recycle-bin:
     search_placeholder: 'Otsi vestlust'
     search_post_help_text: 'Otsib sõnu peidetud postitustest'
     search_post_placeholder: 'Otsi postitust'
+    settings_tab: Seaded
     total_hidden_discussions: 'Peidetud vestlusi kokku'
     total_hidden_posts: 'Peidetud postitusi kokku'
     unknown_date: 'Tundmatu kuupäev'

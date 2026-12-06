@@ -8,6 +8,7 @@ ffans-threadmarks:
       delete_button: '=> core.ref.delete'
       submit_button: '=> ffans-threadmarks.ref.save'
     types:
+      add_button: 'Lisa liik'
       key_heading: '=> ffans-threadmarks.ref.key'
       type_heading: '=> ffans-threadmarks.ref.type'
   forum:

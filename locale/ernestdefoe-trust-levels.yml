@@ -5,4 +5,6 @@
 ernestdefoe-trust-levels:
   lib:
     levels:
-      - Uus
+      0: Uus
+      2: Liige
+      3: Tavaline

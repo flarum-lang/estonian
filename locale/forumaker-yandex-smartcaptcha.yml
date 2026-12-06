@@ -6,3 +6,7 @@ forumaker-yandex-smart-captcha:
   admin:
     sections:
       keys: Võtmed
+      protection: Kaitse
+    settings:
+      site_key: 'Saidi võti'
+      site_key_help: 'Avalik võti'

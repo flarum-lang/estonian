@@ -20,6 +20,7 @@ antoinefr-money:
       moneyfordiscussion: 'Uue vestluse alustamise eest antud raha'
       moneyforlike: 'Postituse meeldimise eest antud raha'
       moneyforpost: 'Uue postituse eest antud raha'
+      moneyname: 'Raha nimi'
       noshowzero: 'Ära näita, kui väärtus on null'
       title: Seaded
   forum:

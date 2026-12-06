@@ -7,6 +7,7 @@ flarum-mcp:
     page:
       access_read: Lugemine
       access_write: Kirjutamine
+      capabilities_failed: 'Nimekirja laadimine ebaõnnestus.'
       chatgpt_title: ChatGPT
       claude_title: Claude
       column_access: Ligipääs

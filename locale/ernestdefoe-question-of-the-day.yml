@@ -5,3 +5,5 @@
 ernestdefoe-question-of-the-day:
   forum:
     nav: 'Päeva küsimused'
+    page:
+      title: 'Päeva küsimud'

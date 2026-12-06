@@ -5,3 +5,5 @@
 nwnuyhs-user-manager:
   admin:
     nav: 'Kasutajate haldamine'
+    tab_cleanup: Puhasta
+    tab_users: Kasutajad

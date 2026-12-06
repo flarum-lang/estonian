@@ -5,8 +5,10 @@
 fof-bookmarks:
   admin:
     settings:
+      discussion_bookmarks: 'Lülita vestluse järjehoidjad sisse'
       independent_button: 'Näita järjehoidja nuppu külgribal'
       independent_button_help: 'Kui see on välja lülitatud, siis on järjehoidja lisamise valik rippmenüüs.'
+      post_bookmarks: 'Postituste järjehoidjate sisselülitamine'
       post_button_position: 'Postituse järjehoidjatesse lisamise nupu asukoht'
       post_button_position_actions: 'Postituse all (kiirtegevused)'
       post_button_position_header: 'Postituse kohal (päis)'

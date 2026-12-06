@@ -5,3 +5,5 @@
 datlechin-placements:
   admin:
     save: Salvesta
+    tabs:
+      campaigns: Kampaaniad

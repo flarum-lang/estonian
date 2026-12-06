@@ -5,3 +5,6 @@
 ernestdefoe-calendar:
   forum:
     nav: Kalender
+    no_events: 'Sündmusi pole tulemas.'
+    page_title: Kalender
+    upcoming: 'Tulevased sündmused'

@@ -4,4 +4,5 @@
 
 ernestdefoe-quickdraw:
   forum:
+    close: 'Sulge kiirtoimingud'
     open: 'Ava kiirtoimingud'

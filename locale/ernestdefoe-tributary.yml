@@ -4,4 +4,5 @@
 
 ernestdefoe-tributary:
   forum:
+    branch_empty: 'Siin pole enam midagi.'
     reply_to: 'Vasta teemas'

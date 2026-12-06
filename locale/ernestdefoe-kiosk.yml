@@ -5,4 +5,6 @@
 ernestdefoe-kiosk:
   lib:
     unlock_types:
+      discussion: Vestlus
       group: Grupp
+      tag: Silt

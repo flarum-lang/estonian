@@ -5,3 +5,6 @@
 ernestdefoe-folio:
   forum:
     export: Ekspordi
+    modal:
+      contents: Sisu
+      format: Vorming

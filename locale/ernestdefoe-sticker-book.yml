@@ -5,3 +5,6 @@
 ernestdefoe-sticker-book:
   forum:
     nav: 'Kleepsude raamat'
+    page:
+      tab:
+        album: 'Minu album'

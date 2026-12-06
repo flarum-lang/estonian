@@ -4,5 +4,7 @@
 
 ernestdefoe-earshot:
   forum:
+    index:
+      title: Podcastid
     nav:
       link: Podcastid

@@ -6,3 +6,6 @@ ernestdefoe-skylight:
   lib:
     sections:
       accent: Aktsent
+      background: Taust
+      tags: 'Sildid nimekirjas'
+      view: 'Vestluste nimekiri'

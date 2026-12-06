@@ -4,6 +4,10 @@
 
 datlechin-simple-tour-guide:
   admin:
+    devices:
+      any: 'Iga seade'
     devices_label: Seadmed
+    move_down: 'Liiguta alla'
+    move_up: 'Liiguta üles'
     settings:
       show_progress_label: 'Näita edenemist'

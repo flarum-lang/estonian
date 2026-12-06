@@ -5,6 +5,7 @@
 flarum-messages:
   admin:
     permissions:
+      delete_own_messages_label: 'Omaenda sõnumite kustutamine'
       send_messages_label: 'Saada privaatsõnumeid'
   forum:
     composer_edit:

@@ -4,4 +4,7 @@
 
 resofire_blog_cards:
   forum:
+    more_participants: '{count}+'
     replies: 'Vastuseid: {count}'
+    show_all_participants: 'Näita kõiki osalejaid'
+    unreadReplies: 'Lugemata vastused: {count}'

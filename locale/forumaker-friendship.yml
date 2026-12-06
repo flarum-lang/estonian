@@ -5,4 +5,6 @@
 forumaker-friendship:
   lib:
     errors:
+      not_friends: 'Sa pole selle kasutajaga sõber'
+      request_not_found: 'Sõbrapäringut ei leitud'
       user_not_found: 'Kasutajat ei leitud'

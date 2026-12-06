@@ -6,3 +6,5 @@ datlechin-ai:
   admin:
     drivers:
       anthropic: Anthropic
+      gemini: 'Google Gemini'
+      openai: OpenAI

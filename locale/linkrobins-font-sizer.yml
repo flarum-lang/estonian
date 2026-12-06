@@ -6,3 +6,6 @@ linkrobins-font-sizer:
   forum:
     header_button:
       label: 'Teksti suurus'
+      title: 'Teksti suurus'
+    modal:
+      title: 'Tekst ja kasutajaliidese suurus'

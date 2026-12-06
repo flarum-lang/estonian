@@ -5,3 +5,5 @@
 ernestdefoe-lectern:
   admin:
     enabled_label: 'Näita dokumente postitustes'
+    type_pdf: PDF
+    types_label: Failitüübid

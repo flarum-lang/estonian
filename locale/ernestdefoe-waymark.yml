@@ -6,6 +6,7 @@ ernestdefoe-waymark:
   forum:
     all_discussions: '=> core.ref.all_discussions'
     discussions: '=> core.ref.discussions'
+    home: Avaleht
     notifications: '=> core.ref.notifications'
     posts: '=> core.ref.posts'
     security: '=> core.ref.security'

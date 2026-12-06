@@ -4,4 +4,5 @@
 
 ernestdefoe-detour:
   views:
+    gone_title: 'See lehekülg on leitud'
     not_found_title: 'Lehekülge ei leitud'

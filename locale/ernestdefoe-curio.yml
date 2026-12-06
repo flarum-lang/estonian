@@ -4,5 +4,9 @@
 
 ernestdefoe-curio:
   forum:
+    progress:
+      label: Edenemine
+      none: 'Pole määratud'
     status:
+      trade: 'Avatud vahetamiseks'
       wishlist: 'Soovide nimekiri'

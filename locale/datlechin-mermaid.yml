@@ -6,3 +6,5 @@ datlechin-mermaid:
   admin:
     settings:
       theme_label: 'Diagrammi teema'
+      theme_options:
+        flarum: 'Sobita foorumi teemaga'

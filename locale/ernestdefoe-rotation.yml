@@ -4,4 +4,6 @@
 
 ernestdefoe-rotation:
   lib:
+    charts_nav: 'Muusika graafikud'
     level: 'Tase {level}'
+    profile_tab: Muusika

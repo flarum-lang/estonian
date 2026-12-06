@@ -6,3 +6,6 @@ ralkage-ad-management:
   admin:
     nav:
       title: 'Reklaamide haldamine'
+    tabs:
+      ads: Reklaamid
+      settings: Seaded

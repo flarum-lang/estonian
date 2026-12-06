@@ -5,3 +5,7 @@
 ernestdefoe-community-goals:
   forum:
     nav: Eesmärgid
+    page:
+      coming_up: Tulemas
+      running: 'Käib praegu'
+      title: 'Kogukonna eesmärgid'

@@ -6,3 +6,6 @@ ernestdefoe-scribe:
   lib:
     buttons:
       bold: Rasvane
+      italic: Kaldkiri
+      strike: Mahatõmmatud
+      underline: Allajoonitud

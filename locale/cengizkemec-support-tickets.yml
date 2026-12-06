@@ -4,4 +4,6 @@
 
 cengizkemec-support:
   admin:
+    email_notifications: 'E-posti teavitused'
+    settings: Seaded
     title: 'Kasutajatoe piletid'

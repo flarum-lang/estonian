@@ -5,4 +5,6 @@
 forumaker-profile-cover:
   admin:
     sections:
+      general: Üldine
       thumbnails: Pisipildid
+    thumbnails: 'Loo pisipilt'

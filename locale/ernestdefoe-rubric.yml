@@ -3,6 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-rubric:
+  forum:
+    choose_prefix: Eesliide
+    choose_prefix_required: 'Vali eesliide'
   lib:
     gambits:
       prefix:

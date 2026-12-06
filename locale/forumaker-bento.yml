@@ -5,4 +5,5 @@
 forumaker-bento:
   admin:
     settings:
+      layout: 'Menüü stiil'
       section_layout: Välimus

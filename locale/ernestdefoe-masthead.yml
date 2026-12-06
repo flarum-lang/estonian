@@ -5,3 +5,5 @@
 ernestdefoe-masthead:
   forum:
     compose: 'Alusta vestlust'
+    nav:
+      home: Avaleht

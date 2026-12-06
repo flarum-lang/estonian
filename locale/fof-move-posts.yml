@@ -11,6 +11,8 @@ fof-move-posts:
   admin:
     permissions:
       move_posts: '=> fof-move-posts.ref.move_posts'
+    settings:
+      moved_first_post_content: 'Liigutatud vestluse (esimene postitus) sisu'
   forum:
     badge:
       first_moved_tooltip: Liigutatud

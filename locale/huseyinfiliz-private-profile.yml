@@ -6,6 +6,8 @@ huseyinfiliz-private-profile:
   admin:
     settings:
       default_visibility_label: 'Admini profiili nähtus'
+      mode_label: 'Kes juhib profiili nähtavust?'
+      mode_member: 'Liikmed otsustavad'
   forum:
     profile_is_private: 'See profiil on privaatne.'
     user:

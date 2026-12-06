@@ -5,3 +5,5 @@
 quasimo-tag-sidebar:
   forum:
     edit_button: 'Muuda külgriba'
+    modal_title: 'Muuda külgriba: {tag}'
+    sidebar_label_html: 'Külgriba sisu (HTML)'

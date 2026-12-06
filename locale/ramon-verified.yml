@@ -110,6 +110,7 @@ ramon-verified:
     document_types:
       driver: Juhiluba
       other: Muu
+      passport: Pass
     popover:
       learn_more: 'Loe lisa'
     tooltip: 'Kinniattud konto'

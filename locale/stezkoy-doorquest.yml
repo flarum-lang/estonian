@@ -5,4 +5,6 @@
 stezkoy-doorquest:
   forum:
     sign_up:
+      answer_placeholder: 'Sinu vastus'
+      invalid_answer: 'Vale vastus. Palun proovi uuesti.'
       question_label: Küsimus

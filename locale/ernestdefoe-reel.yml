@@ -5,3 +5,5 @@
 ernestdefoe-reel:
   forum:
     button: 'Lisa GIF'
+    search_placeholder: 'Otsi GIF-e'
+    title: 'Lisa GIF'

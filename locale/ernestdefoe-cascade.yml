@@ -5,4 +5,7 @@
 ernestdefoe-cascade:
   forum:
     preset:
+      follow_forum: 'Kasuta foorumi vaikeväärtust'
       heading: 'Uudisvoo stiil'
+    reactions:
+      thumbsup: Meeldib

@@ -5,4 +5,6 @@
 ernestdefoe-festoon:
   lib:
     looks:
+      easter: Lihavõttepühad
       newyear: 'Uus aasta'
+      valentines: Valentinipäev

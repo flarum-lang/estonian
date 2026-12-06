@@ -4,4 +4,6 @@
 
 ernestdefoe-importer:
   admin:
+    mode_connect: 'Ühenda andmebaasiga'
+    source: 'Allika platform'
     title: 'Impordi foorum'

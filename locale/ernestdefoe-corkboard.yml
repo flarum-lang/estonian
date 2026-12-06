@@ -5,4 +5,6 @@
 ernestdefoe-corkboard:
   lib:
     template:
+      content: 'Sisu kalender'
+      event: 'Sündmuse planeerimine'
       simple: Lihtne

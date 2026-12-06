@@ -5,4 +5,5 @@
 ralkage-linked-accounts:
   admin:
     tabs:
+      logs: 'Tegevuste logi'
       settings: Seaded

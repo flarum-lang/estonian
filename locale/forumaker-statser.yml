@@ -6,3 +6,4 @@ forumaker-statser:
   forum:
     widget:
       online_users: Veebis
+      online_users_count: '{count, plural, one {# kasutaja} other {# kasutajat}}'

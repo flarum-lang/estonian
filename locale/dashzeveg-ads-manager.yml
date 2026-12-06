@@ -5,3 +5,5 @@
 dashzeveg-ads-manager:
   admin:
     ad_header_top_enabled_label: 'Lülita sisse'
+    ad_header_top_random_label: Juhuslik
+    ad_header_top_show_on_index_page_label: 'Näita avalehel'

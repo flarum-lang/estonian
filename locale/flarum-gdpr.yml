@@ -2,6 +2,12 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-gdpr/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      user:
+        gdpr_deleted: 'Kustutati {username} andmed'
+        gdpr_exported: 'Eksporditi {username} andmed'
 flarum-gdpr:
   admin:
     gdpr_page:
@@ -31,10 +37,17 @@ flarum-gdpr:
         'yes': Jah
     nav:
       gdpr_button: 'GDPR-i integreerimised'
+      gdpr_title: '=> flarum-gdpr.admin.gdpr_page.description'
     permissions:
       process_erasure: 'Protsessi kustutamise nõuded'
       process_export_for_others: 'Küsi ja hangi andmete eksporte teistele kasutajatele'
       see_anonymized_user_badges: 'Vaata anonümiseeritud kasutajate silte'
+    sections:
+      anonymization:
+        description: 'Kuidas anonümiseeritud kasutajaid nimetatakse pärast nende andmete kustutamist.'
+        label: Anonümiseerimine
+      overview:
+        label: 'Andmete ülevaade'
     settings:
       allow_anonymization: 'Luba kustutamise päringute korral anonümiseerimine'
       allow_anonymization_help: 'Vaikimisi valik ja enamikes kogukondades soovitatud valik. Selles režiimis säilitatakse postitused ja vestlused nii palju kui GDPR võimaldab, aga kõik info, mille järgi kasutajat on võimalik tuvastada eemaldatakse.'
@@ -50,6 +63,12 @@ flarum-gdpr:
       gdpr_page:
         help_text: 'Enne, kui otsustad, millist toimingut sa oma foorumis kasutad, on oluline, et sa mõistad, mis andmed on kaasatud ning kuidas neid käsitletakse nii anonümiseerimisel kui ka kustutamisel. Vaata GDPR ülevaadet, et mõista kuidas andmeid käsitletakse ja mis valikulised lisaprogrammid on registreerinud andmed selle lisaprogrammi alla.'
         title: 'Andmete integreerimine ja tegevused'
+    userlist:
+      columns:
+        user_actions:
+          data_export:
+            button: Ekspordi
+            tooltip: 'Ekspordi kasutaja {username} andmed'
   email:
     confirm_erasure:
       subject: 'Kinnita oma konto kustutamise nõue'
@@ -132,3 +151,7 @@ flarum-gdpr:
       request_button: 'Nõude ZIP-fail'
       text: "Sinu jaoks valmistatakse ZIP-fail. Kui see on valmis, siis saadetakse sulle teavitus allalaadimise lingiga. Link on aktiivne üks päev.\n"
       title: 'Ekspordi kasutaja {username} andmed'
+  views:
+    confirm_erasure:
+      submit_button: 'Kinnita kustutamine'
+      title: 'Kinnita konto kustutamine'
