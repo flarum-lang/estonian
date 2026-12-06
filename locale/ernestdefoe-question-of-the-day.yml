@@ -6,4 +6,5 @@ ernestdefoe-question-of-the-day:
   forum:
     nav: 'Päeva küsimused'
     page:
+      none_title: 'Täna pole veel küsimusi'
       title: 'Päeva küsimud'
