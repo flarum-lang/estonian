@@ -6,4 +6,5 @@ linkrobins-mobile-logo:
   admin:
     settings:
       source_label: 'Millist pilti näidata'
+      source_logo: 'Foorumi logo'
       title: 'Mobiili logo'

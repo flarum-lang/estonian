@@ -4,5 +4,6 @@
 
 ernestdefoe-giveaways:
   api:
+    category_name_required: 'Kategooria nimi on nõutud.'
     prize_required: 'Auhind on nõutud.'
     title_required: 'Pealkiri on nõutud.'

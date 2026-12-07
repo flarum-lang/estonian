@@ -7,4 +7,5 @@ ernestdefoe-depot:
     nav:
       all: 'Kõik failid'
       link: Allalaadimised
+      mine: 'Minu failid'
     title: Allalaadimised

@@ -6,5 +6,6 @@ linkrobins-markdown-widget:
   admin:
     settings:
       description_label: Kirjeldus
+      description_placeholder: 'Enne postitamist loe seda'
       title_label: Pealkiri
       title_placeholder: 'Teretulemast meie kogukonda!'

@@ -4,6 +4,8 @@
 
 mrcaspan-flarum2-events-calendar:
   forum:
+    banner:
+      edit: 'Muuda kuupäeva'
     button:
       landing: '{Events} kalender'
       post_game: 'Postitus {Event}'

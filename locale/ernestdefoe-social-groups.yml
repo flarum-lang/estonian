@@ -5,6 +5,7 @@
 ernestdefoe-social-groups:
   forum:
     groups:
+      empty_search: 'Ükski grupp ei vasta sinu otsingule.'
       empty_title: 'Gruppe pole veel'
       search_placeholder: 'Otsi gruppe…'
       title: Grupid

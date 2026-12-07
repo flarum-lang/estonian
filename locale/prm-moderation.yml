@@ -6,6 +6,8 @@ prm-moderation:
   admin:
     permissions:
       ticket_label: 'Ava kasutajatoe pöördumised'
+    settings:
+      monitor_all_users_label: 'Jälgi kõiki kasutajaid'
   forum:
     discussion_controls:
       warn: 'Hoiata autorit'

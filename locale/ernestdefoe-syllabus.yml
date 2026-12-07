@@ -9,5 +9,6 @@ ernestdefoe-syllabus:
       template: Mall
       templates:
         classic: Klassikaline
+        modern: Kaasaegne
     kiosk:
       course: Kursus

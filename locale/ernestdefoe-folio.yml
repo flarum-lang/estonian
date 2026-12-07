@@ -8,3 +8,4 @@ ernestdefoe-folio:
     modal:
       contents: Sisu
       format: Vorming
+      scope_first: 'Ainult esimene postitus'

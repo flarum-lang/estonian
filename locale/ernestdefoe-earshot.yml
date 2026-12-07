@@ -4,7 +4,10 @@
 
 ernestdefoe-earshot:
   forum:
+    hero:
+      podcast: Podcast
     index:
+      latest: 'Viimane {date}'
       title: Podcastid
     nav:
       link: Podcastid

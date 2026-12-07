@@ -26,6 +26,7 @@ linkrobins-wiki:
       title_edit: 'Muuda kategooriat'
       title_new: 'Uus kategooria'
     index_layout:
+      heading: 'Viki avaleht'
       per_category_label: 'Artikleid kategoorias'
     layout:
       heading: Paigutus

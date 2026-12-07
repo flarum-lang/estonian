@@ -9,3 +9,4 @@ ernestdefoe-group-messages:
       group_button: 'Uue grupi sõnum'
       group_title: 'Uue grupi sõnum'
       name_label: 'Grupi nimi'
+      recipients_label: 'Lisi inimesi'

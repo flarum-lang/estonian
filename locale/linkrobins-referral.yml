@@ -7,4 +7,5 @@ linkrobins-referral:
     profile:
       copy: Kopeeri
       invite_code_title: 'Sinu kutse kood'
+      qr_button: 'QR kood'
       tab: Viitajad

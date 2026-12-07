@@ -8,3 +8,4 @@ prm-forum-activity:
       feature_label: 'Tõsta vestlus esile'
     settings:
       default_tab_label: 'Vaikimisi tegevuste kaart'
+      default_tab_newest: 'Uued teemad'

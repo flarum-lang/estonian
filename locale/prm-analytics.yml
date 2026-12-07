@@ -4,5 +4,7 @@
 
 prm-analytics:
   admin:
+    range:
+      label: Vahemik
     refresh: Värskenda
     title: Analüütika

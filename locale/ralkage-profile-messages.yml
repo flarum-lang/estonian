@@ -10,3 +10,4 @@ ralkage-profile-messages:
   forum:
     user:
       messages_link: Profiilisõnumid
+      messages_load_more_button: 'Laadi lisa'

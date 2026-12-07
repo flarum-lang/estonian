@@ -6,3 +6,4 @@ ernestdefoe-stepwise:
   admin:
     settings:
       currency_label: Valuuta
+      photo_max_mb_label: 'Suurim foro üleslaadimine (MB)'

@@ -5,4 +5,5 @@
 ernestdefoe-tier-lists:
   admin:
     settings:
+      max_items: 'Enim kirjeid ühes nimekirjas'
       tag_none: 'Silti pole'

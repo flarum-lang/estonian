@@ -4,5 +4,7 @@
 
 ernestdefoe-dossier:
   api:
+    end_before_start: 'Lõpp on enne algust.'
     invalid: 'See pole kehtiv.'
+    invalid_kind: 'Vali liik.'
     required: 'Täida see.'

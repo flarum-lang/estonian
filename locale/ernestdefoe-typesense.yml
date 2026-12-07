@@ -6,3 +6,4 @@ ernestdefoe-typesense:
   admin:
     host_label: Host
     port_label: Port
+    protocol_label: Protokoll

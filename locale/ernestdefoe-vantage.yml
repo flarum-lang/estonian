@@ -4,6 +4,7 @@
 
 ernestdefoe-vantage:
   forum:
+    loading: 'Sinu statistika laadimine…'
     nav: Statistika
     page_title: 'Kasutaja {username} statistika'
     session_item: 'Sinu statistika'

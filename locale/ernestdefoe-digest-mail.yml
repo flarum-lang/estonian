@@ -6,3 +6,5 @@ ernestdefoe-digest-mail:
   forum:
     settings:
       frequency_daily: Igapäevane
+      frequency_monthly: Igakuine
+      saved: Salvestatud

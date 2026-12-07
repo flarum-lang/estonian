@@ -6,6 +6,7 @@ ffans-bbcode-studio:
   admin:
     actions:
       create: 'Loo mall'
+      delete: 'Kustuta mall'
       edit: 'Muuda malli'
     page:
       empty: 'Malle pole.'

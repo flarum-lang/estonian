@@ -4,5 +4,7 @@
 
 ernestdefoe-spoiler-shield:
   lib:
+    chapter: 'Peatükk {number}'
     finished: Lõpetatud
     later: hiljem
+    season: 'Hooaeg {number}'

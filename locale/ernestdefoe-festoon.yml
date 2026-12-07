@@ -6,5 +6,6 @@ ernestdefoe-festoon:
   lib:
     looks:
       easter: Lihavõttepühad
+      halloween: Halloween
       newyear: 'Uus aasta'
       valentines: Valentinipäev

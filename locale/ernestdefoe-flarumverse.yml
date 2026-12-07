@@ -6,3 +6,4 @@ ernestdefoe-flarumverse:
   forum:
     page:
       all_forums: 'Kõik foorumid'
+      load_more: 'Laadi lisa'

@@ -5,3 +5,5 @@
 ernestdefoe-discussion-participants:
   forum:
     modal_title_loading: Osalejad
+    next_page: 'Järgmine leht'
+    previous_page: 'Eelmine leht'
