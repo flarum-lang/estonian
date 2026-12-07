@@ -30,3 +30,8 @@ fof-analytics:
         email: 'Jälgi e-maili järgi'
         none: 'Ära jälgi'
         username: 'Jälgi kasutajanime järgi'
+  forum:
+    consent:
+      cookies:
+        gat: 'Piirab kui sageli andmeid Google-le saadetakse.'
+        pk_ref: 'Salvestab, kuidas sa saidile jõudsid.'

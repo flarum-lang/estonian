@@ -2,9 +2,18 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-subscriptions/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+core:
+  email:
+    notification:
+      types:
+        newPost: 'Uued postitused vestluses, mida sa jälgid'
 flarum-subscriptions:
   email:
     new_post:
+      html:
+        body: "{poster_display_name} postitas vestlusesse, mida sa jälgid: [{title}]({url}).\n\nSe ei saa uusi teavitusi enne, kui oled vestlust vaadanud.\n"
+      plain:
+        body: "{poster_display_name} postitas vestlusesse, mida sa jälgid: {title}.\n\nUute postituste vaatamiseks heida pilk järgmisele lingile:\n{url}\n\n---\n\n{content}\n\n---\n\nSe ei saa uusi teavitusi enne, kui oled vestlust vaadanud.\n"
       subject: '[Uus postitus] {title}'
   forum:
     badge:
@@ -21,6 +30,7 @@ flarum-subscriptions:
     notifications:
       new_post_text: '{username} postitas'
     settings:
+      follow_after_create_label: 'Jälgi automaatselt vestlusi, mida ma ise loon'
       follow_after_reply_label: 'Jälgi neid vestlusi, milles ma osalen'
       notify_for_all_posts_label: 'Teavita igast uuest postitusest ainult siis, kui see on viimane postitus vestluses'
       notify_new_post_label: 'Keegi postitab teemasse, mida ma jälgin'
@@ -33,9 +43,16 @@ flarum-subscriptions:
       ignoring_option: '=> flarum-subscriptions.ref.ignoring'
       ignoring_text: 'Peida vestluste nimekirjast ja ära kunagi teavita.'
       not_following_button: 'Ei jälgi'
+      not_following_option: '=> flarum-subscriptions.forum.sub_controls.not_following_button'
       not_following_text: 'Teavita ainult siis, kui mind @mainitakse.'
       notify_alert_tooltip: 'Teavita uutest postitustest foorumi veebilehel'
       notify_email_tooltip: 'Teavita uutest postitustest meili teel'
+  lib:
+    gambits:
+      discussions:
+        subscription:
+          following_key: jälgimine
+          ignoring_key: ignoreerin
   ref:
     follow: Jälgi
     following: Jälgitud

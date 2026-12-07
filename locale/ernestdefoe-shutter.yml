@@ -16,10 +16,57 @@ ernestdefoe-shutter:
     vote:
       not_running: 'See foto pole võistlusel.'
   forum:
+    block:
+      judges_only: 'Selle võistluse tulemuse otsustavad kohtunikud.'
+      kind_vote: hääleta
+      not_voting: 'Hääletamine pole avatud.'
     composer:
       add: Fotovõistlus
+    contests:
+      past: Otsustatud
+      title: Fotovõistlused
     controls:
       edit: 'Muuda fotovõistlust'
+    editor:
+      atrium_none: 'Ära avalda'
+      delete: 'Kustuta võistlus'
+      entries_per_member: 'Fotosid liikme kohta'
+      judges: Kohtunikud
+      judges_placeholder: 'komadega eraldatud kasutajanimed'
+      remove_draft: 'Pole võistlus'
+      rules: 'Teemad ja reeglid'
+      save: 'Salvesta võistlus'
+      schedule: Graafik
+      title_edit: 'Muuda fotovõistlust'
+      title_new: 'Alusta fotovõistlust'
+      use: 'Kasuta neid seadeid'
+      voting_close_at: 'Hääletamine lõpetatakse'
+      who_enters: 'Kes saab siseneda'
+    entry:
+      my_score: '{score} / 10'
+      status:
+        approved: Heakskiidetud
+        disqualified: Diskvalifitseeritud
+        pending: 'Ootab heakskiitu'
+    integrity:
+      reason:
+        no_posts: 'Pole kunagi postitatud'
+      restore: Taasta
+    lightbox:
+      approve: 'Kiida heaks'
+      cancel: Loobu
+      close: Sulge
+      delete: Kustuta
+      disqualify: Diskvalifitseeri
+      edit: 'Muuda pealkirja'
+      fullscreen: Täisekraan
+      info: 'Näita üksikasju'
+      next: 'Järgmine foto'
+      pause: 'Peata slaidiseanss'
+      play: 'Esita slaidiseanss'
+      previous: 'Eelmine foto'
+      save: Salvesta
+      your_score: 'Sinu punktid'
     nav: Fotovõistlused
     notifications:
       placed: 'Sinu foto sai {place} koha!'
@@ -44,6 +91,10 @@ ernestdefoe-shutter:
       closed: Otsustatud
       upcoming: 'Avatakse varsti'
       voting: Hääletamine
+    submit:
+      photo_title: Pealkiri
+      send: 'Sisesta foto'
+      title: 'Sisesta võti'
   lib:
     place:
       1: '1.'

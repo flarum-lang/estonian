@@ -2,6 +2,14 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-byobu/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+core:
+  email:
+    notification:
+      types:
+        byobuMadePublic: 'Privaatsed vestlused, milles sa oled tehakse avalikuks'
+        byobuPrivateDiscussionAdded: 'Lisatakse privaatsesse vestlusesse'
+        byobuPrivateDiscussionCreated: 'Uued privaatsed vestlused, millesse sa kuulud'
+        byobuPrivateDiscussionReplied: 'Uued postitused privaatses vestluses, milles sa oled'
 fof-byobu:
   admin:
     permission:
@@ -54,7 +62,7 @@ fof-byobu:
     hero:
       title: '=> fof-byobu.forum.nav.nav_item'
     input:
-      search_recipients: 'Osaleja valimiseks hakka kasutajanime trükkima...'
+      search_recipients: 'Osaleja valimiseks trüki esimesed {count, plural, one {märk} other {# märki}}...'
     labels:
       recipients: '{count, plural, one {{count} osaleja} other {{count} osalejat}}'
     modal:
@@ -96,3 +104,12 @@ fof-byobu:
       dropdown_label: 'Privaatsed vestlused'
       settings:
         block_pd: 'Blokeeri privaatsed vestlused'
+  lib:
+    gambits:
+      allows-pd:
+        hint: jah
+      byobu:
+        hint: 'saaja kasutajanimi'
+        key: byobu
+      private:
+        key: privaatne
