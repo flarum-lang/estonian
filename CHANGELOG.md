@@ -208,7 +208,7 @@ CHANGELOG
 * [`flarum/mcp`](https://github.com/flarum/mcp) (1 added, 28% complete)
 * [`flarum/messages`](https://github.com/flarum/messages) (1 added, 7% complete)
 * [`flarum/tags`](https://github.com/flarum/tags) (6 added, 100% complete)
-* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (3 added, 31% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (3 added, 28% complete)
 * [`fof/ban-ips`](https://github.com/FriendsOfFlarum/ban-ips) (6 added, 100% complete)
 * [`fof/best-answer`](https://github.com/FriendsOfFlarum/best-answer) (20 added, 7 changed, 100% complete)
 * [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (6 added, 83% complete)
