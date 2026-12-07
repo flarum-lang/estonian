@@ -2,14 +2,28 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-sticky/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      discussion:
+        stickied: 'Kinnitatud vestlus {discussion}'
+        unstickied: 'Vestluse {discussion} kinnitus eemaldati'
 flarum-sticky:
   admin:
     permissions:
       sticky_discussions_label: 'Vestluste nööpnõelastamine'
     sections:
       excerpts:
+        description: 'Vestluste nimekirjas näidatakse lugemata kinnitatud postituse kohta vestluste nimekirjas lisainfot.'
         label: Väljavõtted
+      pinning:
+        description: 'Kus kinnitatud vestlus näidatakse kõigi vestluse lehel.'
+        label: Kinnitamine
     settings:
+      enable_display_excerpt: 'Kui kinnitatud vestlus on lugemata, siis näidatakse esimesest postitusest väljavõtet'
+      only_sticky_unread_discussions_help: 'Kõikide vestluste lehel näidatakse lugemata kinnitatud vestlusi kõige üleval ja loetud kinnitatud vestlused on allpool nagu kõik teised vestlused.'
+      only_sticky_unread_discussions_label: 'Kinnita ainult lugemata vestluseid'
+      pin_sticky_on_all_discussions_help: 'Kui see on sisselülitatud (vaikimisi on sees), siis kinnitatud sõnumeid näidatakse kõikide vestluste lehel kõige üleval. Kui see on välja lülitatud, siis näidatakse neid tavapärases kohas. Siltide lehel on kinnitatud lehed alati nimekirja alguses sõltumata sellest valikust siin.'
       pin_sticky_on_all_discussions_label: 'Kinnita vestlus kõigi vestluste lehel'
   forum:
     badge:
@@ -20,5 +34,10 @@ flarum-sticky:
     post_stream:
       discussion_stickied_text: '{username} lisas vestlusele nööpnõela, {time}.'
       discussion_unstickied_text: '{username} võttis vestluselt nööpnõela, {time}.'
+  lib:
+    gambits:
+      discussions:
+        sticky:
+          key: kinnitatud
   ref:
     sticky: 'Pane nööpnõel'

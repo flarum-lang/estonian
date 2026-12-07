@@ -2,26 +2,186 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-messages/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+core:
+  email:
+    notification:
+      types:
+        messageReceived: 'Sulle saadetud sõnumid'
+flarum-audit:
+  lib:
+    browser:
+      dialog:
+        group_added: 'Lisas grupi {group_id} privaatsesse vestlusesse'
+        group_posted: 'Saatis privaatsõnumi grupile {group_id}'
+        group_removed: 'Eemaldas grupi {group_id} privaatsest vestlusest'
+        group_started: 'Alustas privaatset vestlust grupiga {group_id}'
+        member_added: 'Lisas kasutaja {username} privaatsesse vestlusse'
+        member_removed: 'Eemaldas kasutaja {username} privaatsest vestlusest'
+        message_deleted: 'Kustutas jäädavalt kasutaja {username} privaatsõnumi'
+        message_edited: 'Muutis kasutaja {username} privaatsõnumit'
+        message_hidden: 'Kustutas kasutaja {username} privaatsõnumi'
+        message_restored: 'Taastas kasutaja {username} privaatsõnumi'
+        posted: 'Saatis privaatsõnumi kasutajale {username}'
+        started: 'Alustas privaatset vestlust kasutajaga {username}'
+flarum-gdpr:
+  lib:
+    data:
+      messages:
+        anonymize_description: 'Aadressid, millelt su privaatsõnumid on saadetud on eemaldatud. Sõnumid on alles.'
+        delete_description: 'Sinu privaatsõnumid on kustutatud.'
+        export_description: 'Sinu privaatsõnumid koos saatmise aja ja saatja aadressiga.'
 flarum-messages:
   admin:
     permissions:
+      delete_messages_forever_label: 'Kustuta sõnumid jäädavaks'
       delete_own_messages_label: 'Omaenda sõnumite kustutamine'
       edit_own_messages_label: 'Omaenda sõnumite muutmine'
+      message_groups_label: 'Alusta vestlust gruppidega'
+      message_users_without_permission_label: 'Sõnumi saatmine kasutajale, kellel pole sõnumite saatmise õigust'
       remove_members_label: 'Eemalda grupivestlustest'
       send_messages_label: 'Saada privaatsõnumeid'
+      view_ips_label: 'Vaata sõnumite IP aadresse'
+    sections:
+      groups:
+        description: 'Mitme kasutajaga samal ajal alustatud vestlused.'
+        label: Grupivestlused
+    settings:
+      allow_group_names_label: 'Luba liikmetel grupi vestlusi ümbernimetada'
+      max_recipients_label: 'Saajaid sõnumi kohta'
+      recipient_groups_label: 'Grupid, mis võivad sõnumeid saada'
+  email:
+    message_received:
+      subject: '{user_display_name} saatis sulle sõnumi'
   forum:
+    add_members_modal:
+      title: 'Lisa inimesi sellele vestlusele'
+    compose_link:
+      cannot_send_message_text: 'Sul pole õigusi sõnumite saatmiseks.'
+      more_recipients_text: '{count, plural, one {veel #} other { veel #}}'
+    composer:
+      discard_confirmation: 'Sa pole oma sõnumit saatnud. Oled sa kindel, et soovid sellest loobuda?'
+      placeholder: 'Kirjuta sõnum...'
+      recipients: Saajad
+      submit_button: 'Saada sõnum'
+      title: 'Uus sõnum'
+      to: 'Saaja:'
     composer_edit:
       discard_confirmation: '=> core.forum.composer_edit.discard_confirmation'
       submit_button: '=> core.ref.save_changes'
+      title: 'Muuda sõnumit'
     dialog_list:
+      group_last_message_preview: '{username}: {content}'
       load_more_button: '=> core.ref.load_more'
+      mark_as_read_tooltip: 'Märgi loetuks'
+      own_last_message_preview: 'Sina: {content}'
+      title: Sõnumid
+      unread_count_text: '{count} lugemata'
+      view_all: 'Vaata kõiki sõnumeid'
+    dialog_section:
+      back_label: 'Mine tagasi'
+      cannot_reply_text: 'See kasutaja ei saa vastata'
+      controls:
+        add_members_button: 'Lisa inimesi'
+        details_button: Üksikasjad
+        leave_button: 'Lahku vestlusest'
+        rename_button: 'Nimeta vestlus ümber'
+      details_modal:
+        add_members_button: 'Lisa inimesi või gruppe'
+        created_at: 'Loomise kuupäev'
+        recipients: Osalajad
+        remove_button: 'Eemalda {name}'
+        title: 'Vestluse üksikasjad'
+      members_button: '{count, plural, one {# liige} other {# liiget}}'
+    header:
+      dropdown_tooltip: Sõnumid
+    index:
+      messages_link: Sõnumid
+    index_sort:
+      latest_button: Viimased
+      newest_button: Uusimad
+      oldest_button: Vanimad
     message:
+      deleted_text: 'See sõnum kustuti.'
       edited_text: '=> core.forum.post.edited_text'
       edited_tooltip: '=> core.forum.post.edited_tooltip'
+      read_status:
+        read_by_everyone_tooltip: 'Kõigi poolt loetud'
+        read_tooltip: Loetud
+        sent_tooltip: Saadetud
     message_controls:
+      delete_button: Kustuta
+      delete_confirmation: 'Oled sa kindel, et soovid selle sõnumi kustutada? Seda tegevust ei saa tagasi võtta.'
       delete_forever_button: '=> core.ref.delete_forever'
+      delete_forever_confirmation: 'Oled sa kindel, et soovid selle sõnumi jäädavalt kustutada? Seda tegevust ei saa tagasi võtta.'
       edit_button: '=> core.ref.edit'
       restore_button: '=> core.ref.restore'
     messages_page:
+      cannot_send_message_button: 'Ei saa sõnumit saata'
+      empty_text: 'Uusi sõnumeid pole'
+      hero:
+        subtitle: 'Sinu privaatsed vestlused teiste kasutajatega'
+        title: Sõnumeid
+      mark_all_as_read_tooltip: 'Märgi kõik loetuks'
+      refresh_tooltip: Värskenda
+      send_message_button: 'Saada sõnum'
       stream:
+        groups_added_text: '{username} lisas {groups}'
+        groups_removed_text: '{username} eemaldas {groups}'
+        load_next_button: 'Laadi järgmised sõnumid'
+        load_previous_button: 'Laadi eelmised sõnumid'
+        name_removed_text: '{username} eemaldas vestluse nime'
+        renamed_text: '{username} nimetas vestluse ümber. Uus nimi “{name}”'
+        start_of_the_conversation: 'Alusta vestlust'
         time_lapsed_text: '=> core.forum.post_stream.time_lapsed_text'
+        user_left_text: '{username} lahkus vestlusest'
+        users_added_text: '{username} lisas {users}'
+        users_removed_text: '{username} eemaldas {users}'
+      title: Sõnumid
+    notifications:
+      message_liked_text: 'Kasutajale {username} meeldis sinu sõnum'
+      message_received_text: 'Sõnum kasutajalt {user}'
+    read_by_modal:
+      title: 'Loetud:'
+    recipient_selection_modal:
+      cannot_reply_text: 'Ei saa sõnumitele vastata'
+      groups_heading: Grupid
+      refuses_new_messages_text: 'Ei võta uusi sõnumeid vastu'
+      title: 'Vali selle sõnumi saajad'
+    rename_dialog_modal:
+      name_label: Nimi
+      submit_button: Salvesta
+      title: 'Nimeta vestlus ümber'
+    search_source:
+      conversation_with: 'Vestlused kasutajaga {username}'
+      heading: Sõnumid
+    settings:
+      notify_message_liked_label: 'Kellelegi meeldis üks mu sõnumitest'
+      notify_message_received_label: 'Keegi saatis mulle sõnumi'
+      privacy_disclose_read_receipts_label: 'Näita teistele, kui ma olen nende sõnumeid lugenud (ja näe, millal nad on minu omi lugenud)'
+      privacy_refuse_new_messages_help: 'Foorumi personal saab ikka sulle sõnumeid saata ja vestlused, milles sa oled saavad ikka jätkuda.'
+      privacy_refuse_new_messages_label: 'Ära luba teistel minuga privaatseid vestlusi alustada'
+    user_controls:
+      cannot_reply_text: 'See kasutaja ei saa vastata'
+      refuses_new_messages_text: 'See kasutaja ei võta uusi sõnumeid vastu'
+      send_message_button: 'Saada sõnum'
+  lib:
+    add_yourself_message: 'Sa ei saa iseennast vestlusele lisada.'
+    cannot_bring_back_message: 'Ainult vestluse alustaja või moderaator saab tagasi tuua kasutaja, kes lahkus või eemaldati.'
+    dialog:
+      group_title: '{names}{others, plural, =0 {} other { +#}}'
+      private_group_title: 'Privaatne vestlus'
+      title: 'Sõnum kasutajale {username}'
+    groups_unavailable_message: 'Need grupid ei saa sõnumeid vastu võtta.'
+    no_other_members_message: 'Selles vestluses pole mitte kedagi teist.'
+    not_members_message: 'Vestlusest saab eemaldada ainult neid, kes juba on vestluses.'
+    recipient_cannot_reply_message: '{username} ei saa sõnumitele vastata.'
+    recipient_refuses_message: '{username} ei võta uusi sõnumeid vastu.'
+    recipient_unavailable_message: '{username} ei saa sõnumeid vastu võtta.'
+    remove_yourself_message: 'Enda vestlusest eemaldamiseks lihtsalt lahku.'
+    too_many_groups_message: 'Sõnum saab minna maksimaalselt {count} grupile.'
+    too_many_recipients_message: '{count, plural, one {Sõnum võib minna ainult ühele liikmele.} other {Sõnum võib minna maksimaalselt # liikmele.}}'
+flarum-statistics:
+  admin:
+    statistics:
+      dialog_replies_heading: 'Privaatsõnumi vastuseid'
+      dialogs_heading: 'Privaatsõnumid algasid'

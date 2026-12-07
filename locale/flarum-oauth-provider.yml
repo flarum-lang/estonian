@@ -2,6 +2,11 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-oauth-provider/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-gdpr:
+  lib:
+    data:
+      connectedapplications:
+        anonymize_description: '=> flarum-gdpr.lib.data.connectedapplications.delete_description'
 flarum-oauth-provider:
   admin:
     clients:
@@ -19,6 +24,7 @@ flarum-oauth-provider:
       redirects_column: 'Ümbersuunamise URI-d'
       self_registered:
         empty: 'Ükski rakendus pole end veel registreerinud.'
+        heading: 'Iseregistreeritud rakendused'
       status_active: Aktiivne
       status_column: Staatus
     form:
@@ -28,6 +34,8 @@ flarum-oauth-provider:
       redirect_uris_label: 'Ümbersuunamise URI-d'
       save_button: Salvesta
       scopes_label: 'Lubatud ulatused'
+    permissions:
+      connect_label: 'Ühenda rakendused nende kontodega'
     secret_modal:
       client_id_label: 'Kliendi ID'
       client_secret_label: 'Kliendi salasõna'
@@ -36,12 +44,21 @@ flarum-oauth-provider:
     sections:
       registration:
         label: 'Lubatud rakendused'
+    settings:
+      source_dynamic: 'Ise registreeritud'
     tabs:
       applications: Rakendused
+      self_registered: 'Ise registreeritud'
       settings: Seaded
   forum:
+    authorize_error:
+      error_code: 'Viga:'
+      intro: 'Kliendi {client} autoriseerimine ebaõnnestus.'
+      intro_unknown: 'Rakenduse autoriseerimine ebaõnnestus.'
+      title: 'Autoriseerimine ebaõnnestus'
     connected_apps:
       connected: Ühendatud
+      empty: 'Sa pole ühendanud ühtegi rakendust.'
       heading: 'Ühendatud rakendused'
       last_used: 'Viimati kasutatud'
       never_used: 'Mitte kunagi'
