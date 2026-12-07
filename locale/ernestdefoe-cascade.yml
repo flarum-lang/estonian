@@ -8,4 +8,6 @@ ernestdefoe-cascade:
       follow_forum: 'Kasuta foorumi vaikeväärtust'
       heading: 'Uudisvoo stiil'
     reactions:
+      laughing: 'Ha Ha'
+      tada: Tähista
       thumbsup: Meeldib

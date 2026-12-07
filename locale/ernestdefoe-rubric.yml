@@ -4,6 +4,7 @@
 
 ernestdefoe-rubric:
   forum:
+    change_title: 'Muuda eesliidet'
     choose_prefix: Eesliide
     choose_prefix_required: 'Vali eesliide'
   lib:

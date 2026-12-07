@@ -6,6 +6,7 @@ ernestdefoe-parley:
   forum:
     activity:
       all_discussions: 'Kõik vestlused'
+      away: Eemal
       browsing: Sirvimine
       reading: Lugemine
       replying: 'Vastuse kirjutamine'

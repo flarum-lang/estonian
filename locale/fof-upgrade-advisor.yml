@@ -40,6 +40,9 @@ fof-upgrade-advisor:
           title: 'Eemalda või asenda'
         unknown:
           title: 'Kontrollimine ebaõnnestus'
+    overall:
+      reasons:
+        check: '{title} vajab parandamist'
     repositories:
       add_composer: 'Lisa hoidla'
       add_floxum: 'Lisa Floxum'

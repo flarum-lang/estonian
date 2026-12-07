@@ -4,7 +4,9 @@
 
 ernestdefoe-kiosk:
   lib:
+    ad_free: 'Reklaame pole'
     unlock_types:
+      ads: 'Eemalda reklaamid'
       discussion: Vestlus
       group: Grupp
       tag: Silt

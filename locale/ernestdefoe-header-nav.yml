@@ -6,5 +6,7 @@ ernestdefoe-header-nav:
   admin:
     open_editor: 'Ava menüüredaktor'
   forum:
+    editor:
+      place_header: Päis
     label: 'Foorumi menüü'
     more: Veel

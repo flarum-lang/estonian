@@ -5,4 +5,7 @@
 huseyinfiliz-custom-profile-page:
   admin:
     settings:
+      format_html: HTML
+      format_markdown: Markdown
+      format_text: Lihttekst
       tab_title: 'Profiili kaardi pealkiri'

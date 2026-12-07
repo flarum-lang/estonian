@@ -3,6 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 resofire_blog_cards:
+  admin:
+    settings:
+      onIndexPage_label: 'Kasuta vestluste nimekirjas'
   forum:
     more_participants: '{count}+'
     replies: 'Vastuseid: {count}'

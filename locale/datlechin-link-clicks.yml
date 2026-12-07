@@ -5,3 +5,5 @@
 datlechin-link-clicks:
   forum:
     popular_links_title: 'Populaarsed lingid'
+    settings:
+      opt_out_label: 'Ära arvesta minu klikke linkidel'

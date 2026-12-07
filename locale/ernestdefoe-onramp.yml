@@ -6,3 +6,6 @@ ernestdefoe-onramp:
   lib:
     errors:
       too_long: 'See on liiga pikk.'
+    types:
+      avatar:
+        button: 'Lisa foto'

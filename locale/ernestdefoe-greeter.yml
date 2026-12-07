@@ -4,5 +4,6 @@
 
 ernestdefoe-greeter:
   admin:
+    channel_both: Mõlemad
     channel_email: E-post
     enabled: 'Uute liikmete tervitamine'

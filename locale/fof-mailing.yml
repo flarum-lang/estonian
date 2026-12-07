@@ -11,3 +11,4 @@ fof-mailing:
       mail_individual: 'E-post sellele kasutajale'
     modal_mail:
       default_subject: '=> fof-mailing.ref.default_subject'
+      subject_label: Teema

@@ -4,4 +4,6 @@
 
 stezkoy-audex:
   admin:
+    add_button: 'Lisa plokk'
     heading: Audex
+    save_button: Salvesta

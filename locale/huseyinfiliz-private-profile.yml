@@ -5,6 +5,7 @@
 huseyinfiliz-private-profile:
   admin:
     settings:
+      audience_members: 'Sisseloginud liikmed'
       default_visibility_label: 'Admini profiili nähtus'
       mode_label: 'Kes juhib profiili nähtavust?'
       mode_member: 'Liikmed otsustavad'

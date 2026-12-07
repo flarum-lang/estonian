@@ -5,5 +5,6 @@
 forumaker-statser:
   forum:
     widget:
+      latest_registration: 'uusim kasutaja'
       online_users: Veebis
       online_users_count: '{count, plural, one {# kasutaja} other {# kasutajat}}'

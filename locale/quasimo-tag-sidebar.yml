@@ -4,6 +4,8 @@
 
 quasimo-tag-sidebar:
   forum:
+    cancel_button: Loobu
     edit_button: 'Muuda külgriba'
     modal_title: 'Muuda külgriba: {tag}'
+    save_button: Salvesta
     sidebar_label_html: 'Külgriba sisu (HTML)'

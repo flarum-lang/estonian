@@ -113,4 +113,5 @@ ramon-verified:
       passport: Pass
     popover:
       learn_more: 'Loe lisa'
+      verified_on: 'Kinnitatud {date}'
     tooltip: 'Kinniattud konto'

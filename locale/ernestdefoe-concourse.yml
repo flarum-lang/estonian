@@ -5,4 +5,6 @@
 ernestdefoe-concourse:
   admin:
     settings:
+      period_day: Täna
+      period_week: 'See nädal'
       show_profile_label: 'Näita profiilikaart'

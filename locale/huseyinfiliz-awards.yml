@@ -4,8 +4,12 @@
 
 huseyinfiliz-awards:
   admin:
+    awards:
+      title: 'Halda auhindasid'
     nav:
       title: Auhinnad
     tabs:
       awards: Auhinnad
+      settings: Seaded
+      suggestions: Soovitused
     title: 'Auhindade haldamine'

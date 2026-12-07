@@ -8,3 +8,6 @@ ramon-backup:
       cancel_default: Loobu
       confirm_default: Kinnita
       generic: 'Midagi läks valesti. Proovi uuesti.'
+    panel:
+      create_button: 'Loo varukoopia'
+      import_button: 'Impordi varukoopia'

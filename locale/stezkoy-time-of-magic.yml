@@ -5,4 +5,6 @@
 stezkoy-time-of-magic:
   admin:
     color_placeholder: 'Nt. #00a185'
+    density_light: Hele
+    section_scheduler: Ajastaja
     title: 'Maagia aeg'

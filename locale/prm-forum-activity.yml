@@ -9,3 +9,5 @@ prm-forum-activity:
     settings:
       default_tab_label: 'Vaikimisi tegevuste kaart'
       default_tab_newest: 'Uued teemad'
+      default_tab_top: Populaarne
+      tab_style_label: 'Kaardi paigutus'

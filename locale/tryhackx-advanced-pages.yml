@@ -4,6 +4,9 @@
 
 tryhackx-advanced-pages:
   admin:
+    pages:
+      create_button: 'Loo leht'
+      title_column: Pealkiri
     permissions:
       create_bbcode_label: 'Loo lehekülgi: BB-kood'
       view_spoilers_label: 'Vaata spoileri sisu'

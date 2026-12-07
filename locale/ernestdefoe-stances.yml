@@ -6,5 +6,8 @@ ernestdefoe-stances:
   forum:
     page:
       tabs:
+        closing: 'Sulgeme varsti'
         needs: 'Vajab sinu hinnangut'
+        new: Uus
         trending: 'Populaarsust koguv'
+      type: Liik

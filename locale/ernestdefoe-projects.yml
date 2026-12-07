@@ -4,6 +4,8 @@
 
 ernestdefoe-projects:
   api:
+    field_date: '{field} peab olema korrektne kuupäev.'
     field_required: '{field} on nõutud.'
+    field_url: '{field} peab olema korrektne URL.'
     image_invalid: 'Pildi URL pole korrektne.'
     title_required: 'Pealkiri on nõutud.'

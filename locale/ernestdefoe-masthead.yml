@@ -5,5 +5,8 @@
 ernestdefoe-masthead:
   forum:
     compose: 'Alusta vestlust'
+    hero:
+      kicker: Funktsioon
+      kicker_tag: 'Funtsioon · {tag}'
     nav:
       home: Avaleht

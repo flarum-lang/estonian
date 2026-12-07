@@ -3,6 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 tapao-line-notification:
+  admin:
+    settings:
+      line_heading: 'LINE teavitused'
   forum:
     settings:
       line_connect_button: 'Ühenda LINE'

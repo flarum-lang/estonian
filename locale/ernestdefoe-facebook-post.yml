@@ -6,3 +6,4 @@ ernestdefoe-facebook-post:
   admin:
     settings:
       destination_type_label: 'Sihtkoha liik'
+      page_id_label: 'Facebooki lehe ID'

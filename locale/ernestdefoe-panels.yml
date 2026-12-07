@@ -8,3 +8,5 @@ ernestdefoe-panels:
     nav: Koomiks
     nav_singular: Koomiks
     new: UUS
+    paid: Makstud
+    unread: Lugemata

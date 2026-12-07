@@ -4,6 +4,10 @@
 
 huseyinfiliz-leaderboard:
   admin:
+    modals:
+      cancel: Loobu
+      close: Sulge
+      select_groups: 'Vali grupid'
     tabs:
       general: Üldine
       maintenance: Hooldus

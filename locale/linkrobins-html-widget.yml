@@ -6,5 +6,6 @@ linkrobins-html-widget:
   admin:
     settings:
       description_placeholder: 'Enne postitamist loe seda'
+      icon_label: 'Ikooni klass'
       title_label: Pealkiri
       title_placeholder: 'Teretulemast meie kogukonda!'

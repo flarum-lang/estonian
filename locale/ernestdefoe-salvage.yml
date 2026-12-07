@@ -5,4 +5,5 @@
 ernestdefoe-salvage:
   admin:
     status:
+      scan_start: 'Skänni olemasolevaid postitusi'
       title: 'Lingi tervis'

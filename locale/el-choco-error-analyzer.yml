@@ -7,3 +7,4 @@ el-choco-error-analyzer:
     file_limit: Logifailid
     latest_files: 'Viimased {count} faili'
     minimum: 'Kaasa tasmed'
+    minimum_error: 'Ainult vead'

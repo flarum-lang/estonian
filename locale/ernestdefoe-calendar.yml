@@ -8,3 +8,5 @@ ernestdefoe-calendar:
     no_events: 'Sündmusi pole tulemas.'
     page_title: Kalender
     upcoming: 'Tulevased sündmused'
+    view_day: Päev
+    view_week: Nädal

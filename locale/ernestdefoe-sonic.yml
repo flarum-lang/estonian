@@ -5,4 +5,5 @@
 ernestdefoe-sonic:
   admin:
     host_label: Host
+    password_label: Parool
     port_label: Port

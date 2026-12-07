@@ -9,3 +9,4 @@ linkrobins-referral:
       invite_code_title: 'Sinu kutse kood'
       qr_button: 'QR kood'
       tab: Viitajad
+      total_referrals: 'Viitamisi kokku'

@@ -5,7 +5,9 @@
 mrcaspan-flarum2-events-calendar:
   forum:
     banner:
+      add: 'Lisa sündmuse {event} kuupäev'
       edit: 'Muuda kuupäeva'
+      edit_title: 'Muuda sündmuse {event} kuupäeva'
     button:
       landing: '{Events} kalender'
       post_game: 'Postitus {Event}'

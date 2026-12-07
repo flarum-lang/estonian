@@ -3,9 +3,14 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-postcards:
+  admin:
+    settings:
+      layout: Paigutus
   forum:
     card:
       days: '{count}p'
       hours: '{count}h'
       minutes: '{count}m'
       views: '{count, plural, one {# vaatamine} other {# vaatamist}}'
+    toggle:
+      show_list: 'Näita nimekirjana'

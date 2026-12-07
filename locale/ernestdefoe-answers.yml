@@ -6,6 +6,8 @@ ernestdefoe-answers:
   forum:
     filter:
       all: 'Kõik küsimused'
+      answered: 'Vastatud, mitte lahendatud'
       label: 'Filtreeri küsimudi'
+      unanswered: Vastamata
     nav:
       review: 'Vaata vastused üle'

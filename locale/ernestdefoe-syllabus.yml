@@ -6,8 +6,11 @@ ernestdefoe-syllabus:
   lib:
     designer:
       forum_default: 'Foorumi vaikeväärtus'
+      signer_name: 'Allakirjutaja nimi'
+      signer_title: 'Allakirjutaja tiitel'
       template: Mall
       templates:
+        academic: Akadeemiline
         classic: Klassikaline
         modern: Kaasaegne
     kiosk:

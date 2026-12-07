@@ -17,6 +17,7 @@ datlechin-birthdays:
       required_label: 'Nõua sünnipäeva sisestamine'
       set_on_registration_label: 'Luba liitumisel sünnipäeva määramine'
       sign_up_options:
+        'off': 'Ära küsi'
         optional: 'Küsi, valikuline'
         required: 'Küsi, kohustuslik'
     users:

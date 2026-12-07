@@ -5,3 +5,7 @@
 ernestdefoe-pigeonhole:
   api:
     unknown_folder: 'Seda kausta pole olemas.'
+  forum:
+    nav:
+      all: Kõik
+      folders: Kaustad

@@ -4,6 +4,8 @@
 
 ernestdefoe-anthology:
   forum:
+    card:
+      by: 'autor {author}'
     status:
       complete: Valmis
       ongoing: Käimas

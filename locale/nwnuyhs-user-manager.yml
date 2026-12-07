@@ -4,6 +4,8 @@
 
 nwnuyhs-user-manager:
   admin:
+    card_today: 'Uus täna'
+    card_total: 'Kõik kasutajad'
     nav: 'Kasutajate haldamine'
     tab_cleanup: Puhasta
     tab_settings: Seaded

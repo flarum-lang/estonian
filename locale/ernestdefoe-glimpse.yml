@@ -5,6 +5,8 @@
 ernestdefoe-glimpse:
   admin:
     hours:
+      168: '7 päeva'
       48: '48 tundi'
       6: '6 tundi'
+    kind_photo: Fotod
     lifetime: 'Lood kaovad pärast'

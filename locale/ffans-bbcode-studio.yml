@@ -5,8 +5,10 @@
 ffans-bbcode-studio:
   admin:
     actions:
+      add_source_rule: 'Lisa tuvastamise reegel'
       create: 'Loo mall'
       delete: 'Kustuta mall'
       edit: 'Muuda malli'
+      test_url: 'Testi URL'
     page:
       empty: 'Malle pole.'

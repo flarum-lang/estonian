@@ -6,4 +6,5 @@ forumaker-bento:
   admin:
     settings:
       layout: 'Menüü stiil'
+      pill_shape: Kuju
       section_layout: Välimus

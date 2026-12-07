@@ -6,4 +6,5 @@ cengizkemec-support:
   admin:
     email_notifications: 'E-posti teavitused'
     settings: Seaded
+    staff_group: 'Klienditoe grupp'
     title: 'Kasutajatoe piletid'

@@ -5,3 +5,5 @@
 datlechin-debugbar:
   lib:
     collapse: 'Peida veatuvastuse riba'
+    'no': Ei
+    'yes': Jah

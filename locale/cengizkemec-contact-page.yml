@@ -6,3 +6,5 @@ cengizkemec-contact-page:
   forum:
     nav: Kontakt
     page_title: Kontakt
+    send_another: 'Saada teine sõnum'
+    sending: Saatmine...

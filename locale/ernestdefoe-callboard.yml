@@ -19,6 +19,7 @@ ernestdefoe-callboard:
       link: 'Ava postitus'
   forum:
     board:
+      empty_filtered: 'Ükski postitus ei vasta neile filtritele.'
       mine: 'Minu postitused'
       more: 'Laadi rohkem'
       new: 'Uus postitus'

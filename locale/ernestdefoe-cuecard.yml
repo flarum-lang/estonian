@@ -8,3 +8,7 @@ ernestdefoe-cuecard:
       manage_global: 'Loo ja muuda üldiseid makrosid'
       save_personal: 'Salvesta isiklikud makrod'
       use: 'Sisesta üldised makrod'
+  forum:
+    composer:
+      action_lock: Lukusta
+      actions_label: 'Millal postitati:'

@@ -4,5 +4,7 @@
 
 ernestdefoe-connect:
   admin:
+    key_created: 'API võti on loodud.'
+    key_error: 'Võtme loomine ebaõnnestus'
     new_key: 'Loo võti'
     scope_write: 'Kirjuta (tegevused'

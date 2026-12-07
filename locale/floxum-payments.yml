@@ -6,3 +6,6 @@ floxum-payments:
   forum:
     accept-terms-modal:
       continue_button: 'Jätka maksmist'
+    subscription-card:
+      pta: 'Ligipääsemiseks maksa'
+      ptv: 'Vaatamiseks maksa'

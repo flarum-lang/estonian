@@ -5,3 +5,4 @@
 ernestdefoe-gauntlet:
   api:
     badge: 'Seda märki pole olemas.'
+    cannot_reset: 'Nullida saab ainult käimas olevat turnamenti.'

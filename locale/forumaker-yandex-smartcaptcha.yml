@@ -8,5 +8,6 @@ forumaker-yandex-smart-captcha:
       keys: Võtmed
       protection: Kaitse
     settings:
+      signup: 'Näita liitumisel'
       site_key: 'Saidi võti'
       site_key_help: 'Avalik võti'

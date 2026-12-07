@@ -17,6 +17,8 @@ flarum-oauth-provider:
       never_used: 'Pole kunagi kasutatud'
       new_button: 'Lisa klient'
       redirects_column: 'Ümbersuunamise URI-d'
+      self_registered:
+        empty: 'Ükski rakendus pole end veel registreerinud.'
       status_active: Aktiivne
       status_column: Staatus
     form:

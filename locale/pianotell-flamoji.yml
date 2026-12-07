@@ -26,6 +26,7 @@ pianotell-flamoji:
       import_json_button: 'Impordi JSON'
       upload_json_button: 'Laadi üles JSON'
     settings:
+      auto_hide_label: 'Peida automaatselt'
       category_settings_heading: 'Kategooria seaded'
       emoji_categories:
         activity: '=> pianotell-flamoji.ref.emoji_categories.activity'

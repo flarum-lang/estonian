@@ -16,6 +16,7 @@ ianm-html-head:
       active_label: Aktiivne
       delete_button: Kustuta
       description_label: Kirjeldus
+      drag_handle: 'Järjekorra muutmiseks lohista'
       edit_button: Muuda
       empty_text: 'Sissekandeid pole'
       header_label: Päis

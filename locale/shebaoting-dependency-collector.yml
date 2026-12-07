@@ -55,6 +55,7 @@ shebaoting-dependency-collector:
       empty_text: 'Ühtegi sõltuvust ei leitud.'
       filter_by_tag: 'Filtreeri kategooria järgi'
       my_favorites_button: 'Minu lemmikud'
+      search_placeholder: 'Otsi tooted'
       submit_button: 'Sisesta sõltuvus'
     modal:
       description_label: Kirjeldus

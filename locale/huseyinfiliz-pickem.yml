@@ -5,6 +5,7 @@
 huseyinfiliz-pickem:
   lib:
     common:
+      away: Eemal
       season: Hooaeg
       team: Meeskond
       week: Nädal

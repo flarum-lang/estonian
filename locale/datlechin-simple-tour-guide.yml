@@ -11,3 +11,5 @@ datlechin-simple-tour-guide:
     move_up: 'Liiguta üles'
     settings:
       show_progress_label: 'Näita edenemist'
+    start_mode:
+      auto: 'Algab ise'

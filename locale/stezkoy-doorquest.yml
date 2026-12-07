@@ -3,6 +3,10 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 stezkoy-doorquest:
+  admin:
+    settings:
+      create_question_button: 'Loo küsimus'
+      search: 'Otsi küsimusi...'
   forum:
     sign_up:
       answer_placeholder: 'Sinu vastus'

@@ -5,6 +5,8 @@
 prm-analytics:
   admin:
     range:
+      30d: '30 päeva'
+      7d: '7 päeva'
       label: Vahemik
     refresh: Värskenda
     title: Analüütika

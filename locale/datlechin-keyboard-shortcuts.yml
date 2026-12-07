@@ -5,6 +5,7 @@
 datlechin-keyboard-shortcuts:
   admin:
     behaviour_heading: Käitusmine
+    bindings_heading: Otseteed
   lib:
     shortcuts:
       mark_all_as_read: 'Märgi kõik loetuks'

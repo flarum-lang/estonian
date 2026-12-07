@@ -9,3 +9,6 @@ ernestdefoe-nameplate:
     joined: Liitunud
     likes: Meeldimisi
     posts: Postitused
+    settings:
+      heading: Lugemine
+      hide_signatures: 'Peida allkirjad'

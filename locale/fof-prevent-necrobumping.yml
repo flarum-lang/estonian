@@ -3,6 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 fof-prevent-necrobumping:
+  admin:
+    settings:
+      general_heading: 'Üldised seaded'
   forum:
     composer:
       inactive_discussion_alert:

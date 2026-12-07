@@ -4,6 +4,8 @@
 
 ernestdefoe-sticker-book:
   forum:
+    hero:
+      complete: valmis
     nav: 'Kleepsude raamat'
     page:
       tab:

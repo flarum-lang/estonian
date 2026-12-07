@@ -5,8 +5,10 @@
 ernestdefoe-curio:
   forum:
     progress:
+      in_progress: Töös
       label: Edenemine
       none: 'Pole määratud'
+      pending: Alustamata
     status:
       trade: 'Avatud vahetamiseks'
       wishlist: 'Soovide nimekiri'

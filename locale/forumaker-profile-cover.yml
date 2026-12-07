@@ -4,6 +4,8 @@
 
 forumaker-profile-cover:
   admin:
+    delete_thumbnails: 'Kustuta pisipildid'
+    recreate_thumbnails: 'Loo pisipildid uuesti'
     sections:
       general: Üldine
       thumbnails: Pisipildid

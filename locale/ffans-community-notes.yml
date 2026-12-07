@@ -5,6 +5,7 @@
 ffans-community-notes:
   admin:
     permissions:
+      create: 'Loo kogukonna märkmed'
       moderate: '=> ffans-community-notes.ref.moderate_note'
       rate: '=> ffans-community-notes.ref.rate_note'
   forum:

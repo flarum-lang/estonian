@@ -5,8 +5,10 @@
 cengizkemec-social:
   forum:
     nav:
+      bookmarks: Järjehoidjad
       explore: Sirvi
       feed: Uudisvoog
       media: Meedia
+      notifications: Teavitused
       rooms: Ruumid
       social: Sotsiaalmeedia

@@ -7,6 +7,7 @@ datlechin-link-preview:
     sections:
       appearance_label: Välimus
       behaviour_label: Käitumine
+      filtering_label: Filtreerimine
       performance_label: Jõudlus
     settings:
       blacklist_help: 'Määra domeenid, millest sa ei soovi eelvaate linke luua. Kasuta komasid, et lisada mitu saiti.'

@@ -8,3 +8,5 @@ datlechin-ai:
       anthropic: Anthropic
       gemini: 'Google Gemini'
       openai: OpenAI
+    fields:
+      base_url_label: 'Baas URL'

@@ -5,3 +5,6 @@
 ernestdefoe-fanfare:
   api:
     upload_missing: 'Vali fail, mida üles laadida.'
+  forum:
+    widget:
+      anniversaries: Aastapäevad

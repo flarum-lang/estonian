@@ -7,3 +7,4 @@ ernestdefoe-importer:
     mode_connect: 'Ühenda andmebaasiga'
     source: 'Allika platform'
     title: 'Impordi foorum'
+    upload: 'Laadi üles ja kontrolli'

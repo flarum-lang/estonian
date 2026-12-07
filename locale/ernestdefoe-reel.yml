@@ -5,5 +5,7 @@
 ernestdefoe-reel:
   forum:
     button: 'Lisa GIF'
+    powered_by: 'Kasutatud tarkvara {provider}'
     search_placeholder: 'Otsi GIF-e'
     title: 'Lisa GIF'
+    untitled: GIF

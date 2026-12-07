@@ -4,6 +4,7 @@
 
 ernestdefoe-typesense:
   admin:
+    collection_prefix_label: 'Kogu eesliide'
     host_label: Host
     port_label: Port
     protocol_label: Protokoll

@@ -6,6 +6,7 @@ ernestdefoe-phrasebook:
   admin:
     provider:
       choose: Teenusepakkuja
+      key: 'API võti'
     tabs:
       provider: Teenusepakkuja
       runs: Käivitab

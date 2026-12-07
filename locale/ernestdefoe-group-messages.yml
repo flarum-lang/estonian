@@ -6,7 +6,9 @@ ernestdefoe-group-messages:
   forum:
     compose:
       cannot_reply_text: 'Ei saa sõnumitele vastata'
+      create_button: 'Loo grupp'
       group_button: 'Uue grupi sõnum'
       group_title: 'Uue grupi sõnum'
+      message_placeholder: 'Kirjuta esimene sõnum…'
       name_label: 'Grupi nimi'
       recipients_label: 'Lisi inimesi'

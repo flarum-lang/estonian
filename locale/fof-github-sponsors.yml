@@ -15,7 +15,7 @@ fof-github-sponsors:
     settings:
       account_type_label: 'Konto liik'
       api_token_label: 'API kontrollkood'
-      group_label: 'Grupp, millesse määrata'
+      group_label: 'Igakuine sponsorite grupp'
       login_label: 'Logi sisse'
       onetime_group_none: Pole
     status:

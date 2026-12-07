@@ -5,4 +5,5 @@
 ernestdefoe-velvet-rope:
   lib:
     prompt:
+      confirm_title: 'Ülejäänud teksti lugemiseks kinnita oma e-post'
       guest_title_short: 'Vastamiseks liitu'

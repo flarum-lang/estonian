@@ -5,7 +5,9 @@
 forumaker-magicbb:
   admin:
     settings:
+      bb_audio: Heli
       bb_center: Keskele
       bb_color: Värv
+      bb_image: 'Pildi joondus'
       bb_justify: 'Mõlemale poole joondatud'
       bb_spoiler: Spoiler

@@ -5,4 +5,5 @@
 linkrobins-shoutbox:
   forum:
     widget:
+      delete: Kustuta
       placeholder: 'Ütle midagi...'

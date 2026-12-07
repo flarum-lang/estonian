@@ -7,3 +7,5 @@ dashzeveg-ads-manager:
     ad_header_top_enabled_label: 'Lülita sisse'
     ad_header_top_random_label: Juhuslik
     ad_header_top_show_on_index_page_label: 'Näita avalehel'
+    ad_header_top_show_on_tags_page_label: 'Näita siltide lehel'
+    ad_header_top_show_on_user_page_label: 'Näita kasutaja lehel'

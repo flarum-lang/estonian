@@ -4,6 +4,8 @@
 
 ernestdefoe-menu-control:
   admin:
+    hide: 'Peida see kirje'
     items_label: 'Külgriba kirjed'
     preview_start: '=> core.ref.start_a_discussion'
     scanning: 'Sinu foorumi külgriba lugemine…'
+    unhighlight: 'Eemalda esiletõstmine'

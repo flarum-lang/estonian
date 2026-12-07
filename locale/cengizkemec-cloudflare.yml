@@ -7,3 +7,4 @@ cengizkemec-cloudflare:
     settings:
       account_id_label: 'Konto ID'
       api_token_label: 'API kontrollkood'
+      zone_id_label: 'Piirkonna ID'

@@ -3,5 +3,8 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-bouncer:
+  admin:
+    tabs:
+      overview: Ülevaade
   challenge:
     heading: 'Üks hetke…'

@@ -23,6 +23,7 @@ forumfortress-flarum:
       synchronize_now: 'Sünkroniseeri kohe'
       unknown: Tundmatu
     settings:
+      add_detected_proxy: 'Lisa kaitstud proksi'
       api_key_label: 'Saidi API võti'
       api_region_label: 'API piirkond'
       region_eu: 'Ainult Euroopa Liit'

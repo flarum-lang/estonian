@@ -3,6 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 forumaker-friendship:
+  forum:
+    user:
+      requests_btn: Päringud
   lib:
     errors:
       not_friends: 'Sa pole selle kasutajaga sõber'

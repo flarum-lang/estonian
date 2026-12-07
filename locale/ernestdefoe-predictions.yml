@@ -6,4 +6,5 @@ ernestdefoe-predictions:
   forum:
     nav: Ennustused
     page:
+      new: 'Uus ennustus'
       title: Ennustused

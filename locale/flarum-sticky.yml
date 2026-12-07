@@ -6,6 +6,9 @@ flarum-sticky:
   admin:
     permissions:
       sticky_discussions_label: 'Vestluste nööpnõelastamine'
+    sections:
+      excerpts:
+        label: Väljavõtted
     settings:
       pin_sticky_on_all_discussions_label: 'Kinnita vestlus kõigi vestluste lehel'
   forum:

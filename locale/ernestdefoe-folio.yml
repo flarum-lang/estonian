@@ -6,6 +6,9 @@ ernestdefoe-folio:
   forum:
     export: Ekspordi
     modal:
+      authors: 'Autori nimed'
       contents: Sisu
+      dates: Kuupäevad
       format: Vorming
+      include: Kaasa
       scope_first: 'Ainult esimene postitus'

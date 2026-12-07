@@ -7,4 +7,6 @@ nwnuyhs-history:
     clear: Tühjenda
     cleared: 'Ajalugu on tühjendatud'
     nav: Ajalugu
+    pause: 'Peata ajalugu'
+    resume: 'Taasta ajalugu'
     title: Ajalugu

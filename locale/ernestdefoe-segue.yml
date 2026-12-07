@@ -4,6 +4,7 @@
 
 ernestdefoe-segue:
   admin:
+    color_label: 'Ikooni värv'
     size:
       small: Väike
     size_label: 'Ikooni suurus'

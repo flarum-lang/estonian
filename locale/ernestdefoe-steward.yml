@@ -5,5 +5,7 @@
 ernestdefoe-steward:
   admin:
     settings:
+      opensearch_index_label: 'Indeksi nimi'
+      opensearch_url_label: 'Klasteri aadress'
       relay_url_label: 'Teenuse URL'
       site_key_label: 'Saidi võti'

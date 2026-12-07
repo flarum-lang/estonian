@@ -4,6 +4,8 @@
 
 ralkage-linked-accounts:
   admin:
+    permissions:
+      use: 'Kasuta seotud kontosid'
     tabs:
       logs: 'Tegevuste logi'
       settings: Seaded

@@ -5,4 +5,5 @@
 ernestdefoe-google-fonts:
   admin:
     body_font_label: 'Sisu font'
+    clear: Tühjenda
     heading_font_label: 'Päise font'

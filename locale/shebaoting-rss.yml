@@ -5,6 +5,8 @@
 shebaoting-rss:
   admin:
     page:
+      delete: Kustuta
       heading:
         title: 'RSS voo pealkiri'
         url: 'RSS voor URL'
+      view: Vaata

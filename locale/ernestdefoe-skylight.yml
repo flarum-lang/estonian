@@ -7,5 +7,7 @@ ernestdefoe-skylight:
     sections:
       accent: Aktsent
       background: Taust
+      corners: Nurgad
+      shape: Kuju
       tags: 'Sildid nimekirjas'
       view: 'Vestluste nimekiri'

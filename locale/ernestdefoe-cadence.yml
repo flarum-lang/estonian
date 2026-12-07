@@ -5,7 +5,9 @@
 ernestdefoe-cadence:
   forum:
     kind_all: Kõik
+    kind_best_answer: 'Parimad vastused'
     kind_discussion: Vestlused
+    kind_reaction: Reaktsioonid
     kind_reply: Vastused
     map_label: 'Tegevused läbi aegade'
     metric_label: 'Mida näidata'

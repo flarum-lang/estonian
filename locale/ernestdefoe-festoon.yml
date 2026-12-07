@@ -5,7 +5,9 @@
 ernestdefoe-festoon:
   lib:
     looks:
+      christmas: Jõulud
       easter: Lihavõttepühad
       halloween: Halloween
       newyear: 'Uus aasta'
+      spring: Kevad
       valentines: Valentinipäev

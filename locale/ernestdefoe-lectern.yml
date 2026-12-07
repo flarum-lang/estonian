@@ -5,5 +5,7 @@
 ernestdefoe-lectern:
   admin:
     enabled_label: 'Näita dokumente postitustes'
+    mode_label: 'Ava dokumendid'
     type_pdf: PDF
+    type_sheets: 'Arvutustabelid (.xlsx, .xls, .ods, .csv)'
     types_label: Failitüübid

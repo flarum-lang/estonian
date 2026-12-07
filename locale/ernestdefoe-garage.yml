@@ -7,4 +7,6 @@ ernestdefoe-garage:
     nav: Garaaž
     page:
       categories: Kategooriad
+      featured: Esiletõstetud
+      latest: 'Viimased tegevused'
       title: Garaaž

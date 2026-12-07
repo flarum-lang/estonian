@@ -5,6 +5,7 @@
 huoxin-money-with-history:
   admin:
     settings:
+      remove_money_trigger: 'Uuenda raha automaatselt'
       title: Seaded
   forum:
     modal:

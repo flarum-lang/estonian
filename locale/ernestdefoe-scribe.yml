@@ -8,4 +8,6 @@ ernestdefoe-scribe:
       bold: Rasvane
       italic: Kaldkiri
       strike: Mahatõmmatud
+      subscript: Alaindeks
+      text_color: 'Teksti värv'
       underline: Allajoonitud

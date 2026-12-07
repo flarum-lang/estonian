@@ -6,5 +6,7 @@ stezkoy-feed2forum:
   admin:
     settings:
       author_label: Autor
+      author_select_button: 'Vali autor'
+      author_unbind_tooltip: 'Eemalda seos autoriga'
       general_heading: 'Üldised seaded'
       general_help: 'Üldised seaded rakendatakse kõigile uudisvoogudele.'

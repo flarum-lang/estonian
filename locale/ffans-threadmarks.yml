@@ -10,6 +10,7 @@ ffans-threadmarks:
     types:
       add_button: 'Lisa liik'
       key_heading: '=> ffans-threadmarks.ref.key'
+      source_heading: Allikas
       type_heading: '=> ffans-threadmarks.ref.type'
   forum:
     directory:

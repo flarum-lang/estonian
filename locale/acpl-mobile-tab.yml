@@ -7,4 +7,6 @@ acpl-mobile-tab:
     available_items: 'Saadaolevad kirjed'
     create_new_item_button: 'Loo kirje'
     edit_item:
+      label_placeholder: 'Minu kohandatud kirje'
       modal_title: 'Muuda kirjet'
+      path: Asukoht

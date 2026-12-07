@@ -5,5 +5,7 @@
 ernestdefoe-insert-coin:
   forum:
     home:
+      categories: Kategooriad
+      recent: 'Viimati esitatud'
       title: Arkaad
     nav: Arkaad

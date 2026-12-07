@@ -6,4 +6,5 @@ ernestdefoe-helpdesk:
   forum:
     ask_button: 'Küsi küsimus'
     hero:
+      both: '{first} ja {second}'
       title: 'Kuidas me saame aidata?'

@@ -8,4 +8,5 @@ ernestdefoe-depot:
       all: 'Kõik failid'
       link: Allalaadimised
       mine: 'Minu failid'
+      toggle: 'Vali kategooria'
     title: Allalaadimised

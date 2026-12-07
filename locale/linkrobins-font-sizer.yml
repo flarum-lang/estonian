@@ -8,5 +8,6 @@ linkrobins-font-sizer:
       label: 'Teksti suurus'
       title: 'Teksti suurus'
     modal:
+      interface_size_label: 'Kasuta suuremat kasutajaliidest'
       reading_text_value: '{percent}%'
       title: 'Tekst ja kasutajaliidese suurus'

@@ -5,6 +5,8 @@
 linkrobins-mobile-logo:
   admin:
     settings:
+      custom_url_label: 'Kohandatud pildi aadress'
+      source_custom: 'Kohandatud pilt'
       source_label: 'Millist pilti näidata'
       source_logo: 'Foorumi logo'
       title: 'Mobiili logo'

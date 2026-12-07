@@ -8,5 +8,7 @@ ramon-stickers:
       edit_sticker:
         saved_message: '=> core.admin.settings.saved_message'
         submit_button: '=> core.ref.save_changes'
+      heading_title: Kleepekad
+      import_button: Impordi
       sticker_list:
         load_more_button: '=> core.forum.post_stream.load_more_button'

@@ -6,4 +6,5 @@ ernestdefoe-moments:
   admin:
     settings:
       default_privacy: 'Kes uut momenti vaikimisi näeb'
+      privacy_private: 'Ainult mina'
       privacy_public: Kõik

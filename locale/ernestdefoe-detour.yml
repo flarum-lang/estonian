@@ -3,6 +3,8 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-detour:
+  api:
+    status_invalid: 'Vali 301, 302 või 410.'
   views:
     gone_title: 'See lehekülg on leitud'
     not_found_title: 'Lehekülge ei leitud'

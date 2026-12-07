@@ -5,7 +5,10 @@
 huseyinfiliz-language-detection:
   admin:
     dashboard:
+      load_failed: 'Statistika laadimine ebaõnnestus.'
       tab_countries: Riigid
       tab_languages: Keeled
       tab_missing: Puudub
       tab_overview: Ülevaade
+      window_30: '30 päeva'
+      window_90: '90 päeva'

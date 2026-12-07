@@ -6,4 +6,5 @@ core:
   admin:
     email:
       mail_mailtrap_api_token_label: 'API kontrollkood'
+      mail_mailtrap_category_label: Kategooria
       mailtrap_heading: 'Mailtrapi seaded'

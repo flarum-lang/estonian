@@ -5,5 +5,7 @@
 ernestdefoe-logo-manager:
   admin:
     enabled: 'Lülita logode haldur sisse'
+    tab_effects: Efektid
     tab_logo: Logo
+    tab_seasons: Hooaeg
     title: 'Logo haldur'

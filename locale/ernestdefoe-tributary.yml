@@ -3,6 +3,10 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-tributary:
+  api:
+    parent_not_post: 'See pole postitus.'
   forum:
+    answering: 'Vastamine kasutajale {username}'
+    answering_cancel: 'Vasta hoopis vestlusele'
     branch_empty: 'Siin pole enam midagi.'
     reply_to: 'Vasta teemas'

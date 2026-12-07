@@ -7,4 +7,8 @@ ernestdefoe-vantage:
     loading: 'Sinu statistika laadimine…'
     nav: Statistika
     page_title: 'Kasutaja {username} statistika'
+    ranges:
+      1: '34 tundi'
+      28: '28 päeva'
+      7: '7 päeva'
     session_item: 'Sinu statistika'

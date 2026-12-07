@@ -4,4 +4,5 @@
 
 ernestdefoe-longshot:
   forum:
+    load_more: 'Laadi rohkem'
     profile_tab: Pakkumised

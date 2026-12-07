@@ -31,6 +31,7 @@ datlechin-references:
       see_also: 'Vaata ka'
       supersedes: Asendab
     sections:
+      advanced_label: Lisavalikud
       behaviour_label: Salvestamine
       display_description: 'Vali, mida lugejad näevad.'
       display_label: Näita

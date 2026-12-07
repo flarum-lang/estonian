@@ -6,6 +6,8 @@ flarum-messages:
   admin:
     permissions:
       delete_own_messages_label: 'Omaenda sõnumite kustutamine'
+      edit_own_messages_label: 'Omaenda sõnumite muutmine'
+      remove_members_label: 'Eemalda grupivestlustest'
       send_messages_label: 'Saada privaatsõnumeid'
   forum:
     composer_edit:

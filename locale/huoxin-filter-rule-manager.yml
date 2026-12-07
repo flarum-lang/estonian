@@ -4,6 +4,9 @@
 
 huoxin-filter-rule-manager:
   admin:
+    add_ruleset: 'Lisa reeglite komplekt'
+    registry_headers:
+      global_tokens: Üldine
     registry_tabs:
       providers: 'Tingimuste pakkujad'
     tabs:

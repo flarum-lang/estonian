@@ -6,4 +6,7 @@ ernestdefoe-rotation:
   lib:
     charts_nav: 'Muusika graafikud'
     level: 'Tase {level}'
+    period:
+      month: 'See kuu'
+      week: 'See nädal'
     profile_tab: Muusika

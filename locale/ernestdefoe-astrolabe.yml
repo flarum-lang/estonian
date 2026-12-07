@@ -7,3 +7,5 @@ ernestdefoe-astrolabe:
     calendars:
       gregory: Gregooriani
       hebrew: Heebrea
+    numerals:
+      arabext: 'Pärsia (۰۱۲۳۴۵۶۷۸۹)'
