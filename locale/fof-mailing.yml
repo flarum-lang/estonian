@@ -3,6 +3,12 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 fof-mailing:
+  admin:
+    permissions:
+      mail_all: 'Saada kirju kasutajagruppidele või kõigile kasutajatele'
+      mail_individual: 'Saada kirju üksikutele kasutajatele'
+  api:
+    no_recipients: 'Ühtegi saajat ei leitud'
   email:
     default_subject: '=> fof-mailing.ref.default_subject'
   forum:
@@ -11,4 +17,18 @@ fof-mailing:
       mail_individual: 'E-post sellele kasutajale'
     modal_mail:
       default_subject: '=> fof-mailing.ref.default_subject'
+      message_label: Sõnum
+      recipients_label: Saajad
+      recipients_placeholder: 'Lisa rohkem saajaid...'
       subject_label: Teema
+      submit_button: Saada
+      title_text: 'Koosta kiri'
+    modal_sent:
+      on_its_way: 'Super! Sinu kiri on teel {recipientsCount} saajani!'
+      title_text: 'Kiri on saadetud!'
+    recipient_kinds:
+      email: E-kiri
+      group: Grupp
+      user: Kasutaja
+  ref:
+    default_subject: 'Sõnum foorumi haldurilt'

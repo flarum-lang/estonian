@@ -19,7 +19,9 @@ fof-merge-discussions:
       deleting_failed: 'Tühja vestluse kustutamine ebaõnnestus.'
       fixing_posts_number_failed: 'Postituste arvu parandamine ebaõnnestus.'
       fixing_posts_number_meta_failed: 'Postituste numbrite parandamine ebaõnnestus.'
+      into_itself: 'Vestlust ei saa iseendaga liita.'
       merging_failed: 'Vestluste liitmine ebaõnnestus.'
+      redirecting_failed: 'Liidetud vestluse ümbersuunamine ebaõnnestus.'
       updating_failed: 'Vestluse üksikasjade uuendamine ebaõnnestus.'
   email:
     merged:

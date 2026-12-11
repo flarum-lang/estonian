@@ -15,6 +15,8 @@ flarum-gdpr:
         export_description: 'Ekspordib kõik sildi jälgimise tasemed, kui need on olemas.'
 fof-follow-tags:
   admin:
+    basics:
+      following_label: '=> flarum-subscriptions.forum.index.following_link'
     settings:
       following_none_label: '=> fof-follow-tags.ref.filtering_options.none'
       following_page_default_label: 'Jälgimise lehekülje vaikimisi filtreerimine'
@@ -23,6 +25,15 @@ fof-follow-tags:
       prompt_tag_strategy_options:
         all: 'Kõik sildid'
         list: 'All valitud sildid'
+        primary: 'Esimese taseme peamised sildid'
+        secondary: 'Ainult teisejärgulised sildid'
+  email:
+    newDiscussionInTag:
+      subject: '[Silt | Uus vestlus] {title}'
+    newDiscussionTag:
+      subject: '[Silt | Muudetud silt] {title}'
+    newPostInTag:
+      subject: '[Silt | Uus postitus] {title}'
   forum:
     badge:
       following_tag_tooltip: Jälgimine

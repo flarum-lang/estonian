@@ -38,6 +38,7 @@ fof-linguist:
       download: 'Laadi alla'
       include-originals: 'Kaasa algsed tõlked'
       locale: Keel
+      locale-all: 'Liba tõlge "Kõik"'
       namespace: Nimeruum
       namespace-all: Kõik
       output: Väljund
@@ -69,8 +70,8 @@ fof-linguist:
       input-placeholder: 'Kogudus oma Yaml failid siia'
       locale: Keel
       override-existing: 'Kirjuta minu olemas olevad kohandatud tõlked üle'
-      results: "Importimine on lõpetatud. {imported} teksti impodriti ja {identical} identset teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n"
-      results-with-ignore: "Importimine on lõpetatud. {imported} teksti impodriti, {ignored} olemasolevat teksti ignoreeriti ja {identical} identset teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n"
+      results: "Importimine on lõpetatud. {imported} teksti impodriti ja {identical} identset ja {empty} tühja teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n"
+      results-with-ignore: "Importimine on lõpetatud. {imported} teksti imporditi, {ignored} olemasolevat teksti ignoreeriti ja {identical} identset ja {empty} tühja teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n"
       submit: Impordi
       title: Impordi
     known-frontend:
@@ -95,3 +96,5 @@ fof-linguist:
       export: Ekspordi
       import: Impordi
       strings: Tõlked
+  api:
+    cannot_change_key_or_locale: 'Salvestatud tõlke võtit ja keelekoodi ei saa muuta.'

@@ -2,6 +2,14 @@
 # Use https://weblate.rob006.net/projects/flarum2/fof-moderator-warnings/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      warning:
+        created: 'Hoiatati kasutajat {username}'
+        deleted: 'Kasutaja {username} hoiatus on jäädavalt kustutatud'
+        hidden: 'Kasutaja {username} hoiatus on eemaldatud'
+        restored: 'Kasutaja {username} hoiatus taastati'
 fof-moderator-warnings:
   admin:
     permissions:
@@ -13,6 +21,8 @@ fof-moderator-warnings:
       warning_button: 'Hoiata kasutajat'
     settings:
       warning_notification_label: 'Moderaator hoiatas mind'
+    user:
+      warnings: Hoiatused
     validation:
       public_comment_required: 'Pead sisestama avaliku kommentaari.'
     warning_controls:
@@ -27,7 +37,8 @@ fof-moderator-warnings:
       private_comment: 'Moderaatorile nähtavad kommentaarid'
       public_comment: Hoiatus
     warning_modal:
-      confirmation_message: 'Sinu hoiatus on salvestatud. Selle nägemiseks värskenda lehekülge.'
+      confirmation_message: 'Sinu hoiatus on salvestatud.'
       heading: 'Hoiata kasutajat <strong>{username}</strong>'
       private_comment_heading: 'Miks saab kasutaja <strong>{username}</strong> neid hoiatusi? Need kommentaarid on nähtavad AINULT teistele moderaatoritele.'
+      strikes_heading: 'Kui palju hoiatusi peaks antama?'
       submit_button: 'Salvesta hoiatus'

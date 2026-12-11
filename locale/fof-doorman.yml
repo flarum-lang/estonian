@@ -5,6 +5,10 @@
 fof-doorman:
   admin:
     list:
+      actions:
+        delete: 'Kustuta kutse kood'
+        edit: 'Saada kutse kood'
+        notify: 'Saada see kutse kood E-postiga'
       columns:
         activates_user: '=> fof-doorman.admin.ref.fields.activates_user.label'
         created_by: Lisas
@@ -23,9 +27,11 @@ fof-doorman:
           total_uses: '{totalUses, plural, one {Kasutatud {totalUses} kord} other {Kasutatud {totalUses} korda}}'
           used_times: '{remaining, plural, =0 {Piiramatu} one {{remainingUses} kasutamine järgi} other {{remainingUses} kasutamist järgi}}'
         warning: 'Selle kutse koodi kasutamise limiit on täis.'
+      heading: 'Kutsete koodid'
       pagination:
         back_button: '=> core.lib.pagination.back_button'
         first_page_button: '=> core.lib.pagination.first_button'
+        go_to_page_textbox_a11y_label: '=> core.lib.pagination.go_to_page_textbox_a11y_label'
         last_page_button: '=> core.lib.pagination.last_button'
         next_button: '=> core.lib.pagination.next_button'
         page_counter: '=> core.lib.pagination.page_counter'
@@ -86,10 +92,13 @@ fof-doorman:
           label: 'Maks. kasutajaid'
     settings:
       create_doorkey_button: 'Loo kutse kood'
+      heading: Seaded
       optional_usage: 'Tee kutse kood liitumisel valikuliseks'
+      optional_usage_help: 'Kui see on sisse lülitatud, siis saavad külastajad registreeruda ilma kutse koodi sisestamata.'
       search: 'Otsi võtmeid'
       total_doorkeys: 'Võtmeid kokku: {count}'
   email:
+    body: "Sind on kutsutud liituma foorumiga {forum}.\n\nKui oled valmis oma kontot looma, siis lihtsalt kliki allolevale lingile ja sisesta liitumisel allolev kood:\n\nLink: {url}\nKutse kood: {code}\n\nKui tundub, et see kiri pole sulle mõeldud, siis lihtsalt ignoreeri seda.\n"
     subject: 'Kutsu liituma'
   forum:
     sign_up:
