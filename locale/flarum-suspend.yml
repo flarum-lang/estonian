@@ -2,6 +2,12 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-suspend/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      user:
+        suspended: 'Kasutaja {username} on keelatud kuni {until}'
+        unsuspended: 'Keelatud kasutaja {username}'
 flarum-suspend:
   admin:
     permissions:
@@ -9,8 +15,16 @@ flarum-suspend:
   email:
     no_reason_given: 'Selleks sulgemiseks pole mingit põhjust antud.'
     suspended:
+      html:
+        body: 'Sinu konto on nüüd foorumis {forumTitle} keelatud. Põhjus:'
+      plain:
+        body: "Sinu konto on keelatud järgneval põhjusel:\n\n---\n{suspension_message}\n---\n"
       subject: 'Sinu konto on suletud'
     unsuspended:
+      html:
+        body: 'Sinu konto pole enam keelatud. Võid nüüd minna tagasi foorumisse [{forumTitle}]({forum_url}), millal iganes soovid.'
+      plain:
+        body: "Sinu konto pole enam keelatud. Võid minna tagasi foorumisse alloleva lingiga:\n\n{forum_url}\n"
       subject: 'Sinu konto on taas avatud'
   forum:
     notifications:
@@ -37,3 +51,8 @@ flarum-suspend:
       suspended_tooltip: Keelatud
     user_controls:
       suspend_button: Keela
+  lib:
+    gambits:
+      users:
+        suspended:
+          key: keelatud

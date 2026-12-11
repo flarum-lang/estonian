@@ -46,6 +46,7 @@ flarum-oauth-provider:
         label: 'Lubatud rakendused'
     settings:
       source_dynamic: 'Ise registreeritud'
+      source_metadata_document: 'Metainfo dokument'
     tabs:
       applications: Rakendused
       self_registered: 'Ise registreeritud'
