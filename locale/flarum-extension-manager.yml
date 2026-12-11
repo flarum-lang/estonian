@@ -341,13 +341,26 @@ flarum-extension-manager:
       and_more: '... ja veel {count}'
       web_user: 'veebiserveri kasutaja'
     php_path:
-      did_not_run: '{path}'
+      did_not_run: 'Kausta {path} ei käivitatud. {error}'
       missing: 'Kaustas {path} pole midagi.'
       not_executable: 'Kaust {path} on olemas, aga see pole käivitatav.'
     process:
+      start_failed: 'Ei suutnud käivitada käsku {command}.'
       the_command: käsk
       the_command_start: Käsk
+    prune:
+      not_readable: 'Kaust {path} pole loetav.'
+      remove_failed: 'Ei suutnud eemaldada kausta {path}.'
+    rollback:
+      restored: 'taastatud {file}'
     run:
       finished: Lõpetatud
+      finished_phase: 'Lõpetatud {phase}'
+      nothing_to_undo: 'pole midagi tühistada'
+      put_back: 'Pane automaatselt tagasi: {undone}'
+      queue_worker: 'järjekorra töötaja'
       starting: Alustamine
+    start:
+      in_progress: 'Uuendamine on juba käimas.'
+      not_a_package: 'See pole paki nimi: {package}'
     unknown_action: 'Tundmatu toiming.'
