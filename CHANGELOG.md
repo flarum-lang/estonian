@@ -2,6 +2,34 @@ CHANGELOG
 =========
 
 
+2.0.7 (XXXX-XX-XX)
+------------------
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/hero-builder`](https://github.com/ernestdefoe/hero-builder) (34 added, 71% complete)
+* [`ernestdefoe/kiosk`](https://github.com/ernestdefoe/kiosk) (171 added, 25% complete)
+* [`ernestdefoe/member-map`](https://github.com/ernestdefoe/member-map) (75 added, 48% complete)
+* [`ernestdefoe/syllabus`](https://github.com/ernestdefoe/syllabus) (186 added, 54% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (89 added, 46% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (1 added, 48% complete)
+* [`flarum/suspend`](https://github.com/flarum/suspend) (7 added, 100% complete)
+* [`fof/analytics`](https://github.com/FriendsOfFlarum/analytics) (8 added, 100% complete)
+* [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (1 added, 100% complete)
+* [`fof/doorman`](https://github.com/FriendsOfFlarum/doorman) (8 added, 100% complete)
+* [`fof/follow-tags`](https://github.com/FriendsOfFlarum/follow-tags) (6 added, 79% complete)
+* [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (45 added, 73% complete)
+* [`fof/linguist`](https://github.com/FriendsOfFlarum/linguist) (2 added, 2 changed, 94% complete)
+* [`fof/links`](https://github.com/FriendsOfFlarum/links) (20 added, 3 changed, 100% complete)
+* [`fof/mailing`](https://github.com/FriendsOfFlarum/mailing) (14 added, 100% complete)
+* [`fof/merge-discussions`](https://github.com/FriendsOfFlarum/merge-discussions) (2 added, 78% complete)
+* [`fof/moderator-warnings`](https://github.com/FriendsOfFlarum/moderator-warnings) (6 added, 1 changed, 61% complete)
+* [`fof/move-posts`](https://github.com/FriendsOfFlarum/move-posts) (2 added, 64% complete)
+
+
+All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/estonian/compare/2.0.6...2.0.7).
+
+
 2.0.6 (2026-12-10)
 ------------------
 
