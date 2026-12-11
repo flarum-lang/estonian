@@ -7,7 +7,7 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
-* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (79 added, 45% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (89 added, 46% complete)
 
 
 All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/estonian/compare/2.0.6...2.0.7).
