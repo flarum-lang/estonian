@@ -2,6 +2,19 @@ CHANGELOG
 =========
 
 
+1.0.3 (XXXX-XX-XX)
+------------------
+
+**Updated translations for extensions**:
+
+* [`fof/filter`](https://github.com/FriendsOfFlarum/filter) (1 changed, 100% complete)
+* [`fof/sentry`](https://github.com/FriendsOfFlarum/sentry) (1 changed, 17% complete)
+* [`walsgit/flarum-discussion-cards`](https://github.com/WalsGit/flarum-discussion-cards) (1 changed, 36% complete)
+
+
+All changes: [1.0.2...1.0.3](https://github.com/flarum-lang/estonian/compare/1.0.2...1.0.3).
+
+
 1.0.2 (2026-12-01)
 ------------------
 
