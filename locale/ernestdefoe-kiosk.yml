@@ -3,8 +3,212 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-kiosk:
+  admin:
+    ads:
+      active: 'Näita seda reklaami'
+      always: Alati
+      audience: 'Kes seda näeb'
+      audiences:
+        everyone: Kõik
+        guests: 'Ainult külalised'
+        members: 'Ainult liikmed'
+      clicks: Klikke
+      delete: 'Kustuta reklaam'
+      edit: 'Muuda reklaami'
+      empty: 'Reklaame pole.'
+      ends: Lõpeb
+      html: Kood
+      image: Pilt
+      kind: Liik
+      kinds:
+        image: 'Pilt lingiga'
+      link: Link
+      location: Kus
+      locations:
+        sidebar: Külgriba
+      name: Nimi
+      new: 'Uus reklaam'
+      'off': 'Välja lülitatud'
+      runs: Käivitatakse
+      save: 'Salvesta reklaam'
+      seen: Nähtud
+      settings: 'Reklaami seaded'
+      starts: Algab
+    bank:
+      title: Pangaülekanded
+    nowpayments:
+      api_key: 'API võti'
+      ipn_secret: 'IPN salasõna'
+    sellers:
+      approve: 'Kiida heaks'
+      approved: Müügis
+      reject: 'Lükka tagasi'
+      show_all: 'Näita kõiki'
+      show_queue: 'Näita järjekorras'
+    tabs:
+      ads: Reklaamid
+      coupons: Kupongid
+      overview: Ülevaade
+      payments: Maksed
+      products: Tooted
+      purchases: Ostud
+      sellers: Müüjad
+      settings: Seaded
+      transfers: Pangaülekanded
+      webhooks: 'Maksete logi'
+    transfers:
+      cancel: Loobu
+      mark_paid: 'Märgi makstuks'
+      never: 'Mitte kunagi'
+      ordered: Tellitud
+      proof: Tõend
+      proof_file: 'Vaata faili'
+      reference: Viide
+  forum:
+    ads:
+      remove: 'Eemalda reklaamid'
+    card:
+      apply: Rakenda
+      buy: Osta
+      buy_gift: 'Osta kingitusena'
+      choose_price: 'Vali hind'
+      coupon: 'Sul on kupong?'
+      coupon_label: 'Kupongi kood'
+      gift: 'Anna kingitusena'
+      gift_label: 'Nende kasutajanimi'
+      includes: 'Sisaldab:'
+      login_to_buy: 'Ostmiseks logi sisse'
+      pending: 'Makse on ootel'
+      refusal:
+        not_eligible: 'Pole sinu kontol saadaval.'
+        sold_out: 'Välja müüdud.'
+      your_amount: 'Sinu summa'
+    checkout:
+      place_order: 'Esita tellimus'
+    errors:
+      cannot_cancel: 'Seda ostu ei saa tühistada.'
+      not_eligible: 'See pole sinu kontole saadaval.'
+    locked:
+      see_how: 'Näita kuidas liituda'
+      tags_title: 'Ainult liikmetele sektsioon'
+      title: 'See on liikmetele'
+      title_named: '{name} on liikmetele'
+    nav: Pood
+    purchases:
+      add_seat_label: Kasutajanimi
+      cancel: 'Lõpeta uuendamine'
+      empty: 'Sa pole veel midagi ostnud.'
+      ended_on: 'Lõppes {date}'
+      gift: 'Sulle antud'
+      removed: Eemaldatud
+      title: 'Minu ostud'
+      until: 'Kuni {date}'
+    return:
+      back_to_store: 'Tagasi poodi'
+      checking: 'Makseteenuse pakkuja…'
+      failed_title: 'Sinu makse kontrollimine ebaõnnestus'
+      title: 'Sinu ost'
+      waiting_title: 'Peaaegu valmis'
+    selling:
+      add_price: 'Lisa teine hind'
+      amount: Summa
+      cancel_order: 'Tühista tellimus'
+      connect: 'Ühenda teenisepakkujaga {provider}'
+      connect_first: 'Ühenda esmalt oma maksekonto.'
+      connected: 'Sinu makse konto on ühendatud.'
+      continue_to: 'Edasi teenusepakkuja {provider} juurde'
+      currency: Valuuta
+      delete: Kustuta
+      deleted_buyer: 'kustutatud konto'
+      description: Kirjeldus
+      edit: Muuda
+      edit_listing: 'Muuda pakkumist'
+      field:
+        apiKey: 'API võti'
+        clientId: 'Kliendi ID'
+        email: 'Sinu PayPali e-post'
+        ipnSecret: 'IPN salasõna'
+        secret: Salasõna
+      find_item: 'Otsi oma asju…'
+      kind: 'Kui sageli'
+      kinds:
+        month: 'Iga kuu'
+        one_off: 'Üks kord'
+        year: 'Iga aasta'
+      listings: 'Sinu pakkumised'
+      mark_paid: 'Märgi makstuks'
+      name: Nimi
+      new_listing: 'Uus pakkumine'
+      no_listings: 'Sa ei müü veel midagi.'
+      no_sales: 'Müüki pole veel.'
+      on_sale: Müügis
+      prices: Hind
+      proof: 'Makse kinnitus'
+      proof_file: 'Vaata faili'
+      refund: 'Tagasta raha'
+      remove: Eemalda
+      remove_item: Eemalda
+      remove_price: 'Eemalda see hind'
+      sales: 'Sinu müügid'
+      save: Salvesta
+      save_terms: Salvesta
+      state:
+        'off': 'Pole müügis'
+        on_sale: Müügis
+        pending: 'Ootab ülevaatamist'
+        rejected: Heakskiitmata
+      status:
+        connected: Ühendatud
+        none: 'Pole ühendatud'
+        pending: 'Pole lõpetatud'
+      submit: 'Saata ülevaatamiseks'
+      title: Müüb
+      unavailable: 'Müümine pole sinu konto puhul lubatud.'
+      unlocks: 'Mida ostjad saavad'
+    store:
+      empty: 'Midagi pole veel müügis.'
+      title: Pood
+    teaser:
+      badge: Ostjatele
+    transfer:
+      amount: Summa
+      cancel: 'Tühista tellimus'
+      copied: Kopeeritud
+      copy: Kopeeri
+      errors:
+        proof_empty: 'Vali fail või kirjuta märkus.'
+        too_many_uploads: 'Liiga palju üleslaadimisi. Proovi tunni pärast uuesti.'
+      how_to_pay: 'Kuidas maksta'
+      proof_file: Fail
+      proof_note: Märkus
+      proof_send: Saada
+      proof_view: 'Vaata, mida sa saatsid'
+      reference: Viide
   lib:
     ad_free: 'Reklaame pole'
+    cancel_reason: 'Foorumist tühistatud'
+    payment_status:
+      completed: Makstud
+      refunded: 'Raha tagastatud'
+    price:
+      every_n_day: '{amount} iga {count} päeva tagant'
+    providers:
+      bank: Pangaülekanne
+      btcpay: 'Bitcoin (BTCPay)'
+      nowpayments: 'Crypto (NOWPayments)'
+      paypal: PayPal
+      stripe: 'Kaart (Stripe)'
+    status:
+      active: Aktiivne
+      awaiting: 'Ootab makset'
+      canceled: 'Ära uuenda'
+      ended: Lõpetatud
+      expired: Lõpetamata
+      pending: 'Ootab makset'
+      refunded: 'Raha tagastatud'
+    tag_group:
+      plural: '{tag} ostjad'
+      singular: '{tag} ostja'
     unlock_types:
       ads: 'Eemalda reklaamid'
       discussion: Vestlus

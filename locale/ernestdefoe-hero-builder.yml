@@ -5,6 +5,41 @@
 ernestdefoe-hero-builder:
   admin:
     studio:
+      border_color: 'Piirjoone värv'
+      border_width: 'Piirjoone laius (pikslites)'
+      border_width_help: '0 = piirjoont pole. Vaikimisi peene piirjoone kasutamiseks jäta tühjaks.'
+      effects: Taustaefektid
+      effects_animated: 'Animeeritud helendamine'
+      effects_off: Väljas
+      effects_still: 'Paigalseisev helendamine, liikumist pole'
+      height: 'Kõrgus (pikslites)'
+      height_help: 'Valikuline. Bänneri kõrgus pikslites (vaikeväärtus on 150).'
       home: Avaleht
+      icon: 'Ikoon (Font Awesome)'
+      icon_bg: 'Näita ikooni (tausta ruuduga)'
+      image: 'Kaanepildi URL'
+      loading_tags: 'Siltide laadimine…'
+      shadow: Vari
+      shadow_custom: Kohandatud
+      shadow_custom_value: 'Kohandatud vari'
+      shadow_default: Vaikimisi
+      shadow_medium: Keskmine
+      shadow_none: Pole
+      shadow_soft: Pehme
+      shadow_strong: Tugev
+      sharp_corners: 'Teravad nurgad (ümarate nurkade asemel)'
+      show_stats: 'Näita statistikat'
+      stat_add: 'Lisa statistika'
+      stat_icon: 'Ikoon (nt. fas fa-users)'
+      stat_label: Silt
+      stat_remove: Eemalda
+      stat_value: 'Väärtus (nt. 1.2k)'
+      stats_custom: Statistika
       subtitle: Subtiitel
       title: Pealkiri
+      width: 'Maksimaalne laius (pikslites)'
+      width_ph: Täislaius
+  forum:
+    discussions: Vestlused
+    members: Liikmed
+    posts: Postitusi

@@ -3,15 +3,231 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-syllabus:
+  admin:
+    categories:
+      add: Lisa
+      delete: 'Kustuta kategooria'
+      move: 'Liiguta {name}'
+      name: 'Kategooria nimi'
+      new: 'Uue kategooria nimi'
+      sortable: 'liigutatav kategooria'
+    certificate:
+      heading: 'Sertifikaadi disain'
+      save: 'Salveta disain'
+      saved: 'Sertifikaadi disain on salvestatud.'
+    permissions:
+      enrol: 'Kursusega liitumine'
+      manage: 'Kõikide kursuste haldamine'
+      view: 'Vaata kursuseid'
+    settings:
+      no_tag: 'Silti pole'
+    widgets:
+      courses: Kursused
+  api:
+    discussion_title: '{course}: {lesson}'
+    invalid: 'See valik pole saadaval.'
+    quiz_required: 'Vali küsitlus.'
+    title_required: 'Anna sellele pealkiri.'
+  email:
+    completed:
+      subject: 'Lõpetasid kursuse {course}'
+  forum:
+    assignment:
+      attach: 'Lisa faile'
+      status:
+        needs_work: 'Vajab tööd'
+      submit: Saada
+      text_label: 'Sinu vastus'
+      text_placeholder: 'Kirjuta oma vastus siia, lisa faile või tee mõlemat.'
+      title: 'Sin utöö'
+    catalogue:
+      all_categories: 'Kõik kategooriad'
+      all_levels: 'Kõik tasemed'
+      back: 'Kõik kursused'
+      category: Kategooria
+      empty: 'Ühtegi kursust pole veel.'
+      empty_mine: 'Sa pole end veel ühelegi kursusele kirja pannud.'
+      level: Tase
+      more: 'Laadi rohkem'
+      new: 'Uus kursus'
+      search: 'Otsi kursuseid'
+      tabs:
+        all: 'Kõik kursused'
+        mine: 'Minu kursused'
+      title: Kursused
+    certificate:
+      back: 'Tagasi kursuse juurde'
+      copied: 'Link on kopeeritud.'
+      copy_link: 'Kopeeri kinnitamise link'
+      date: Kuupäev
+      download: 'Laadi pilt alla'
+      invalid: 'Sertifikaati ei leitud.'
+      issued_by: Väljastas
+      sample_course: Näidiskursus
+      seal_line1: Kursus
+      seal_line2: Sertifikaat
+      see_course: 'Vaata kursust'
+      title: 'Läbimise sertifikaat'
+      verified: 'Kinnitatud sertifikaat'
+    course:
+      by: 'autor {name}'
+      completed: Lõpetatud
+      continue: Jätka
+      draft: Mustand
+      draft_notice: 'See kursus on mustand. Seda näevad ainult juhendajad.'
+      edit: 'Muuda kursust'
+      featured: Esiletõstetud
+      instructors: Juhendajad
+      leave: 'Lahku kursuselt'
+      outline: Õppetunnid
+      restricted: 'Ainult liikmed'
+      skills: 'Oskused, mida omandad'
+      start: 'Alusta kursust'
+      view_certificate: 'Vaata sertifikaati'
+    difficulty:
+      advanced: Asjatundja
+      beginner: Algaja
+      intermediate: Edasijõudnud
+    editor:
+      add_assignment: Ülesanne
+      add_quiz: Küsitlus
+      add_section: 'Lisa sektsioon'
+      add_text: 'Teksti sessioon'
+      add_video: 'Video õppetund'
+      category: Kategooria
+      certificate: Sertifikaat
+      cover: Kaanepilt
+      cover_remove: 'Eemalda kaanepilt'
+      cover_upload: 'Laadi pilt üles'
+      cover_url: 'Pildi aadress'
+      default_tag: 'Foorumi vaikeväärtus'
+      delete: 'Kustuta kursus'
+      description: Kirjeldus
+      difficulty: Tase
+      edit_title: 'Muuda kursust'
+      find_member: 'Otsi liiget'
+      minutes: 'Hinnanguline aeg minutites'
+      move: 'Liiguta {title}'
+      new_section: 'Uus sektsioon'
+      new_title: 'Uus kursus'
+      no_category: 'Kategooriat pole'
+      no_level: 'Kõik tasemed'
+      outline: Konspekt
+      preview: 'Tasuta õppetunni eelvaade'
+      published: Avaldatud
+      remove: Eemalda
+      remove_section: 'Eemalda see sektsioon'
+      save: Salvesta
+      saved: Salvestatud.
+      section_title: 'Sektsiooni pealkiri'
+      skills: 'Oskused, mida kasutajad omandavad'
+      summary: Kokkuvõte
+      title: Pealkiri
+      view: Vaata
+    errors:
+      generic: 'Midagi läks valesti. Palun proovi uuesti.'
+    lesson:
+      ask: 'Küsi selle õppetunni kohta'
+      completed: Lõpetatud
+      edit: 'Muuda õppetundi'
+      mark_complete: 'Märgi lõpetatuks'
+      missing: 'Seda õppetundi pole olemas või sul pole õigusi selle nägemiseks.'
+      nav: 'Õppetunni navigeerimine'
+      open_discussion: 'Ava vestlus'
+      see_course: 'Tagasi kursuse juurde'
+      undo: 'Märgi mittelõpetatuks'
+    lesson_editor:
+      body_assignment: Juhendid
+      body_quiz: Juhendid
+      body_text: Õppetund
+      body_video: 'Märkmed video all'
+      discussion: Vestlus
+      discussion_none: 'Vestlust pole'
+      duration: 'Lõpetamise aeg minutites'
+      edit_title: 'Muuda õppetundi'
+      new_title: 'Uus õppetund'
+      pick_quiz: 'Vali küsitlus'
+      quiz: Küsitlus
+      type: 'Õppetunni liik'
+      uploading: Üleslaadimine…
+      video: Video
+      video_remove: 'Eemalda fail'
+      video_upload: 'Laadi video üles'
+      video_url: 'Video aadress'
+    nav: Kursused
+    outline:
+      preview: Eelvaade
+      state_done: lõpetatud
+      state_locked: lukustatud
+      state_open: avatud
+    profile:
+      completed: Lõpetatud
+      empty: 'Kursuseid pole veel.'
+      in_progress: Töös
+      nav: Kursused
+    progress:
+      label: '{percent}%'
+    settings:
+      show_courses: 'Näita kursuseid minu profiilil'
+    teach:
+      actions: Tegevused
+      completed: Lõpetatud
+      course: Kursus
+      filter: Näita
+      filter_all: Kõik
+      filter_needs_work: 'Vajab tööd'
+      last_seen: 'Viimati õppinud'
+      lessons: Õppetunnid
+      needs_work: 'Vajab tööd'
+      progress: Edenemine
+      quiz_details: 'Vaata iga tulemust'
+      student: Õpilane
+      students: Õpilased
+      tabs:
+        courses: 'Minu kursused'
+        review: Ülesanded
+        students: Õpilased
+      title: 'Juhendaja paneel'
+    types:
+      quiz: Küsitlus
+      text: Tekst
+      video: Video
+    units:
+      hours: '{count} h'
+      minutes: '{count} min'
+    widget:
+      all: 'Kõik kursused'
+      empty: 'Kursuseid pole veel.'
+      heading: Pealkiri
+      limit: 'Kui palju kursuseid'
+      title_guest: 'Esiletõstetud kursused'
+      title_member: 'Jätka õppimist'
   lib:
     designer:
+      background: Taust
+      background_none: 'Kujunduse enda paber ja raam.'
+      font: Font
+      font_page_only: '{format}, {size}, ainult leheküljel ja printides'
+      font_remove: Eemalda
+      font_share_image: '{format}, {size}'
+      font_template_default: 'Kujunduse enda fondid'
+      font_upload: 'Laadi font üles'
       forum_default: 'Foorumi vaikeväärtus'
+      logo: Logo
+      logo_none: 'Kasutatakse foorumi logo.'
+      remove: Eemalda
+      replace: Asenda
+      signature: Allkiri
       signer_name: 'Allakirjutaja nimi'
       signer_title: 'Allakirjutaja tiitel'
       template: Mall
       templates:
         academic: Akadeemiline
         classic: Klassikaline
+        minimal: Minimaalne
         modern: Kaasaegne
+      upload: 'Laadi üles'
+      uploaded: 'Üles laaditud'
+      using_default: 'Kasutab foorumi vaikeväärtust'
     kiosk:
       course: Kursus

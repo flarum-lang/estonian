@@ -33,5 +33,13 @@ fof-analytics:
   forum:
     consent:
       cookies:
+        ga: 'Eristab külastusi, et korduvkülastusi ei loetaks uuteks kasutajateks.'
         gat: 'Piirab kui sageli andmeid Google-le saadetakse.'
+        gid: 'Eristab külastusi, säilitatakse 24 tundi.'
+        matomo_sessid: 'Hoiab sinu Matomo seanssi aktiivsena selle salvestamise ajal.'
+        pk_cvar: 'Säilitab kohandatud üksikasjad praeguse külastuse kohta.'
+        pk_hsr: 'Salvestab praeguse külastuse soojuskaartide ja seansisalvestuste jaoks.'
+        pk_id: 'Eristab külastusi, et korduvkülastusi ei loetaks uuteks kasutajateks.'
         pk_ref: 'Salvestab, kuidas sa saidile jõudsid.'
+        pk_ses: 'Jälgib praegusi külastusi, säilitatakse 30 minutit.'
+        utm: 'Vanemad Google analytics küpsised, salvestab, kuidas sa lehele jõudsid.'

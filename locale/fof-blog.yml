@@ -57,6 +57,7 @@ fof-blog:
       show_tag_hierarchy_text: 'Lisa alamkategooriatele vahed ja anna kategooriate nimekirjale hierarhia.'
   forum:
     article:
+      slug: 'Lehe tunnus'
       summary: Kokkuvõte
       title: Pealkiri
     article_settings:

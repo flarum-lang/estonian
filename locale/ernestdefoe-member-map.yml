@@ -5,5 +5,97 @@
 ernestdefoe-member-map:
   admin:
     permissions:
+      list: 'Nähtav liikmete kaardil'
       view: 'Vaata liikmete kaarti'
+    settings:
+      distance_units: 'Näita vahemaid kasutades'
+      distance_units_km: Kilomeetrid
+      distance_units_mi: Miilid
+      meetup_tag_none: 'Vali silt'
+      style_url: 'Kaardi stiili aadress'
     widget: 'Kus me oleme'
+  forum:
+    card:
+      close: Sulge
+      label: Üksikasjad
+      online: 'Praegu veebis'
+      profile: 'Vaata profiili'
+    filters:
+      any_group: Kõik
+      following: 'Inimesed, keda ma jälgin'
+      group: Grupp
+      label: Näita
+      meetups: Kohtumised
+      online: 'Praegu veebis'
+      travelers: Reisijad
+    list:
+      elsewhere: Kuskil
+    location:
+      precision:
+        city: Linn
+        country: 'Ainult riik'
+        region: Piirkond
+      removed: 'Oled kaardilt eemaldatud.'
+      save: Salvesta
+      saved: 'Sinu koht kaardil on salvestatud.'
+      search: Otsi
+      search_label: 'Otsi oma linna, piirkonda või riiki'
+      search_placeholder: 'Näiteks: Pärnumaa'
+      title: 'Sinu koht kaardil'
+      who_label: 'Kes seda näevad?'
+    meetup:
+      button: 'Planeeri kohtumist'
+      details: Üksikasjad
+      heading: 'Tulevased kokkusaamised'
+      name: 'Mis see on?'
+      name_placeholder: 'Näiteks: Tallinnas kohvikus'
+      open: 'Ava vestlus'
+      save: Planeeri
+      title: 'Planeeri kohtumist'
+      when: 'Millal?'
+      when_help: 'Sihtkoha kohalik aeg.'
+      where: 'Kus?'
+    nav: 'Liikmete kaart'
+    near:
+      add_prompt: 'Lisa end kaardile, et näha, kes elavad sinu lähedal.'
+      heading: 'Sinu lähedal'
+      km: 'umbes {count} km'
+      mi: 'umbes {count} miili'
+      none: 'Kedagi teist pole veel kaardil.'
+      same_area: 'Sinu piirkonnas'
+      show: 'Näita {name} kaardil'
+    page:
+      add_me: 'Lisa mind kaardile'
+      change: 'Muuda minu asukohta'
+      map_label: 'Liikmete kaart'
+      remove: 'Eemalda mind kaardilt'
+      title: 'Liikmete kaart'
+      you_are: 'Sind näidatakse {label}.'
+    pin:
+      member: '{name}, {place}'
+    search:
+      button: Otsi
+      none: 'Ühtegi kohta ei leitud.'
+      placeholder: 'Leia koht'
+    settings:
+      heading: 'Liikmete kaart'
+      shown_as: 'Sind näidatakse kui {label}.'
+    trip:
+      button: Reisin
+      from: Kust
+      mine: 'Sinu reisid'
+      remove: Eemalda
+      save: 'Lisa reisipunkt'
+      title: Reisin
+      to: Kuhu
+      visiting: 'Külastus: {place}, {dates}'
+      where: 'Kuhu sa lähed?'
+    view:
+      label: Vaata
+      list: Nimekiri
+      map: Kaart
+    widget:
+      open: 'Ava liikmete kaart'
+      title: 'Kus me oleme'
+  lib:
+    meetup_on_map: 'Vaata seda liikmete kaardil'
