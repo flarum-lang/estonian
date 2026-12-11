@@ -8,6 +8,8 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (89 added, 46% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (1 added, 48% complete)
+* [`flarum/suspend`](https://github.com/flarum/suspend) (7 added, 100% complete)
 
 
 All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/estonian/compare/2.0.6...2.0.7).
