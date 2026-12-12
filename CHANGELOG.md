@@ -25,6 +25,7 @@ CHANGELOG
 * [`fof/merge-discussions`](https://github.com/FriendsOfFlarum/merge-discussions) (2 added, 78% complete)
 * [`fof/moderator-warnings`](https://github.com/FriendsOfFlarum/moderator-warnings) (6 added, 1 changed, 61% complete)
 * [`fof/move-posts`](https://github.com/FriendsOfFlarum/move-posts) (2 added, 64% complete)
+* [`walsgit/recycle-bin`](https://github.com/WalsGit/recycle-bin) (30 added, 100% complete)
 
 
 All changes: [2.0.6...2.0.7](https://github.com/flarum-lang/estonian/compare/2.0.6...2.0.7).
