@@ -7,8 +7,10 @@ walsgit-recycle-bin:
     actions: Tegevused
     author: Autor
     bulk_actions: 'Tegevused valitud vestlustega: '
+    bulk_delete_all_label: 'Kustuta kõik vestlused'
     bulk_delete_label: 'Kustuta valitud vestlused'
     bulk_post_actions: 'Toiming valitud postitustega: '
+    bulk_post_delete_all_label: 'Kustuta kõik postitused'
     bulk_post_delete_label: 'Kustuta valitud postitused'
     bulk_post_restore_label: 'Taasta valitud postitused'
     bulk_restore_label: 'Taasta valitud vestlused'
@@ -18,6 +20,7 @@ walsgit-recycle-bin:
       delete_button: 'Kustuta see vestlus igaveseks'
       success: 'Vestlus on kustutatud'
       title: 'Kustuta igaveseks'
+    delete_discussion_tooltip: 'Kustuta vestlus #{discussionId}'
     delete_post:
       confirmation: 'Oled sa kindel, et soovid selle postituse <u>igaveseks kustutada</u> (pöördumatu):'
       delete_button: 'Kustuta see postitus igaveseks'
@@ -25,15 +28,33 @@ walsgit-recycle-bin:
       title: 'Kustuta igavesesks'
     delete_post_tooltip: 'Kustuta postitus #{postId}'
     delete_tooltip: 'Kustuta vestlus'
+    deletion_log_help: 'Write a line each time items are permanently deleted from the recycle bin: who, what and when. Mass actions produce one summary line. Files are stored in storage/logs/recycle-bin/ (one file per day of activity, and only the 15 most recent files are kept).'
+    deletion_log_label: 'Logi jäädavad küsimused'
     discussion_id: ID
     discussion_link_tooltip: 'Vaata vestlust'
     discussion_title: 'Vestluse pealkiri'
     discussions_bin: 'Vestluste prügikast'
+    empty_discussions_list: 'Prügikastis pole ühtegi vestlust.'
     empty_list: 'Prügikastis pole vestlusi.'
+    empty_posts_list: 'Prügikastis pole postitusi.'
     grid:
       invalid_column_content: 'Vigane sisu!'
     hidden_at: Peidetud
     hidden_discussions: 'Peidetud vestlused'
+    load_error: 'Nimekirja laadimine ebaõnnestus.'
+    load_error_retry: 'Proovi uuesti'
+    mass_delete_all_modal:
+      submit_button: 'Kustuta jäädavalt kõik vestlused'
+      success: 'Kõik vestlused on kustutatud'
+      text_end: ' vestlused prügikastist? (pöördumatult)'
+      text_start: 'Kas sa oled kindel, et soovid <u>jäädavalt kustutada</u> KÕIK '
+      title: 'Kustuta jäädavalt kõik peidetud vestlused'
+    mass_delete_all_post_modal:
+      submit_button: 'Kustuta jäädavalt kõik postitused'
+      success: 'Kõik postitused kustutati'
+      text_end: ' postitused prügikastist? (pöördumatult)'
+      text_start: 'Kas sa oled kindel, et soovid <u>jäädavalt kustutada</u> KÕIK '
+      title: 'Kustuta jäädavalt kõik postitused'
     mass_delete_modal:
       submit_button: 'Kustuta need vestlused igaveseks'
       success: 'Valitud vestlused on kustutatud'
@@ -47,6 +68,9 @@ walsgit-recycle-bin:
       text_start: 'Oled sa kindel, et soovid need <u>igaveseks kustutada</u> '
       title: 'Kustuta need postitused jäädavalt'
     mass_help_text: 'Palun oota kuni lehekülge värskendatakse pärast massiline taastamist või kustutamist'
+    mass_nothing_to_process: 'Pole midagi töödelda: need kirjed on juba taastatud või kustutatud.'
+    mass_partial_failure: '{processed, plural, one {# kirje} other {# kirjet}} töödeldi enne tõrke tekkimist. Nimekirja on värskendatud.'
+    mass_progress: 'Töötlemine {processed} / {total} …'
     mass_restore_modal:
       submit_button: 'Taasta need vestlused'
       success: 'Valitud vestlused on taastatud'
@@ -59,6 +83,7 @@ walsgit-recycle-bin:
       text_end: ' postitust kustutada?'
       text_start: 'Oled sa kindel, et soovid need '
       title: 'Taasta valitud postitused'
+    no_search_results: 'See otsing ei andnud tulemusi.'
     pagination:
       back_button: 'Mine eelmisele leheküljele'
       first_page_button: 'Mine esimesele leheküljele'
@@ -66,6 +91,7 @@ walsgit-recycle-bin:
       last_page_button: 'Mine viimasele leheküljele'
       next_button: 'Mine järgmisele leheküljele'
       page_counter: 'Lehekülg {current} / {total}'
+      page_counter_search: 'Lehekülg {current}'
     post:
       id: ID
       open_post: 'Ava postitus'
@@ -76,6 +102,7 @@ walsgit-recycle-bin:
       restore_button: 'Taasta see vestlus'
       success: 'Vestlus on taastatud'
       title: 'Taasta vestlus'
+    restore_discussion_tooltip: 'Taasta vestlus #{discussionId}'
     restore_post:
       confirmation: 'Oled sa kindel, et soovid taastada postitust selles vestluses '
       restore_button: 'Taasta see postitus'
@@ -87,9 +114,14 @@ walsgit-recycle-bin:
     search_placeholder: 'Otsi vestlust'
     search_post_help_text: 'Otsib sõnu peidetud postitustest'
     search_post_placeholder: 'Otsi postitust'
+    select_all: 'Vali kõik kirjed sellel lehel'
+    select_discussion: 'Vali vestus #{discussionId}'
+    select_post: 'Vali postitus #{postId}'
     settings_tab: Seaded
+    settings_title: 'Prügikasti seaded'
     total_hidden_discussions: 'Peidetud vestlusi kokku'
     total_hidden_posts: 'Peidetud postitusi kokku'
     unknown_date: 'Tundmatu kuupäev'
+    unknown_discussion: 'Tundmatu vestlus'
     unknown_user: 'Tundmatu kasutaja'
     unknownn_user: 'Tundmatu kasutaja'
