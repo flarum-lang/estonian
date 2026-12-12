@@ -9,6 +9,61 @@ ffans-bbcode-studio:
       create: 'Loo mall'
       delete: 'Kustuta mall'
       edit: 'Muuda malli'
+      reset: 'Taasta vaikeväärtused'
+      save: 'Salvesta mall'
       test_url: 'Testi URL'
+    fields:
+      button_label_label: 'Nupu silt'
+      capture_variables_prefix: 'Muutujad:'
+      css_declarations_label: 'Kohandatud stiilid'
+      description_label: Kirjeldus
+      dom_class_label: 'Automaatne DOM klass'
+      embed_url_label: 'Põimitud URL'
+      example_label: 'Sisestatud näidis'
+      icon_label: Ikoon
+      media_group: 'Meedia äratundmine'
+      name_label: Nimi
+      rule_type_bbcode: 'Kohandatud BB-kood'
+      rule_type_label: 'Malli liik'
+      rule_type_media: 'Meedia on põimitud'
+      sort_order_label: 'Sorteerimise järjekord'
+      source_hosts_prefix: 'Tuvastatud domeen:'
+      source_rule_number: 'Reegel #{number}'
+      tag_label: Silt
+      template_label: 'Malli renderdamine'
+      test_url_label: Test
+      usage_label: 'BB-koodi kasutamine'
+    groups:
+      media_title: 'Meedia põimimine'
+    messages:
+      deleted: 'Mall on kustutatud.'
+      saved: 'Mall on salvestatud.'
+    modal:
+      create_title: 'Loo mall'
+      edit_title: 'Muuda malli'
     page:
       empty: 'Malle pole.'
+    status:
+      built_in: Sisseehitatud
+      disabled: 'Välja lülitatud'
+      enabled: 'Sisse lülitatud'
+      media_recognition: 'Lingi äratundmine'
+      toolbar: 'Koostaja nupp'
+      type_bbcode: 'Kohandatud BB-kood'
+      type_media: 'Põimitud meedia'
+    test:
+      embed_url: 'Põimitud URL'
+  forum:
+    spoiler:
+      title: Üksikasjad
+    toolbar:
+      built_in:
+        bilibili: Bilibili
+        kdb: KDB
+        netease: 'NetEase Cloud Music'
+        notice: Teavitus
+        spoiler: Collapser
+        spotify: Spotify
+        vimeo: Vimeo
+        youtube: YouTube
+      title: 'Sisesta BB-kood'

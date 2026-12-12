@@ -26,8 +26,15 @@ ernestdefoe-pigeonhole:
       save_button: Salvesta
     list:
       archive_empty: 'Midagi pole arhiveeritud. Arhiveeritud vestlus jääb sinna seni, kuni keegi sinna uuesti kirjutab.'
+      folder_empty: 'Selles kaustas pole veel midagi. Ava vestlus ja vali selle ⋯ menüüs "Liiguta kausta" või lohista vestlus kaustale.'
     manage:
       count: '{count, plural, one {# vestlus} other {# vestlust}}'
+      delete_button: Kustuta
+      delete_confirm: 'Kas kustutada kaust "{name}"? Selle vestlused lähevad tagasi sin usõnumitesse.'
+      drag_handle: 'Järjekorra muutmiseks lohista'
+      edit_button: Muuda
+      empty: 'Kaustasid pole veel. Kaustad on ainult sinu omad. Keegi teine ei näe neid ja teised inimesed vestluses näevad omaenda vaadet.'
+      new_button: 'Uus kaust'
       title: Kaustad
     nav:
       all: Kõik
