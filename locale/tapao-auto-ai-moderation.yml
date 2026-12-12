@@ -4,7 +4,25 @@
 
 tapao-moderationai:
   admin:
+    log:
+      approve: 'Kiida heaks'
+      decision_approved: '✓ Heaks kiidetud'
+      decision_rejected: '✗ Tagasi lükatud (taastatud)'
+      escalate: Kiirenda
+      pending: 'Ootab ülevaatamist'
+      reject: 'Lükka tagasi (taasta sisu)'
+      title: 'Modereerimise logi'
     settings:
+      api_key_label: 'OpenAI API võti'
       api_key_placeholder: sk-...
+      connection_fail: '✗ API ühendus ebaõnnestus — kontrolli API võtit'
+      connection_ok: '✓ API ühendus on loodud'
+      mode_label: 'Modereerimise režiim'
       model_label: 'Modereerimise mudel'
+      scan_images_label: 'Modereeri pilte (nõutud on omni-moderation-latest)'
+      test_connection: 'Kontrolli API ühendust'
       title: 'ModerationAI seaded'
+      webhook_url_label: 'Webhooki URL (valikuline)'
+  forum:
+    post_under_review: 'Sinu postitus vaadatakse meie modereerimissüsteemi poolt üle ja see ilmub varsti.'
+    upload_rejected: 'See fail lükati sisu modereerimise süsteemi poolt tagasi.'

@@ -4,8 +4,37 @@
 
 huseyinfiliz-custom-profile-page:
   admin:
+    permissions:
+      edit_own: 'Oma profiili lehe muutmine'
+      moderate: 'Kohandatud profiili lehekülgede modereerimine (iga kasutaja lehe muutmine)'
+      view: 'Kohandatud profiililehe vaatamine'
     settings:
+      allowed_html_tags: 'Lubatud HTML sildid'
+      content_format: 'Sisu vorming'
+      default_template: 'Vaikimisi mall'
+      enable_media_embeds: 'Luba meedia põimimine'
       format_html: HTML
       format_markdown: Markdown
       format_text: Lihttekst
+      tab_icon: 'Kaardi ikoon (FontAwesome klass)'
+      tab_icon_help: 'Näiteks: fas fa-file-alt, fas fa-user, fas fa-star'
       tab_title: 'Profiili kaardi pealkiri'
+  forum:
+    edit_modal:
+      content_label: Sisu
+      content_placeholder: 'Kirjuta oma sisu...'
+      error: 'Muudatuste salvestamine ebaõnnestus. Palun proovi uuesti.'
+      html_help: 'Võid kasutada neid HTML silte: {tags}'
+      submit_button: 'Salvesta muudatused'
+      text_help: 'Ainult lihttekst. HTML või Markdown pole lubatud.'
+      title: 'Muuda kohandatud profiili lehekülge'
+    errors:
+      load_failed: 'Kohandatud lehe laadimine ebaõnnestus'
+      permission_denied: 'Sul pole õigusi selle lehekülje nägemiseks'
+    profile_tab:
+      cancel_button: Loobu
+      edit_button: 'Muuda lehekülge'
+      empty_other: 'Näib, et siin pole sisu.'
+      empty_own: 'Näib, et sa pole veel oma kohandatud lehekügle loonud.'
+      loading: Laadimine...
+      save_button: Salvesta

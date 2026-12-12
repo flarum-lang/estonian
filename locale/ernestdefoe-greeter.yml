@@ -4,6 +4,14 @@
 
 ernestdefoe-greeter:
   admin:
+    body: Teretulemast
     channel_both: Mõlemad
     channel_email: E-post
+    channel_message: Privaatsõnum
     enabled: 'Uute liikmete tervitamine'
+    sender_placeholder: 'Esimene admin'
+    subject: 'E-kirja pealkiri'
+    test:
+      button: 'Saada endale test'
+      email: E-kiri
+      message: Privaatsõnum

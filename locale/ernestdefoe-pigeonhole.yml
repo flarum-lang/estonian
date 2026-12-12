@@ -4,8 +4,42 @@
 
 ernestdefoe-pigeonhole:
   api:
+    invalid_order: 'Kaustade järjekorra lugemine ebaõnnestus.'
+    too_many_folders: 'Sul võib olla kuni {count} kausta.'
     unknown_folder: 'Seda kausta pole olemas.'
   forum:
+    dialog:
+      archive: Arhiiv
+      archived_alert: 'Vestlus on arhiveeritud. See tõstetakse sealt välja, kui sinna tuleb uus sõnum.'
+      in_folder: 'Kaustas {folder}'
+      move_to: 'Liiguta kausta'
+      remove_from_folder: 'Eemalda kaustast'
+      unarchive: 'Liiguta arhiivist välja'
+    edit:
+      color_label: Värv
+      edit_title: 'Muuda kausta'
+      icon_help: 'Font Awesome ikoon, näiteks fas fa-briefcase.'
+      icon_label: Ikoon
+      name_label: Nimi
+      new_title: 'Uus kaust'
+      no_color: Pole
+      save_button: Salvesta
+    list:
+      archive_empty: 'Midagi pole arhiveeritud. Arhiveeritud vestlus jääb sinna seni, kuni keegi sinna uuesti kirjutab.'
+    manage:
+      count: '{count, plural, one {# vestlus} other {# vestlust}}'
+      title: Kaustad
     nav:
       all: Kõik
+      archive: Arhiiv
+      fewer: 'Näita vähem kaustasid'
       folders: Kaustad
+      manage_folders: 'Halda kaustasid'
+      more: 'Näita kõiki kaustasid'
+      new_folder: 'Uus kaust'
+      unread_count: '{count} lugemata'
+  lib:
+    gdpr:
+      anonymize_description: 'Kustutab liikme sõnumite kaustad.'
+      delete_description: 'Kustutab liimete sõnumite kaustad.'
+      export_description: 'Liikmete sõnumite kaustad: nimed, värvid ja ikoonid.'

@@ -4,9 +4,44 @@
 
 forumaker-profile-cover:
   admin:
+    delete_error: 'Pisipiltide kustutamine ebaõnnestus'
+    delete_success: 'Kõik pisipildid on kustutatud'
     delete_thumbnails: 'Kustuta pisipildid'
+    delete_thumbnails_confirm: 'Kas kustutada kõik pisipildid?'
+    max_size: 'Maksimaalne profiili kaanepildi suurus (KB)'
+    permission:
+      set_cover: 'Määra profiili kaanepilt'
+    recreate_error: 'Pisipiltide loomine ebaõnnestus'
+    recreate_success: 'Pisipildid on uuesti loodud'
     recreate_thumbnails: 'Loo pisipildid uuesti'
+    recreate_thumbnails_confirm: 'Kas luua kõik pisipildid?'
     sections:
       general: Üldine
       thumbnails: Pisipildid
+    thumbnail_width: 'Maksimaalne pisipildi laius (pikslites)'
+    thumbnail_width_help: 'Kaanepildi suuruse muutmisel säilitatakse selle proportsioonid, ning laius peaks võrduma selle väärtusega. Vaikeväärtus on 500'
     thumbnails: 'Loo pisipilt'
+    thumbnails_help: 'Loob väiksema suurusega kaanepildi versiooni mida kasutatakse kompaktsetes vaadetes nagu kasutajate kaardid ja nimekirjad. Kui see on välja lülitatud, siis kasutatakse täissuuruses kaanepilte'
+  forum:
+    added:
+      error: 'Pildi üleslaadmine ebaõnnestus'
+      success: 'Profiili kaanepilt on uuendatud'
+    cancel_crop: Loobu
+    choose_another: 'Vali teine pilt'
+    choose_image: 'Vali pilt'
+    cover: Kaanepilt
+    crop_area: 'Kärbi ala'
+    crop_error: 'Pildi avamine ebaõnnestus'
+    crop_existing: Kärbi
+    crop_instructions: 'Raami muutmiseks lohista nurgast'
+    crop_resize_ne: 'Muuda raami suurust ülevalt paremalt nurgast'
+    crop_resize_nw: 'Muuda raami suurust ülevalt vasakult nurgast'
+    crop_resize_se: 'Muuda raami suurust alt paremalt nurgast'
+    crop_resize_sw: 'Muuda raami suurust alt vasakult nurgast'
+    edit_cover: 'Muuda kaanepilti'
+    file_too_large: 'Fail on liiga suur. Maksimaalne suurus: {size}'
+    notice: 'Maksimaalne suurus: {size}. Soovitatud: 21:9 ja vähemalt 1600x400 pikslit'
+    removed:
+      error: 'Kaanepildi eemaldamine ebaõnnestus, proovi uuesti'
+      success: 'Profiili kaanepilt eemaldati'
+    save_cover: 'Salvesta kaanepilt'

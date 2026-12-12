@@ -4,9 +4,39 @@
 
 prm-analytics:
   admin:
+    charts:
+      growth: Kasv
+      moderation: 'Moderaatori koormus'
+      tickets_category: 'Piletid kategooriate järgi'
+      top_tags: 'Populaarsed sildid'
+    empty: 'Selles vahemikus pole andmeid'
+    error: 'Statistika laadimine ebaõnnestus.'
+    kpis:
+      discussions: Vestlusi
+      likes: Meeldimisi
+      now: nüüd
+      open_tickets: 'Avatud pileteid'
+      pending_reports: Ootel
+      posts: Postitusi
+      tickets: Pileteid
+      users: Liikmeid
+      vs_prev: eelmine
+      warnings: Hoiatusi
+    loading: 'Statistika laadimine…'
     range:
       30d: '30 päeva'
       7d: '7 päeva'
+      90d: '90 päeva'
       label: Vahemik
     refresh: Värskenda
+    series:
+      discussions: 'Uusi vestlusi'
+      likes: Meeldimisi
+      posts: 'Uusi postitusi'
+      tickets: 'Avatud pileteid'
+      trade: Tagasiside
+      users: 'Uusi liikmeid'
+      warnings: Hoiatusi
+    soft:
+      likes_off: 'Meeldimise tabeleid ei leitud.'
     title: Analüütika

@@ -3,6 +3,21 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-warren:
+  admin:
+    settings:
+      density_label: 'Ridade tihedus'
   forum:
+    rail:
+      about: 'Selle kogukonna info'
+      comments: Kommentaarid
+      create: 'Loo postitus'
+      discussions: Vestlused
+      members: Liikmed
     row:
       share: Jaga
+      share_copied: 'Link on kopeeritud.'
+    sidebar:
+      collapse: 'Sulge külgriba'
+      expand: 'Näita külgriba'
+    thread:
+      expand: '{count, plural, one {# vastus} other {# vastust}}'

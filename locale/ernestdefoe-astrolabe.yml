@@ -3,9 +3,39 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-astrolabe:
+  admin:
+    calendar: Kalender
+    member_choice: 'Luba kasutajatel enda oma valida'
+    numerals: Arvud
+    preview: Eelvaade
+    second_calendar: 'Teine kalender'
+    second_calendar_help: 'Valikuline. Lisab selle kalendri kuupäeva iga kuupäeva abiteksti.'
+    second_none: Pole
+  api:
+    unknown_system: 'Vali üks loetletud kalendritest või arvudest.'
+  forum:
+    settings:
+      calendar: Kalender
+      forum_default: 'Foorumi valik'
+      heading: 'Kuupäevad ja numbrid'
+      numerals: Arvud
+      reload: 'Muudatuste rakendamiseks laadi lehekülg uuesti.'
   lib:
     calendars:
+      buddhist: 'Buddist (Tai päke)'
       gregory: Gregooriani
       hebrew: Heebrea
+      islamic-umalqura: 'Islami (Hijri, Umm al-Qura)'
+      japanese: 'Jaapani (impeeriumi ajajärgud)'
+      persian: 'Pärstia (Solar Hijri / Jalali)'
     numerals:
+      arab: 'Araabia (٠١٢٣٤٥٦٧٨٩)'
       arabext: 'Pärsia (۰۱۲۳۴۵۶۷۸۹)'
+      beng: 'Bengali (০১২৩৪৫৬৭৮৯)'
+      latn: 'Lääne (0123456789)'
+    picker:
+      clear: Tühjenda
+      empty: 'Vali kuupäev'
+      next: 'Järgmine kuu'
+      previous: 'Eelmine kuu'
+      time: Kellaaeg

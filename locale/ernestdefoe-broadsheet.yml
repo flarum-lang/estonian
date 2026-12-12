@@ -3,8 +3,20 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-broadsheet:
+  admin:
+    accent_label: 'Aktsendi värv'
+    dateline_label: 'Näita kuupäeva rida'
+    fonts_label: 'Kasuta ajalehe kirjastiili'
+    lead_label: 'Peamine lugu'
+    lead_newest: 'Uusimad vestlused'
+    lead_sticky: 'Uusimad kleepuvad vestlused'
+    nameplate_label: Nimeplaat
+    sections_label: Sektsioonid
   forum:
     deleted_user: '[kustutatud]'
     front_page: Avaleht
     last_from: 'viimane kasutajalt {name}'
+    most_discussed: 'Enim arutatud sellel nädalal'
     night_edition: Öörežiim
+    sections_label: Sektsioonid
+    write: Kirjuta

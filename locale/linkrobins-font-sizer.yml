@@ -3,6 +3,12 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 linkrobins-font-sizer:
+  admin:
+    settings:
+      preview_button: Näidisnupp
+      preview_label: Eelvaade
+      small_input_label: 'Väike tekst'
+      title_input_label: Pealkirjad
   forum:
     header_button:
       label: 'Teksti suurus'
