@@ -5,12 +5,24 @@ CHANGELOG
 2.0.7 (XXXX-XX-XX)
 ------------------
 
+**Added support for new extensions**:
+
+* [`ernestdefoe/pacer`](https://github.com/ernestdefoe/pacer) (36% complete)
+* [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) (39% complete)
+
+
 **Updated translations for extensions**:
 
+* [`datlechin/flarum-link-preview`](https://github.com/datlechin/flarum-link-preview) (17 added, 4 changed, 77% complete)
+* [`ernestdefoe/astrolabe`](https://github.com/ernestdefoe/astrolabe) (25 added, 82% complete)
+* [`ernestdefoe/broadsheet`](https://github.com/ernestdefoe/broadsheet) (11 added, 45% complete)
+* [`ernestdefoe/greeter`](https://github.com/ernestdefoe/greeter) (7 added, 35% complete)
 * [`ernestdefoe/hero-builder`](https://github.com/ernestdefoe/hero-builder) (34 added, 71% complete)
 * [`ernestdefoe/kiosk`](https://github.com/ernestdefoe/kiosk) (171 added, 25% complete)
 * [`ernestdefoe/member-map`](https://github.com/ernestdefoe/member-map) (75 added, 48% complete)
+* [`ernestdefoe/pigeonhole`](https://github.com/ernestdefoe/pigeonhole) (28 added, 81% complete)
 * [`ernestdefoe/syllabus`](https://github.com/ernestdefoe/syllabus) (186 added, 54% complete)
+* [`ernestdefoe/warren`](https://github.com/ernestdefoe/warren) (10 added, 30% complete)
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (89 added, 46% complete)
 * [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (1 added, 48% complete)
 * [`flarum/suspend`](https://github.com/flarum/suspend) (7 added, 100% complete)
@@ -25,6 +37,11 @@ CHANGELOG
 * [`fof/merge-discussions`](https://github.com/FriendsOfFlarum/merge-discussions) (2 added, 78% complete)
 * [`fof/moderator-warnings`](https://github.com/FriendsOfFlarum/moderator-warnings) (6 added, 1 changed, 61% complete)
 * [`fof/move-posts`](https://github.com/FriendsOfFlarum/move-posts) (2 added, 64% complete)
+* [`forumaker/profile-cover`](https://github.com/forumaker/Profile-Cover) (31 added, 100% complete)
+* [`huseyinfiliz/custom-profile-page`](https://github.com/huseyinfiliz/custom-profile-page) (24 added, 82% complete)
+* [`linkrobins/font-sizer`](https://github.com/linkrobins/font-sizer) (4 added, 33% complete)
+* [`prm/analytics`](https://github.com/smmpanelscripts1/prm-analytics) (26 added, 70% complete)
+* [`tapao/auto-ai-moderation`](https://github.com/Tapao-NonSen/Auto-AI-Moderation) (16 added, 67% complete)
 * [`walsgit/recycle-bin`](https://github.com/WalsGit/recycle-bin) (30 added, 100% complete)
 
 
