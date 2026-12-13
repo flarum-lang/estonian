@@ -4,10 +4,38 @@
 
 ernestdefoe-skylight:
   lib:
+    choices:
+      bg:
+        daylight: Päevavalgus
+        mist: Udune
+      glass:
+        glass: Klaas
+      night:
+        black: Must
+        blue: Sinine
+    labels:
+      bg: Taust
+      blur: Udu
+      density: Tihedus
+      glass: Pinnad
+      motion: Liikumine
+      night: Öö
+      radius: Nurgad
+      rt: 'Tähenda läbipaistvust'
+      scale: Suurus
+      tags: Sildid
+      view: Vaata
     sections:
       accent: Aktsent
       background: Taust
       corners: Nurgad
+      density: Tihedus
+      glass: Pinnad
+      motion: Liikumine
+      night: 'Öö režiim'
+      readability: Loetavus
       shape: Kuju
+      share: 'Jaga koode'
       tags: 'Sildid nimekirjas'
+      text: Tekst
       view: 'Vestluste nimekiri'

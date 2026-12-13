@@ -3,13 +3,74 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-rotation:
+  admin:
+    bands:
+      add: 'Lisa tase'
+      drag: 'Järjekorra muutmiseks lohista'
+      from: Alates
+      hours_level: 'tunnid = tase'
+      level: 'Taseme number'
+      name: 'Nimi (valikuline)'
+      remove: 'Eemalda see tase'
+      row: tase
+      title: Tasemed
+      to: kuni
+      up: 'ja ülespoole'
+    embeds:
+      apple: 'Apple Music'
+      audiomack: Audiomack
+      bandcamp: Bandcamp
+      deezer: Deezer
+      mixcloud: Mixcloud
+      soundcloud: SoundCloud
+      spotify: Spotify
+      tidal: TIDAL
+      youtube: 'YouTube ja YouTube Music'
+    lastfm:
+      key: 'API võti'
+      secret: 'Jagatus saladus'
+      title: Last.fm
+    settings:
+      average: 'Keskmine loo pikkus (minutites)'
+      everyone: Kõik
+      me: 'Ainult see liige'
+      members: 'Sisseloginud kasutajad'
+      post_levels: 'Näita liikmete tasemeid neid nende postituste kõrval'
+  email:
+    recap:
+      link: 'Vaata oma muusikat'
   forum:
+    charts:
+      artists: Esitajad
+      empty: 'Siin pole veel midagi.'
+      listeners: Kuulajad
+      tracks: Lood
     profile:
       last_played: 'Viimati esitati {ago}'
       not_connected: '{name} pole muusika kontot ühendanud.'
       now_playing: 'Kuulan praegu'
       private: '{name} hoiab oma kuulamisi privaatsena.'
+      recent: 'Hiljuti esitatud'
+      result:
+        expired: 'See ühenduse link aegus. Proovi uuesti.'
+      settings:
+        everyone: Kõik
+        me: 'Ainult mina'
+        members: 'Sisseloginud kasutajad'
+        title: 'Sinu muusika seaded'
+        visibility: 'Kes näevad sinu muusikat'
+      stats:
+        level: Tase
+        plays: Esitab
+        total: 'Kuulamise aeg'
+        week: 'See nädal'
       title: Muusika
+      tops:
+        artists: Esitajad
+        empty: 'Midagi pole veel.'
+        month: 'Viimased 30 päeva'
+        overall: 'Kogu aeg'
+        tracks: Lood
   lib:
     charts_nav: 'Muusika graafikud'
     level: 'Tase {level}'
