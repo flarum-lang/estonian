@@ -3,16 +3,71 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-skylight:
+  admin:
+    backgrounds:
+      title: Taustapildid
+    more:
+      multi_tag: 'Üks värv mitmele sildile'
+      title: Veel
+    presets:
+      title: 'Sinu enda aktsendid'
+    studio:
+      title: 'Liikme isikustamine'
+    thumbnail:
+      large: Suur
+      medium: Keskmine
+      'off': Väljas
+      small: Väike
+      title: 'Kaardi pildid'
+  forum:
+    studio:
+      done: Valmis
+      mode:
+        auto: Automaatne
+        dark: Tume
+        label: Režiim
+        light: Hele
+      open: Isikupärasta
+      reset: Nulli
+      share:
+        apply: Kasuta
+        copied: 'Sinu välimuse kood on kopeeritud.'
+        copy: Kopeeri
+        label: 'Jaga oma välimust'
+        paste_label: 'Lisa kellegi teise välimuse kood'
+      shuffle: Juhuslik
+      title: 'Sinu välimus'
+    views:
+      cards: Kaardid
+      compact: Kompaktne
+      list: Nimekiri
+      view_count: '{count, plural, one {# vaade} other {# vaadet}}'
   lib:
+    accents:
+      coral: Korall
+      lagoon: Laguun
     choices:
       bg:
         daylight: Päevavalgus
         mist: Udune
+      density:
+        comfortable: Mugavad
+        compact: Kompaktne
+      font:
+        system: Süsteem
       glass:
         glass: Klaas
+      motion:
+        full: Täielik
+        'off': Väljas
+        reduced: Vähendatud
       night:
         black: Must
         blue: Sinine
+      radius:
+        round: Ümar
+        sharp: Terav
+        soft: Pehme
     labels:
       bg: Taust
       blur: Udu

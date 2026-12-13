@@ -4,10 +4,142 @@
 
 ramon-backup:
   admin:
+    encryption:
+      actions:
+        generate: 'Loo võtmepaar'
+        generate_failed: 'Võtmepaari loomine ebaõnnestus.'
+      public_key:
+        copied: Kopeeritud!
+        copy_title: 'Kopeeri avalik võti'
+        label: 'Praegune avalik võti'
+      reveal_modal:
+        close: 'Olen salvestanud oma privaatse võtme'
+        copied: Kopeeritud!
+        copy_button: 'Kopeeri koodilõik'
+        snippet_label: 'Lisa see rida faili config.php:'
+        title: 'Salvesta oma privaatne võti'
+        warning_title: 'Ära kaota seda võtit'
+      section_title: Krüpteerimine
+      status:
+        absent: Puudub
+        mismatch_title: 'Võtmepaar ei klapi'
+        present: Olemas
+        private_key_label: 'Privaatne võti (config.php)'
+        private_missing_title: 'Privaatne võti puudub'
+        public_key_label: 'Avalik võti'
+        retry: 'Proovi uuesti'
     errors:
       cancel_default: Loobu
       confirm_default: Kinnita
       generic: 'Midagi läks valesti. Proovi uuesti.'
+    export_modal:
+      cancel_button: Loobu
+      close_button: Sulge
+      completed: 'Varukoopia on loodud.'
+      content_db: Andmebaas
+      content_extensions: Lisaprogrammid
+      contents_title: 'Mida kaasata'
+      encryption_enable: 'Krüpteeri see varukoopia'
+      encryption_external_placeholder: 'base64 avalik võti'
+      encryption_title: Krüpteerimine
+      extensions_group_unknown: Muu
+      extensions_group_workbench: 'Töölaud (kohalik arendamine)'
+      extensions_select_all: 'Vali kõik'
+      extensions_select_none: 'Ära vali midagi'
+      extensions_tag_unknown: tundmatu
+      extensions_tag_workbench: töölaud
+      files_count: '{done} / {total} faili'
+      phase_bundle: 'Failide pakkimine…'
+      phase_done: Valmis
+      phase_error: Viga
+      phase_finalize: Lõpetamine…
+      phase_scan: Skännimine…
+      start_button: 'Alusta varundamist'
+      start_failed: 'Eksportimise alustamine ebaõnnestus.'
+      target_mariadb: 'MariaDB 10.3+'
+      target_mysql: 'MySQL 5.7+ / 8.0.30+'
+      target_postgres: 'PostgreSQL 10+'
+      target_same: 'Sama kui see paigaldus (vestluseta)'
+      target_sqlite: 'SQLite 3.35+'
+      target_title: Sihtandmebaas
+      title: 'Loo varukoopia'
+    import_modal:
+      cancel_button: Loobu
+      choose_file: 'Kliki, et valida .flarum fail'
+      close_button: Sulge
+      completed: 'Taastamine on lõpetatud.'
+      confirm_title: 'Asenda olemasolevad andmed'
+      done_title: 'Taastamine on lõpetatud'
+      extensions_tag_unknown: tundmatu
+      extensions_tag_workbench: töölaud
+      inspect_title: 'Arhiivi üksikasjad'
+      inspecting_archive: 'Arhiivi inspekteerimine…'
+      key_placeholder: 'base64 privaatne võti'
+      key_title: 'Privaatne võti'
+      meta_contents: Sisaldab
+      meta_flarum: 'Flarumi versioon'
+      meta_size: 'Arhiivi suurus'
+      meta_source_url: 'Allika URL'
+      meta_when: Loodud
+      phase_done: Valmis
+      phase_error: Viga
+      phase_extract: 'Lahti pakkimine…'
+      phase_finalize: Lõpetamine…
+      phase_inspect: 'Arhiivi inspekteerimine…'
+      phase_restore: 'Andmebaasi taastamine…'
+      phase_rewrite: 'URL-ide ülekirjutamine…'
+      phase_verify: 'Kontrollin, kas foorum veel ikka käivitub…'
+      section_count: '{count} faili'
+      section_db: Andmebaas
+      section_extensions: Lisaprogrammid
+      section_storage: Säilituskoht
+      selection_title: 'Mida taastada'
+      server_state_title: 'Selle serveri seadistamine'
+      start_button: Taasta
+      start_failed: 'Taastamise alustamine ebaõnnestus.'
+      title: 'Impordi varukoopia'
+      upload_button: 'Laadi üles ja inspekteeri'
+      upload_failed: 'Üleslaadimine ebaõnnestus.'
+      uploading_pct: 'Üleslaadimine... {pct}%'
+      warning_title: 'See asendab andmed'
+    list:
+      col_contents: Sisu
+      col_size: Suurus
+      col_status: Krüpteering
+      col_when: Millal
+      confirm_delete_title: 'Kas kustutada see varukoopia?'
+      content_db: Andmebaas
+      content_extensions: Lisaprogrammid
+      content_storage: Salvestuskoht
+      delete_failed: 'Varukoopia kustutamine ebaõnnestus.'
+      delete_title: Kustuta
+      deleted: 'Varukoopia kustutati.'
+      download_title: 'Laadi alla'
+      encrypted: Krüpteeritud
+      load_failed: 'Varukoopiate nimekirja laadimine ebaõnnestus.'
+      retry: 'Proovi uuesti'
     panel:
+      actions_title: 'Varukoopiad ja migreerumine'
       create_button: 'Loo varukoopia'
       import_button: 'Impordi varukoopia'
+      list_title: 'Salvestatud varukoopiad'
+  api:
+    error: 'Viga: {message}'
+    errors:
+      backup_not_found: 'Varukoopiat ei leitud.'
+      export_not_found: 'Eksportimise tööd ei leitud.'
+      file_unavailable: 'Varukoopia fail pole saadaval.'
+      import_not_found: 'Importimise tööd ei leitud.'
+      invalid_job: 'Vigane töö ID.'
+    export:
+      complete: 'Varukoopia on valmis.'
+      finalising: Lõpetamine…
+      preparing: Ettevalmistamine…
+      scanning: 'Skännimine… ({current}/{total})'
+    for_example: ' — näiteks: {items}'
+    import:
+      complete: 'Taastamine on tehtud.'
+      extracting: 'Lahti pakkimine…'
+      inspecting: 'Arhiivi inspekteerimine…'
+      restored: 'Andmebaas on taastatud.'
+      rewriting: 'URL-ide ümberkirjutamine…'

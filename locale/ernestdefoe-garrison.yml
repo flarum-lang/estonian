@@ -3,6 +3,148 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-garrison:
+  admin:
+    alerts: Hoiatused
+    field_join_address: Aadress
+    field_join_code: 'Liitumise kood'
+    field_join_password: Parool
+    field_name: Nimi
+    host_name_placeholder: 'Hosti nimi'
+    hosts: 'Mängu hostid'
+    icon: 'Serveri pilt'
+    identities: 'Seotud kontod'
+    identity_pending: 'Ootab nende koodi'
+    identity_unlink: 'Eemalda seos'
+    machinery:
+      last: 'Viimati kinnitatud {when}'
+      scheduler:
+        stalled: 'Garrison ei töötanud.'
+    no_incidents: 'Midagi pole veel valesti läinud.'
+    pair: 'Seosta host'
+    permissions:
+      console: 'Saada käsud mängukonsoolile'
+    provision:
+      choose: 'Vali mida paigaldada'
+      failed: 'Paigaldamise käivitamine ebaõnnestus.'
+      install: Paigalda
+      load: 'Paigalda uus server'
+      no_answer: 'Host pole veel vastanud. See võib veel töötada.'
+    schedules:
+      add: 'Lisa graafik'
+      day:
+        fri: R
+        mon: E
+        sat: L
+        sun: P
+        thu: 'N'
+        tue: T
+        wed: K
+      kind:
+        backup: Varunda
+        console: 'Saada konsooli'
+        restart: Taaskäivita
+      line: 'Käsk, mida saata'
+      remove: 'Eemalda graafik'
+      remove_confirm: 'Kas eemaldada graafik?'
+      summary: '{what}, {when} kell {time} ({zone})'
+      title: Ajastatud
+      warn_line: 'Mida neile öelda'
+      when:
+        every_day: 'iga päev'
+        weekdays: nädalapäevad
+    servers: Serverid
+    title: Garrison
+    token_copied: 'Olen selle kopeeritud'
+    unpair: 'Eemalda seos'
+    widgets:
+      servers: Mänguserverid
   api:
     errors:
+      code_expired: 'See kood on aegunud. Küsi uut.'
+      not_a_url: 'See pole veebiaadress.'
       upload_failed: 'Fail ei jõudnud kohale. Proovi uuesti.'
+  forum:
+    action:
+      restart: Taaskäivita
+      start: Alusta
+      stop: Peata
+    back_to_all: 'Kõik serverid'
+    backups:
+      cancel: Loobu
+      confirm_delete_do: 'Jah, kustuta see'
+      confirm_restore_do: 'Jah, taasta see'
+      confirm_restore_do_stopping: 'Peata see ja taasta'
+      create: 'Varunda kohe'
+      delete: Kustuta
+      outcome:
+        done_create: 'Varukoopia on loodud.'
+        done_delete: 'Varukoopia on kustutatud.'
+        done_stop: 'Server on peatatud.'
+        failed_delete: 'Varukoopiat ei kustutatud.'
+        failed_restore: 'Midagi ei taastatud.'
+      restore: Taasta
+      step:
+        restoring: Taastamine…
+        stopping: 'Serveri peatamine…'
+      title: Varukoopiad
+    block:
+      compact: 'Kompaktsed read'
+      name: Mänguserverid
+      servers_label: 'Millised serverid'
+      servers_public: 'Iga avalik server'
+      servers_running: 'Ainult serverid, mis töötavad'
+      show_join: 'Näita liitumise üksikasju'
+      show_players: 'Näita, kes on saidil'
+    board:
+      online: 'Mängib praegu'
+    config:
+      file_empty: 'Selles failis pole midagi.'
+      load: 'Laadi seaded'
+      save: Salvesta
+      title: 'Serveri seaded'
+    console: Konsool
+    console_send: Saada
+    driver:
+      docker: Docker
+      systemd: systemd
+      unknown: Tundmatu
+    duration:
+      both: '{hours}h {minutes}m'
+      hours: '{count, plural, one {# tund} other {# tundi}}'
+      minutes: '{count, plural, one {# minut} other {# minutit}}'
+    fact:
+      cpu: CPU
+      driver: 'Käivitatud kui'
+      game: Mäng
+      memory: Mälu
+      players: Mängijad
+      uptime: Alustatud
+    health:
+      attention: 'Vajab tähelepanu'
+      attention_short: 'Vajab sind'
+      unready_short: 'Ei saa liituda'
+    join: 'Kuidas liituda'
+    join_address: Aadress
+    join_address_placeholder: 'serveri aadress'
+    join_code_label: 'Liitumise kood'
+    join_password: Parool
+    link:
+      code_placeholder: 'Sinu kood mängust'
+      confirm: 'See olen mina'
+      name_placeholder: 'Sinu nimi mängus'
+      send_code: 'Saada mulle kood'
+      start_over: 'Kasuta teist nime'
+      title: 'Sinu mängusisene konto'
+    playing:
+      nobody: 'Mitte keegi ei mängi praegu.'
+    profile:
+      title: Mängus
+    see_all: 'Kõik serverid'
+    state:
+      crashed: 'Kokku jooksnud'
+      running: Käimas
+      starting: Alustatud
+      stopped: Peatatud
+      stopping: Peatamine
+      unknown: Tundmatu
+    title: Mänguserverid

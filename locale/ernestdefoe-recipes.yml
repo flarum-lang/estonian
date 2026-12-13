@@ -3,6 +3,96 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-recipes:
+  admin:
+    fields:
+      add: 'Lisa väli'
+      drag: 'Järjekorra muutmiseks lohista'
+      duplicate: 'Teine väli juba kasutab seda võtit.'
+      empty: 'Välju pole veel.'
+      key: Võti
+      key_invalid: 'Võti algab tähega ning kasutab ainult väiketähti, numbreid ja sidekriipse.'
+      key_required: 'Sisesta sellele väljale võti.'
+      label: Silt
+      label_placeholder: Proteiin
+      max: 'Foorumis võib olla kuni 20 välja.'
+      remove: 'Eemalda see väli'
+      reserved: 'See võti on juba teises retseptis kasutusel.'
+      schema: Otsingumootorid
+      schema_none: 'Ainult kaart'
+      schema_options:
+        calories: Kalorid
+        cholesterol: Kolesterool
+        fat: Rasv
+        fiber: Kiudained
+        protein: Proteiin
+        sodium: Sool
+        sugar: Suhkur
+      scope: 'Väärtus on'
+      scope_recipe: 'Kogu retsept'
+      scope_serving: 'Portsjoni kohta'
+      title: 'Retsepti väljad'
+      unit: Ühik
+      unit_placeholder: g
   forum:
+    based_on: 'Põhineb teisele retseptile'
+    card:
+      based_on: 'Põhineb retseptile {title} autorilt {name}'
+      fewer: 'Vähem portsjone'
+      more: 'Rohkem portsjone'
+      print: Prindi
+      print_label: 'Prindi see retsept'
+      remix: Kombineeri
+      remix_discussion: 'Lisa uus vestlus'
+      remix_label: 'See sellest retseptist oma versioon'
+      remix_reply: 'Vastusena siia'
+      reset: 'Tagasi algsete koguste juurde'
+      timer_done: 'Aeg on otsas'
+      timer_pause: 'Peata taimer'
+      timer_reset: 'Nulli taimer'
+      timer_resume: 'Taasta taimer'
+      variants: Variandid
+    cook: Küpsetamine
+    directory:
+      all_tags: 'Kõik sildid'
+      by: 'autor {name}'
+      empty: 'Retsepte pole veel.'
+      load_more: 'Laadi rohkem'
+      nav: Retseptid
+      search_placeholder: 'Otsi retsepte'
+      title: Retseptid
+      variant: Variant
+    duration:
+      hours: '{count} h'
+      minutes: '{count} min'
+      seconds: '{count} s'
     ingredients: Sisaldab
+    per_serving: 'portsu kohta'
+    prep: Ettevalmistus
+    servings: Portsud
+    steps: Meetod
     total: Kokku
+  lib:
+    composer:
+      button: Retsept
+      card_edit: Muuda
+      card_label: 'Retsept: {title}'
+      card_untitled: 'Pealkirjata retsept'
+      cook: 'Küpsetamise aeg'
+      description: Kirjeldus
+      edit_title: 'Muuda retsepti'
+      field_recipe: 'Kogu retsept'
+      field_serving: 'Portsu kohta'
+      image: Foto
+      image_choose: 'vali üks'
+      image_remove: 'Eemalda foto'
+      image_uploading: 'Üles laadimine…'
+      ingredients: Koostisosad
+      insert: 'Sisesta retsept'
+      name: Pealkiri
+      name_placeholder: 'Kohevad pannkoogid'
+      prep: 'Ettevalmistamise aeg'
+      servings: Portsud
+      steps: Sammud
+      time_placeholder: 'nt. 25m või 1h 30m'
+      title: 'Sisesta retsept'
+      update: 'Salvesta retsept'

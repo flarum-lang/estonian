@@ -6,5 +6,45 @@ ernestdefoe-fanfare:
   api:
     upload_missing: 'Vali fail, mida üles laadida.'
   forum:
+    badge:
+      birthday: 'Täna sünnipäev'
+    notifications:
+      wish_birthday: '{username} soovi sulle head õnne sünnipäevaks'
+    settings:
+      birthday: 'Sinu sünnipäev'
+      clear: Tühjenda
+      day: Päev
+      month: Kuu
+      visibility: 'Kes seda näeb'
+      visibility_1: 'Liikmed näevad päeva'
+      year: 'Aasta (valikuline)'
+    stage:
+      birthday_name: '{name}!'
+      birthday_small: 'Palju õnne sünnipäevaks,'
+      close: Sulge
+      contest_title: 'Hea töö, {name}!'
+      lunar_animals:
+        dog: Koer
+        dragon: Draakon
+        horse: Hobune
+        monkey: Ahv
+        pig: Siga
+        rabbit: Jänes
+        rooster: Kukk
+        snake: Madu
+        tiger: Tiiger
+      make_a_wish: 'Tee soov'
+      open_it: 'Ava see'
+      open_present: 'Ava kingitus'
+      view_certificate: 'Vaata sertifikaati'
     widget:
       anniversaries: Aastapäevad
+      congratulate_label: 'Õnnitle kasutajat {name}'
+      congratulated: Õnnitletud
+      heading: 'Tänased sünnipäevad'
+      place_1: '1. koht'
+      place_2: '2. koht'
+      place_3: '3. koht'
+      today: Täna
+      wish: Soov
+      wished: Soovis
