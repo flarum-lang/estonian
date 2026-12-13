@@ -4,5 +4,86 @@
 
 huseyinfiliz-rewind:
   admin:
+    generate_modal:
+      all_users: 'Kõik kasutajad'
+      cancel: Loobu
+      close: Sulge
+      confirm: Kinnita
+      delete_confirm: Kustuta
+      group_label: Kasutajagrupp
+      start: Alusta
+      year_label: Aasta
+    settings:
+      automatic_year_label: 'Vali automaatselt eelmine aasta'
+      community_slide_new_members: 'Uued liikmed'
+      community_slide_year-overview: 'Aasta numbrites'
+      section_achievements: Saavutusi
+      section_content: Sisu
+      section_people: Inimesed
+      section_social: Sotsiaalmeedia
+      slide_active_days: 'Aktiivseid päevi'
+      slide_best_answers: 'Parimad vastued'
+      slide_best_post: 'Parim postitus'
+      slide_discussion_count: Vestlusi
+      slide_most_active_month: 'Kõige aktiivsem kuu'
+      slide_post_count: Postitusi
+      slide_word_count: 'Kirjutatud sõnu'
+      templates_title: Mallid
     tabs:
+      advanced: Lisavalikud
       general: Üldine
+      slides: Slaidid
+      templates: Mallid
+    templates:
+      back_to_list: 'Tagasi mallidesse'
+      create_submit: 'Loo mall'
+      created_success: 'Mall on loodud.'
+      delete: Kustuta
+      edit: Muuda
+      save_changes: 'Salvesta muudatused'
+      saved_success: 'Mall on salvestatud.'
+      target_file: 'Sihtfaili asukoht'
+      type_label: 'Malli liik'
+      unsaved_changes: 'Salvestamata muudatused'
+      year_label: 'Siht aasta'
+  forum:
+    community:
+      new_users: 'Uued liikmed'
+      total_posts: 'Postitusi kokku'
+    metrics:
+      best_friend:
+        title: 'Parim sõber'
+      best_friend_mentions:
+        title: Mainimised
+      best_post:
+        title: 'Parim postitus'
+      likes_given:
+        messages:
+          tier_2: 'Positiivsuse levitamine'
+      post_count:
+        messages:
+          tier_3: 'Inimesed teavad sinu nime'
+        title: Postitusi
+      word_count:
+        description: 'Kirjutas umbes {count} sõna'
+        title: Sõnu
+    page:
+      generate_button: 'Loo mu ülevaade'
+      hero_subtitle: 'Sinu aasta kokkuvõte'
+      hero_title: '{year} kokkuvõte'
+      my_rewind: 'Minu kokkuvõte'
+    profile:
+      controls:
+        delete: Kustuta
+        make_private: 'Tee privaatseks'
+        make_public: 'Tee avalikuks'
+        regenerate: 'Genereeri uuesti'
+      no_activity: 'Pole piisavalt tegevusi'
+      not_yet_available: 'Pole veel saadaval'
+      private_badge: Privaatne
+      public_badge: Avalik
+    slideshow:
+      close: Sulge
+      share: Jaga
+      visibility_status_private: Privaatne
+      visibility_status_public: Avalik

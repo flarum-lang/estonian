@@ -4,6 +4,220 @@
 
 walsgit-custom-heroes:
   admin:
+    background:
+      add_label: 'Kasuta taustapilti'
+      no_image: 'Pilti pole'
+      position_apply_button: Rakenda
+      position_button: 'Kohanda positsiooni'
+      position_cancel_button: Loobu
+      position_center_button: Keskel
+      position_center_y_button: 'Vertikaalselt keskel'
+      position_title: 'Tausta positsioon'
+      position_x_label: 'Horisontaalne (%)'
+      position_y_label: 'Vertikaalne (%)'
+      tag_color_label: 'Kasuta sildi värvi taustavärvina'
+      title: Taustapilt
+    buttons:
+      action_label: Tegevus
+      action_link: Link
+      action_login: 'Logi sisse'
+      action_signup: Liitu
+      add_button: 'Lisa nupp'
+      color_label: 'Nupp {number}: teksti värv'
+      custom_bg_label: 'Muuda taustavärvi'
+      custom_color_label: 'Muuda teksti värvi'
+      icon_label: 'Ikoon (valikuline)'
+      icon_none: 'Ikooni pole'
+      icon_placeholder: 'fas fa-rocket'
+      icons:
+        announce: Teadaanne
+        arrow: Nool
+        book: Raamat
+        calendar: Kalender
+        cart: Ostukorv
+        chat: Kiirvestlus
+        discord: Discord
+        download: 'Laadi alla'
+        email: E-post
+        external: 'Väline link'
+        gift: Kingitus
+        heart: Süda
+        help: Abiinfo
+        info: Info
+        link: Link
+        login: 'Logi sisse'
+        play: Esita
+        rocket: Rakett
+        signup: Liitu
+        star: Täht
+      item_title: 'Nupp {number}'
+      items_label: Nupud
+      move_down_button: 'Liiguta alla'
+      move_up_button: 'Liiguta üles'
+      new_tab_label: 'Ava uuel vahekaardil'
+      remove_button: 'Eemalda see nupp'
+      size_l: Suur
+      size_label: Suurus
+      size_m: Keskmine
+      size_s: Väike
+      style_label: Stiil
+      style_primary: 'Peamine (foorumi värv)'
+      title: Nupud
+      url_label: Link
+      visibility_all: Kõigile
+      visibility_guest: 'Ainult külalistele'
+      visibility_label: Näidatakse
+      visibility_user: 'Ainult sisseloginud kasutajatele'
+    cancel_button: 'Tühista muudatused'
+    height:
+      desktop_label: Töölaud
+      mobile_label: Keskel
+      preset_custom: Kohandatud
+      preset_label: Kõrgus
+      tablet_label: Tahvelarvuti
+      title: Kõrgus
+    image:
+      import_button: Impordi
+      remove_button: 'Pilti pole'
+      upload_button: 'Laadi pilt üles'
+    logo:
+      alt_label: 'Alternatiivne tekst'
+      hide_on_mobile_label: 'Peida mobiilil'
+      image_size: '{width} × {height} pikslit'
+      no_logo: 'Logo pole'
+      side_above: 'Pealkirja kohal'
+      side_label: Asukoht
+      side_left: 'Tekstist vasakul'
+      side_right: 'Tekstist paremal'
+      side_title: 'Pealkirja asemel'
+      size_label: Suurus
+      size_m: 'Keskmine ({height} pikslit kõrge)'
+      size_s: 'Väike ({height} pikslit kõrge)'
+      title: Logo
+    overlay:
+      add_stop_button: 'Lisa värv'
+      angle_label: Nurk
+      center_center: Keskel
+      center_label: Keskel
+      color_label: Värv
+      corner_bottomLeft: 'All vasakul'
+      corner_bottomRight: 'All paremal'
+      corner_topLeft: 'Üleval vasakul'
+      corner_topRight: 'Üleval paremal'
+      direction_label: Suund
+      from_bottom_left: 'Alt vasakult nurgast'
+      from_bottom_right: 'Alt paremalt nurgast'
+      from_top_left: 'Ülevalt vasakult nurgast'
+      from_top_right: 'Ülevalt paremalt nurgast'
+      legend_color: Värv
+      legend_opacity: Läbipaistmatus
+      legend_position: 'Asukoht (%)'
+      opacity_label: '{label}: läbipaistmatus'
+      remove_stop_button: 'Eemalda see värv'
+      stop_label: 'Värv {number}'
+      stop_position_label: 'Värv {number}: asukoht'
+      stops_label: Värvid
+      type_gradient: 'Sirge värviüleminek'
+      type_label: Liik
+      type_none: Pole
+      type_radial: 'Ümar värviüleminek'
+      type_solid: Värv
+    placement:
+      below_text: 'Teksti all'
+      bottom_left: 'All vasakul nurgas'
+      bottom_right: 'All paremal nurgas'
+      label: Paigutus
+      mobile_hide: Peidetud
+      mobile_label: Mobiilil
+      polls_items_buttons: nupud
+      polls_items_socials: ikoonid
+      top_left: 'Üleva vasakul nurgas'
+      top_right: 'Üleval paremal nurgas'
+    preview:
+      deck_subtitle: 'Sinu vestlused, külg-külje kõrval.'
+      desktop: Töölaud
+      discussion_title: 'Vestluse pealkiri'
+      messages_subtitle: 'Sinu privaatvestlused.'
+      messages_title: Sõnumid
+      mobile: Mobiil
+      no_tags: 'Silte pole'
+      other_title: 'Lehe pealkiri'
+      pages_title: 'Lehe pealkiri'
+      polls_title: Kõsitlused
+      sample_tag: 'Lihtne silt:'
+      state_closed: 'Kohandatud tekst'
+      state_welcome: 'Tervitus bänner'
+      tablet: Tahvelarvuti
+      tag_subtitle: 'Sildi kirjeldus.'
+      tag_title: 'Sildi nimi'
+      title: Eelvaade
+    save_button: Salvesta
     scopes:
+      customized: '{label} — kohandatud'
       discussion: Vestused
       messages: Privaatsõnumid
+      page_instance: 'Leht: {name}'
+      polls: 'Küsitlused (FOF Polls)'
+      tag: 'Sildid (vaikeväärtus)'
+      tag_instance: 'Silt: {name}'
+    socials:
+      add_button: 'Lisa ikoon'
+      color_label: 'Ikooni värv'
+      column_icon: Ikoon
+      column_label: Silt
+      column_url: Link
+      custom_color_label: 'Muuda ikooni värvi'
+      drag_handle: 'Järjekorra muutmiseks lohista'
+      icon_label: 'Ikoon {number}: ikoon'
+      icons:
+        chat: Kiirvestlus
+        email: E-post
+        link: Link
+        location: Asukoht
+        phone: Telefon
+        website: Veebisait
+      items_label: Ikoonid
+      label_label: 'Ikoon {number}: silt'
+      label_placeholder: Silt
+      move_down_button: 'Liiguta alla'
+      move_up_button: 'Liiguta üles'
+      pick_icon_button: 'Ikoon {number}: vali ikoon'
+      remove_button: 'Eemalda see ikoon'
+      size_label: Suurus
+      title: 'Sotsiaalmeedia ikoonid'
+      url_label: 'Ikoon {number}: link'
+    text:
+      count: '{count} / {max}'
+      message_label: Kirjeldus
+      title: Tekst
+      title_label: Pealkiri
+    text_style:
+      align_center: Keskel
+      align_label: 'Horisontaalne joondus'
+      align_left: Vasak
+      align_right: Paremal
+      auto_color_label: 'Kasuta Flarumi vaikevärvi'
+      color_label: 'Teksti värv'
+      discussion_tags_above: 'Pealkirja kohal'
+      discussion_tags_below: 'Pealkirja all'
+      discussion_tags_hidden: Peidetud
+      discussion_tags_label: 'Vestlise sildid'
+      size_l: Suur
+      size_m: 'Keskmine (Flarumi suurus)'
+      size_s: Väike
+      size_xl: 'Eriti suur'
+      subtitle_size_label: 'Kirjelduse suurus'
+      tag_description_label: 'Näita sildi kirjeldust'
+      tag_icon_label: 'Näita sildi ikooni'
+      title: 'Teksti stiil'
+      title_size_label: 'Pealkirja suurus'
+      v_align_bottom: All
+      v_align_label: 'Vertikaalne asukoht'
+      v_align_middle: Keskel
+      v_align_top: Üleval
+    unsaved_label: 'Salvestamata muudatused'
+  api:
+    validation:
+      invalid_value: '{path}: vigane väärtus.'
+      missing_key: '{path}: väärtus on nõutud.'
+      unknown_key: '{path}: tundmatu võti.'

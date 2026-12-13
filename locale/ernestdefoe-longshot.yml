@@ -4,5 +4,20 @@
 
 ernestdefoe-longshot:
   forum:
+    board:
+      all: Kõik
+      details: Üksikasjad
+      leagues: Liigad
+    event:
+      final: Finaal
     load_more: 'Laadi rohkem'
+    market:
+      over: Üle
+      priced_by: 'Hinnad: {provider}'
+      total: Kokku
+      under: Alla
     profile_tab: Pakkumised
+    tabs:
+      bets: 'Minu pakkumised'
+      leaderboard: Edetabel
+      results: Tulemused
