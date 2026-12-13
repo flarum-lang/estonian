@@ -22,6 +22,7 @@ CHANGELOG
 * [`ernestdefoe/greeter`](https://github.com/ernestdefoe/greeter) (7 added, 35% complete)
 * [`ernestdefoe/hero-builder`](https://github.com/ernestdefoe/hero-builder) (34 added, 71% complete)
 * [`ernestdefoe/kiosk`](https://github.com/ernestdefoe/kiosk) (171 added, 25% complete)
+* [`ernestdefoe/longshot`](https://github.com/ernestdefoe/longshot) (11 added, 3% complete)
 * [`ernestdefoe/member-map`](https://github.com/ernestdefoe/member-map) (75 added, 48% complete)
 * [`ernestdefoe/pigeonhole`](https://github.com/ernestdefoe/pigeonhole) (35 added, 100% complete)
 * [`ernestdefoe/recipes`](https://github.com/ernestdefoe/recipes) (82 added, 75% complete)
@@ -46,10 +47,12 @@ CHANGELOG
 * [`fof/move-posts`](https://github.com/FriendsOfFlarum/move-posts) (2 added, 64% complete)
 * [`forumaker/profile-cover`](https://github.com/forumaker/Profile-Cover) (31 added, 100% complete)
 * [`huseyinfiliz/custom-profile-page`](https://github.com/huseyinfiliz/custom-profile-page) (24 added, 82% complete)
+* [`huseyinfiliz/rewind`](https://github.com/huseyinfiliz/rewind) (63 added, 20% complete)
 * [`linkrobins/font-sizer`](https://github.com/linkrobins/font-sizer) (4 added, 33% complete)
 * [`prm/analytics`](https://github.com/smmpanelscripts1/prm-analytics) (26 added, 70% complete)
 * [`ramon/backup`](https://github.com/ram0ng1/backup) (120 added, 48% complete)
 * [`tapao/auto-ai-moderation`](https://github.com/Tapao-NonSen/Auto-AI-Moderation) (16 added, 67% complete)
+* [`walsgit/flarum-custom-heroes`](https://github.com/WalsGit/flarum-custom-heroes) (199 added, 63% complete)
 * [`walsgit/recycle-bin`](https://github.com/WalsGit/recycle-bin) (30 added, 100% complete)
 
 
