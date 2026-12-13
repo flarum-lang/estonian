@@ -3,10 +3,28 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-rotation:
+  forum:
+    profile:
+      last_played: 'Viimati esitati {ago}'
+      not_connected: '{name} pole muusika kontot ühendanud.'
+      now_playing: 'Kuulan praegu'
+      private: '{name} hoiab oma kuulamisi privaatsena.'
+      title: Muusika
   lib:
     charts_nav: 'Muusika graafikud'
     level: 'Tase {level}'
     period:
+      all: 'Kogu aeg'
       month: 'See kuu'
       week: 'See nädal'
+      year: 'See aasta'
     profile_tab: Muusika
+    time:
+      hours_minutes: '{hours} h {minutes} min'
+      minutes: '{minutes} min'
+    widget:
+      count: 'Kui palju näidata'
+      now_playing: 'Praegu mängib'
+      period: Ajaperiood
+      top_artists: 'Populaarseimad esitajad'
+      top_tracks: 'Populaarseimad lood'
