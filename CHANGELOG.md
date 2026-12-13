@@ -13,16 +13,20 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`datlechin/flarum-ai`](https://github.com/datlechin/flarum-ai) (19 added, 100% complete)
 * [`datlechin/flarum-link-preview`](https://github.com/datlechin/flarum-link-preview) (17 added, 4 changed, 77% complete)
 * [`ernestdefoe/astrolabe`](https://github.com/ernestdefoe/astrolabe) (25 added, 82% complete)
 * [`ernestdefoe/broadsheet`](https://github.com/ernestdefoe/broadsheet) (11 added, 45% complete)
+* [`ernestdefoe/fanfare`](https://github.com/ernestdefoe/fanfare) (35 added, 13% complete)
+* [`ernestdefoe/garrison`](https://github.com/ernestdefoe/garrison) (116 added, 42% complete)
 * [`ernestdefoe/greeter`](https://github.com/ernestdefoe/greeter) (7 added, 35% complete)
 * [`ernestdefoe/hero-builder`](https://github.com/ernestdefoe/hero-builder) (34 added, 71% complete)
 * [`ernestdefoe/kiosk`](https://github.com/ernestdefoe/kiosk) (171 added, 25% complete)
 * [`ernestdefoe/member-map`](https://github.com/ernestdefoe/member-map) (75 added, 48% complete)
 * [`ernestdefoe/pigeonhole`](https://github.com/ernestdefoe/pigeonhole) (35 added, 100% complete)
+* [`ernestdefoe/recipes`](https://github.com/ernestdefoe/recipes) (82 added, 75% complete)
 * [`ernestdefoe/rotation`](https://github.com/ernestdefoe/rotation) (63 added, 53% complete)
-* [`ernestdefoe/skylight`](https://github.com/ernestdefoe/skylight) (23 added, 25% complete)
+* [`ernestdefoe/skylight`](https://github.com/ernestdefoe/skylight) (62 added, 59% complete)
 * [`ernestdefoe/syllabus`](https://github.com/ernestdefoe/syllabus) (186 added, 54% complete)
 * [`ernestdefoe/warren`](https://github.com/ernestdefoe/warren) (10 added, 30% complete)
 * [`ffans/bbcode-studio`](https://github.com/FFans/bbcode-studio) (45 added, 37% complete)
@@ -44,6 +48,7 @@ CHANGELOG
 * [`huseyinfiliz/custom-profile-page`](https://github.com/huseyinfiliz/custom-profile-page) (24 added, 82% complete)
 * [`linkrobins/font-sizer`](https://github.com/linkrobins/font-sizer) (4 added, 33% complete)
 * [`prm/analytics`](https://github.com/smmpanelscripts1/prm-analytics) (26 added, 70% complete)
+* [`ramon/backup`](https://github.com/ram0ng1/backup) (120 added, 48% complete)
 * [`tapao/auto-ai-moderation`](https://github.com/Tapao-NonSen/Auto-AI-Moderation) (16 added, 67% complete)
 * [`walsgit/recycle-bin`](https://github.com/WalsGit/recycle-bin) (30 added, 100% complete)
 
