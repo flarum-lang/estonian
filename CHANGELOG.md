@@ -21,6 +21,7 @@ CHANGELOG
 * [`ernestdefoe/kiosk`](https://github.com/ernestdefoe/kiosk) (171 added, 25% complete)
 * [`ernestdefoe/member-map`](https://github.com/ernestdefoe/member-map) (75 added, 48% complete)
 * [`ernestdefoe/pigeonhole`](https://github.com/ernestdefoe/pigeonhole) (35 added, 100% complete)
+* [`ernestdefoe/rotation`](https://github.com/ernestdefoe/rotation) (14 added, 15% complete)
 * [`ernestdefoe/syllabus`](https://github.com/ernestdefoe/syllabus) (186 added, 54% complete)
 * [`ernestdefoe/warren`](https://github.com/ernestdefoe/warren) (10 added, 30% complete)
 * [`ffans/bbcode-studio`](https://github.com/FFans/bbcode-studio) (45 added, 37% complete)
