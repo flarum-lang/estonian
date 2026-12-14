@@ -5,8 +5,137 @@
 ernestdefoe-header-nav:
   admin:
     open_editor: 'Ava menüüredaktor'
+  api:
+    mega_invalid: 'Megamenüüd: {field} pole korrektne.'
   forum:
     editor:
+      add_link: 'Lisa link'
+      drag: 'Järjekorra muutmiseks lohista'
+      home_placeholder: Avaleht
+      icon: 'Ikoon (Font Awesome klass)'
+      label: Nimi
+      logo_label: 'Logo kõrgus (pikslid)'
+      mega_add: 'Lisa megamenüü'
+      mega_copy_of: '{title} (koopia)'
+      mega_import: 'Impordi megamenüü'
+      mega_off: 'See on välja lülitatud.'
+      mega_untitled: Megamenüü
+      new_tab: 'Ava uuel vahekaardil'
       place_header: Päis
+      place_hidden: Peidetud
+      place_menu: Menüü
+      remove: 'Eemalda see link'
+      reset: 'Alusta uuesti'
+      save: 'Salvesta menüü'
+      saved: 'Menüü on salvestatud.'
+      title: Menüü
+      unsaved: 'Salvestmata muudatused'
+      url: Aadress
+      url_placeholder: '/p/privacy või https://example.com'
     label: 'Foorumi menüü'
+    mega:
+      close: 'Sulge menüü'
+      search_label: 'Otsi sellest menüüst'
+      search_placeholder: 'Otsi sellest menüüst…'
+    mega_editor:
+      accent: 'Aksendi värv'
+      add_link: 'Lisa link'
+      add_section: 'Lisa kategooria'
+      address: Aadress
+      address_placeholder: '/p/privacy või https://example.com'
+      announce: Teavitused
+      announce_text: Tekst
+      aud_all: Kõik
+      aud_groups: 'Valitud grupid'
+      aud_guests: 'Ainult külalised'
+      aud_members: 'Ainult liikmed'
+      audience: 'Kes seda näevad'
+      back: 'Tagasi menüüsse'
+      badge: 'Märgi tekst'
+      badge_color: 'Märgi värv'
+      band_gradient: Värviüleminek
+      band_none: Pole
+      border: Piirjoon
+      border_line: Joon
+      border_none: Pole
+      color_placeholder: 'Vaikeväärtus või #336699'
+      cols: Veerud
+      delete: Kustuta
+      density_comfortable: Mugav
+      density_compact: Kompaktne
+      descSize_lg: Suur
+      descSize_md: Tavaline
+      descSize_sm: Väike
+      desc_size: 'Kirjelduse suurus'
+      dest: 'Kuhu see läheb'
+      dest_address: Aadress…
+      dest_group_account: 'Konto ja otsing'
+      dest_group_nav: 'Selle foorumi menüü'
+      dest_group_tags: Sildid
+      dest_login: 'Logi sisse'
+      dest_notifications: Teavitused
+      dest_search: Otsi
+      dest_settings: Seaded
+      dest_signup: Liitu
+      divider: 'Kategooria eraldajad (paksus)'
+      divider_color: 'Eraldaja värv'
+      duplicate: Duplikaat
+      enabled: 'Sisse lülitatud'
+      export: Ekspordi
+      greet_guest: 'Tervitus külalistele'
+      greeting: Tervitus
+      help_label: 'Nupu tekst'
+      help_text: Tekst
+      help_title: Pealkiri
+      icon: 'Ikoon (Font Awesome klass)'
+      icon_color: 'Ikooni värv'
+      icon_style: 'Lingi ikoonid'
+      link: Link
+      link_desc: Kirjeldus
+      link_title: 'Lingi nimi'
+      menu_title: 'Menüü nimi'
+      move_to: 'Liiguta kategooriasse'
+      new_tab: 'Ava uuel vahekaardil'
+      open_click: 'Ainult klikk'
+      preview: Eelvaade
+      preview_desktop: Töölaud
+      preview_phone: Telefon
+      problem_groups: 'vali vähemalt üks grupp'
+      promo_button: 'Nupu tekst'
+      promo_text: Tekst
+      promo_title: Pealkiri
+      remove_link: 'Eemalda see link'
+      remove_section: 'Eemalda see kategooria'
+      section: Kategooria
+      section_title: 'Kategooria pealkiri'
+      sep: 'Linkide eraldajad (paksus)'
+      sep_color: 'Eraldajate värv'
+      shadow: Vari
+      shadow_none: Pole
+      shadow_soft: Pehme
+      shadow_strong: Tugev
+      show: Näita
+      show_cat_icons: 'Kategooria ikoonid'
+      show_desc: Kirjeldused
+      show_link_icons: 'Lingi värvid'
+      starter:
+        account: 'Sinu konto'
+        all: 'Kõik vestlused'
+        find: Otsi
+        login: 'Logi sisse'
+        notifications: Teavitused
+        search: Otsi
+        settings: Seaded
+        signup: Liitu
+        tags_desc: 'Sirvi teema järgi'
+      style: 'Menüü stiil'
+      style_classic: Klassikaline
+      style_raised: 'Tõstetud kaardid'
+      tab_behaviour: Menüü
+      tab_content: 'Kategooriad ja lingid'
+      tab_extras: 'Tervitus ja muud lisad'
+      tab_look: Välimus
+      texture: Tekstuur
+      untitled: 'Uus megamenüü'
+      width: 'Töölaua laius'
     more: Veel
