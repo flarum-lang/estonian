@@ -4,9 +4,119 @@
 
 nwnuyhs-user-manager:
   admin:
+    activate: Aktiveeri
+    add_group: 'Lisa gruppi'
+    add_group_title: 'Lisa gruppi ({count})'
+    admin_confirm_title: 'Tee nad adminiks?'
+    any: Mõni
+    cancel: Loobu
     card_today: 'Uus täna'
     card_total: 'Kõik kasutajad'
+    card_week: 'Uus sellel nädalal'
+    card_yesterday: '{count} eile'
+    chosen: '{count} valitud'
+    clear_filters: 'Tühjenda kõik filtrid'
+    clear_selection: 'Tühjenda valik'
+    close: Sulge
+    col_active: 'Viimati aktiivne'
+    col_comments: Vastuseid
+    col_discussions: Vestluseid
+    col_email: E-post
+    col_groups: Grupid
+    col_joined: Liitunud
+    col_login: Sisselogimine
+    col_points: Punkte
+    col_status: Staatus
+    col_user: Kasutaja
+    columns: Veerud
+    confirmed: Kinnitatud
+    csv:
+      confirmed: 'E-post on kinnitatud'
+      discussions: Vestlused
+      display_name: 'NÄidatav nimi'
+      email: E-post
+      groups: Grupid
+      id: ID
+      joined: Liitunud
+      last_seen: 'Viimati aktiivne'
+      username: Kasutajanimi
+    custom: Kohandatud
+    custom_days: Päevad
+    delete: Kustuta
+    delete_all: 'Kustuta konto ja nende postitused'
+    delete_keep: 'Kustuta konto, säilita postitused'
+    delete_word: KUSTUTA
+    details: Üksikasjad
+    edit: Muuda
+    export: Ekspordi
+    failed: '{count} ebaõnnestus {reason}'
+    filter_active: 'Viimati aktiivne'
+    filter_group: Grupp
+    filter_joined: Liitunud
+    filter_login: Sisselogimisviis
+    filter_points: Punktid
+    hide_list: 'Peida nimekiri'
+    just_now: 'Just nüüd'
+    load_more: 'Laadi rohkem'
+    log_activate: 'aktiveeriti {count}'
+    max: Maks.
+    message: Sõnum
+    min: Min.
+    more_filters: 'Rohkem filtreid'
     nav: 'Kasutajate haldamine'
+    never: 'Mitte kunagi'
+    next: Järgmine
+    no_posts: 'Postitusi pole veel'
+    note_help: 'Ainult adminid näevad seda'
+    note_saved: Salvestatud
+    note_updated: 'Uuendatud {date}'
+    per_page: 'Lehe kohta'
+    previous: Eelmine
+    profile: Profiil
+    provider_discord: Discord
+    provider_facebook: Facebook
+    provider_github: GitHub
+    provider_google: Google
+    provider_password: 'E-post + parool'
+    provider_twitter: 'X (Twitter)'
+    provider_wechat: WeChat
+    provider_wechat_mp: 'WeChat ametlik konto'
+    quick_all: Kõik
+    quick_confirmed: Kinnitatud
+    quick_new: 'Uus (7 päeva)'
+    quick_silent: 'Pole kunagi postitatud'
+    quick_unconfirmed: Kinnitamata
+    remove_group: 'Eemalda grupist'
+    remove_group_title: 'Eemalda grupist ({count})'
+    resend: 'Saada kinnitus uuesti'
+    reset_password: 'Saada parooli nullimine'
+    save: Salvestatud
+    select: Vali
+    select_page: 'Vali see lehekülg'
+    setting_cleanup_days: 'Päevi enne puhastamist'
+    setting_per_page: 'Kasutajaid lehe kohta'
+    setting_per_page_help: 'Kui palju kasutajaid on igal lehel.'
+    show_list: 'Näita nimekirja'
+    skipped: '{count} jäeti vahele'
+    sort_active: 'Viimati aktiivne'
+    sort_comments: 'Enim vastuseid'
+    sort_discussions: 'Enim vestlusi'
+    sort_money: 'Enim punkte'
+    sort_newest: 'Uuemad eespool'
+    sort_oldest: 'Vanemad eespool'
+    sort_username: Kasutajanimi
+    status_banned: Bännitud
+    status_idle: Mitteaktiivne
+    status_ok: Aktiivne
+    status_pending: Ootel
     tab_cleanup: Puhasta
+    tab_log: 'Tegevuste logi'
+    tab_note: Märkus
+    tab_overview: Ülevaade
+    tab_posts: Postitused
+    tab_sessions: Sisselogimised
     tab_settings: Seaded
     tab_users: Kasutajad
+    unconfirmed: Kinnitamata
+    unknown_browser: Veebibrauser
+    unknown_device: 'Tundmatu seade'
