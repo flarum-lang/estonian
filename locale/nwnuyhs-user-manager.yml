@@ -31,6 +31,7 @@ nwnuyhs-user-manager:
     columns: Veerud
     confirmed: Kinnitatud
     csv:
+      comments: Vastused
       confirmed: 'E-post on kinnitatud'
       discussions: Vestlused
       display_name: 'NÄidatav nimi'
@@ -39,7 +40,11 @@ nwnuyhs-user-manager:
       id: ID
       joined: Liitunud
       last_seen: 'Viimati aktiivne'
+      password: 'E-post + parool'
+      points: Punktid
       username: Kasutajanimi
+      value_no: Ei
+      value_yes: Jah
     custom: Kohandatud
     custom_days: Päevad
     delete: Kustuta

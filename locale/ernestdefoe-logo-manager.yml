@@ -4,8 +4,87 @@
 
 ernestdefoe-logo-manager:
   admin:
+    align: Joondus
+    align_center: Keskel
+    align_left: Vasakul
+    backup_export_heading: Ekspordi
+    backup_import: 'Vali varukoopia fail'
+    backup_import_heading: Impordi
+    dimensions: '{width} × {height}'
+    effect_brightness: Heledus
+    effect_contrast: Kontrast
+    effect_grayscale: Hallskaalas
+    effect_invert: Negatiiv
+    effect_opacity: Läbipaistmatus
+    effects_heading: Efektid
     enabled: 'Lülita logode haldur sisse'
+    favicon_format_ico: ICO
+    favicon_format_png: PNG
+    favicon_format_svg: SVG
+    favicon_heading: Favicon
+    favicon_none: 'Faviconi pole'
+    feast_fathers_day_us: 'Isadepäev (USA)'
+    feast_mothers_day_us: 'Emadepäev (USA)'
+    header_height: 'Päise kõrgus'
+    header_height_manual: 'Määra ise'
+    height: 'Logo kõrgus'
+    height_phone: 'Logo kõrgus telefonidel'
+    hover_grow: Kasvata
+    hover_heading: 'Kursori all'
+    hover_lift: Tõsta
+    hover_none: 'Mitte midagi'
+    hover_spin: Pööra
+    logo_dark: 'Tumeda režiimi logo'
+    logo_heading: 'Logo failid'
+    logo_light: Logo
+    preset_mono: Halltoonides
+    preset_soft: 'Pehme vari'
+    presets: Eelseaded
+    recolor_color: Värv
+    remove: Eemalda
+    replace: Asenda
+    report_next: 'Järgmine muudatus'
+    report_now: 'Näidatakse praegu'
+    report_refresh: 'Kontrolli uuesti'
+    report_seasons: Hooajad
+    report_slot_favicon: favicon
+    report_slot_logo_light: logo
+    season_active_now: 'Käib praegu'
+    season_add: 'Lisa hooaeg'
+    season_after: 'Päeva pärast'
+    season_before: 'Päeva enne'
+    season_corner: Nurk
+    season_decoration: Dekoratsioon
+    season_delete: 'Kustuta see hooaeg'
+    season_density: Kogus
+    season_drag: 'Järjekorra muutmiseks lohista'
+    season_enabled: 'Sisse lülitatud'
+    season_favicon: Favicon
+    season_feast: Kuupäev
+    season_from: Alates
+    season_logo: 'Hooaja logo'
+    season_name: Nimi
+    season_none: Pole
+    season_scale: 'Dekoratsiooni suurus'
+    season_to: Kuni
+    season_weather: Ilm
+    season_when: Millal
+    season_when_range: 'Kahe kuupäeva vahel'
+    seasons_timezone: Ajavöönd
+    seasons_timezone_default: 'Serveri vaikeväärtus'
+    shadow_blur: Hägusus
+    shadow_color: 'Varju värv'
+    shadow_heading: Vari
+    shadow_x: 'Horisontaalne nihe'
+    shadow_y: 'Vertikaalne nihe'
+    size_heading: 'Suurus ja asukoht'
+    svg_badge: SVG
+    tab_backup: Varunda
     tab_effects: Efektid
+    tab_favicon: Favicon
     tab_logo: Logo
     tab_seasons: Hooaeg
+    tab_size: 'Suurus ja asukoht'
     title: 'Logo haldur'
+    upload: 'Vali fail'
+    uploading: Üleslaadimine…
