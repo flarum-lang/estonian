@@ -49,6 +49,7 @@ CHANGELOG
 * [`huseyinfiliz/custom-profile-page`](https://github.com/huseyinfiliz/custom-profile-page) (24 added, 82% complete)
 * [`huseyinfiliz/rewind`](https://github.com/huseyinfiliz/rewind) (63 added, 20% complete)
 * [`linkrobins/font-sizer`](https://github.com/linkrobins/font-sizer) (4 added, 33% complete)
+* [`nwnuyhs/flarum-user-manager`](https://github.com/nwnuyhs/flarum-user-manager) (109 added, 53% complete)
 * [`prm/analytics`](https://github.com/smmpanelscripts1/prm-analytics) (26 added, 70% complete)
 * [`ramon/backup`](https://github.com/ram0ng1/backup) (120 added, 48% complete)
 * [`tapao/auto-ai-moderation`](https://github.com/Tapao-NonSen/Auto-AI-Moderation) (16 added, 67% complete)
