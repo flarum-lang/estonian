@@ -10,6 +10,9 @@ CHANGELOG
 * [`ekumanov/flarum-ext-cls-fix`](https://github.com/ekumanov/flarum-ext-cls-fix) (100% complete)
 * [`ernestdefoe/pacer`](https://github.com/ernestdefoe/pacer) (36% complete)
 * [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) (39% complete)
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
+* [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (100% complete)
 * [`nuovacaptur/registration-roles`](https://github.com/Dom-9494/registration-roles) (100% complete)
 
 
