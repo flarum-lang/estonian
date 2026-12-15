@@ -3,6 +3,12 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 huseyinfiliz-simple-dark-mode:
+  admin:
+    settings:
+      always_show_header_toggle_help: 'Vaikimisi näidatakse päises olevat nuppu ainult külalistele. Lülita see valik sisse, et näidata nuppu ka sisseloginud kasutajatele (neil on see lüliti niikuinii alati oma kasutajamenüüs olemas).'
+      always_show_header_toggle_label: 'Näita foorumi päises alati teemavahetuse nuppu'
+      solid_icon_help: 'Kasutab teemalüliti jaoks tavaliste (kontuurikoonide asemel) täidetud Font Awesome''i ikoone.'
+      solid_icon_label: 'Näita teema ikooni täidetud stiilis'
   forum:
     header:
       toggle_tooltip: 'Lülita teemat'

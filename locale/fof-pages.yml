@@ -25,6 +25,15 @@ fof-pages:
       title_placeholder: Pealkiri
       url_label: URL
       url_placeholder: URL
+    page_selection_modal:
+      empty_text: 'Lehekülgi ei leitud.'
+      load_more_button: '=> core.ref.load_more'
+      results_text: '{count, plural, one {# lehekülg laaditud} other {# lehekülge laaditud}}'
+      retry_button: '=> fof-pages.ref.retry'
+      search_error: 'Lehekülgede laadimine ebaõnnestus.'
+      search_label: 'Otsi lehekülgi pealkirja järgi'
+      search_placeholder: 'Otsi pealkirja järgi'
+      title: 'Vali lehekülg'
     pages:
       create_button: 'Loo lehekülg'
     pages_list:
@@ -32,10 +41,20 @@ fof-pages:
       title: Pealkiri
     permissions:
       restricted: 'Vaata piiratud lehekülgi'
+    select_page_setting:
+      choose_button: 'Vali lehekülg'
+      clear_button: Tühjenda
+      deleted_label: '(kustutatud lehekülg)'
+      load_error: 'Lehekülje laadimine ebaõnnestus.'
+      retry_button: '=> fof-pages.ref.retry'
+      unloaded_label: 'Lehekülg {id}'
+  api:
+    search_too_long_message: 'Otsing on liiga pikk.'
   ref:
     content: Sisu
     create_page: 'Loo lehekülg'
     pages: Leheküljed
+    retry: 'Proovi uuesti'
     slug: Slug
     title: Pealkiri
     url: URL

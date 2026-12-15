@@ -18,12 +18,14 @@ ernestdefoe-opensearch:
     test_button: 'Kontrolli ühendust'
     test_fail: 'Klasteriga ühenduse loomine ebaõnnestus'
     test_ok: Ühendatud
+    url_help: "Sinu OpenSearchi või Elasticsearchi klastri täielik URL koos skeemi ja pordiga – näiteks https://localhost:9200. Kui klastris on turvalisus keelatud, jäta kasutajanimi ja parool tühjaks.\n"
     url_label: 'Klasteri URL'
     use_for_discussions: 'Vestluse otsing'
     use_for_posts: 'Postituse otsing'
     use_for_users: 'Kasutaja otsing'
     username_help: "Valikuline. Vajalik ainult siis kui klaster nõuab autentimist.\n"
     username_label: Kasutajanimi
+    verify_tls_help: "Lülita see välja ainult siis, kui klastriga suheldakse privaatvõrgu kaudu ja see kasutab iseallkirjastatud sertifikaati. Ära lülita seda kunagi välja avaliku interneti kaudu ligipääsetava klastri puhul – kinnitamata ühendust saab pealt kuulata.\n"
     verify_tls_label: 'Kinnita TSL sertifikaat'
   forum:
     powered_by: 'Kasutab OpenSearchi'

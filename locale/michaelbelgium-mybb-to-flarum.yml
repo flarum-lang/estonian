@@ -18,12 +18,17 @@ michaelbelgium-mybb-to-flarum:
           db_label: 'Andmebaasi nimi'
           host_label: 'Andmebaasi host'
           password_label: 'Andmebaasi parool'
+          path:
+            help_text: 'MyBB saidi täielik asukoht, näiteks: /var/www/mybb.'
+            label: 'MyBB täielik asukoht'
           prefix_label: 'Tabeli eesliide'
           title: 'MyBB seaded'
           user_label: 'Andmabaasi kasutaja'
         options:
+          debug_mode_label: 'Lülita logimine sisse'
           migrate_attachments_label: 'Migreeri lisatud failid'
           migrate_avatars_label: 'Avataride migreerimine'
+          migrate_private_messages_label: 'Tõsta ümber privaatsed sõnumid (nõuab lisaprogrammi flarum/messages)'
           migrate_soft_posts_label: 'Migreeri prügikastis olevad postitused'
           migrate_soft_threads_label: 'Migreeri prügikastis olevad vestlused'
           title: 'Muud valikut'

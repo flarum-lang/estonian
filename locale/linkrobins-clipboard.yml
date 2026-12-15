@@ -5,7 +5,9 @@
 linkrobins-clipboard:
   admin:
     settings:
+      codeLang_help: 'Näita iga koodiploki paremas ülanurgas tuvastatud programmeerimiskeelt (nt. python, bash, javascript). Nõuab süntaksi esiletõstjat, mis lisab koodielementidele klassi language-X.'
       codeLang_label: 'Näita koodiplokkidel keele koodi'
+      copy_enable_help: 'Kui see on sisse lülitatud, näidatakse postitustes iga koodiploki juures kopeerimisnuppu. Külastajad saavad sellel klikkides koodi lõikelauale kopeerida.'
       copy_enable_label: 'Kasuta koodiplokkides kopeerimise nuppu'
       themes:
         cnblog: cnBlogs
@@ -15,10 +17,12 @@ linkrobins-clipboard:
         jianshu: 'Jian Shu'
         lingcoder: LingCoder
         segmentfault: SegmentFault
+      themes_help: 'Vali kopeerimisnupu visuaalne stiil. Iga kujundus kasutab erinevaid ikoone, värve ja paigutust.'
       themes_label: 'Kopeerimise nupu stiil'
   forum:
     action_copy: Kopeeri
     copy_code_aria: 'Kopeeri kood'
     error_btn: Viga
+    msg: 'Vajuta {actionKey}, et {action}'
     no_support: 'Pole toetatud'
     ok_btn: Kopeeritud

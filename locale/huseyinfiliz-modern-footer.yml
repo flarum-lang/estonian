@@ -16,8 +16,10 @@ huseyinfiliz-modern-footer:
       bottom_section: 'Alumine osa'
       custom: Kohandatud
       custom_html: 'Kohandatud HTML kood'
+      custom_html_help: 'Seda HTML koodi näidatakse igale külastajale just täpselt sellisena nagu ta on. Sisesta ainult kood, mida sa usaldad.'
       custom_js: 'Kohandatud JS'
       custom_js_code: 'Kohandatud JavaScripti kood'
+      custom_js_help: 'See kood käivitatakse otse iga külastaja veebibrauseris. Lisa ainult kood, mida sa usaldad.'
       display_mode: 'Jaluse näitamise režiim'
       font_awesome_icon: 'Font Awesome ikoonid'
       forum_logo: 'Foorumi logo'

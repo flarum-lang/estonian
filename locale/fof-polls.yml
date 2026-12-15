@@ -34,7 +34,9 @@ fof-polls:
     settings:
       discussion_polls:
         heading: 'Vestluse küsitlused'
+        help: 'Need valikud reguleerivad postitustele lisatud küsitlusi.'
       enable_discussion_polls: 'Lülita küsitluste kasutamine sisse'
+      enable_discussion_polls_help: 'Kui see on sisse lülitatud, saavad kasutajad luua arutelupostituste sees küsitlusi. Keela see valik, kui soovid kasutada ainult üldiseid küsitlusi.'
       enable_global_polls: 'Lülita sisse üldiste küsitluste kasutamine'
       enable_global_polls_help: 'Üldised küsitlused pole seotud ühegi konkreetse postitusega ja neid võib näha eraldi küsitluste leheküljelt.'
       enabled_poll_groups: 'Lülita vestluste grupid sisse'
@@ -47,6 +49,12 @@ fof-polls:
         help: 'Need seaded määravad üldised küsitluste funktsioonid.'
       image:
         heading: 'Pildi seaded'
+        help: 'Seadista piltide üleslaadimise piirangud ja mõõtmed. Pildid teisendatakse automaatselt WebP-vormingusse ning neist luuakse kohanduvad variandid.'
+      image_dimensions_help: 'Salvestatud piltide baasmõõtmed. Kui lähtepilt on piisavalt suur, luuakse HiDPI-variandid (@2x, @3x) automaatselt.'
+      image_height: 'Muuda pildi kõrgust (pikslites)'
+      image_width: 'Muuda pildi laiust (pikslites)'
+      max_image_upload_size: 'Maksimaalne üleslaadimise suurus (KB)'
+      max_image_upload_size_help: 'Üleslaaditavate piltide maksimaalne failimaht kilobaitides. Pildid teisendatakse pärast üleslaadimist automaatselt WebP-vormingusse ja nende suurust muudetakse, mistõttu on lõplik salvestatud maht tavaliselt tunduvalt väiksem. Vaikimisi on see 10240 KB (10 MB).'
       max_options: 'Maksimaalne vastusevariantide arv küsitluses'
       options_color_blend: 'Teksti värv küsitluste vastusevalikutes'
       options_color_blend_help: 'Kasuta seda valikut, et teha küsitluse vastusevariandid paremini loetavaks. Lülita see valik välja, kui see põhjustab mingeid probleeme sinu foorumi välimusega.'
@@ -84,6 +92,7 @@ fof-polls:
       date_placeholder: 'Küsitluse lõpu kuupäev (valikuline)'
       delete: Kustuta
       edit_title: 'Muuda küsitlust'
+      empty_answers: '{count, plural, one {# vastus on tühi — palun täida see või eemalda see.} other {# vastust on tühjad — palun täida need või eemalda need.}}'
       error: '=> core.lib.error.generic_message'
       hide_votes_label: 'Peida vastused kuni küsitlus lõpeb'
       hide_votes_label_help: 'Kasutaja, kes lisas küsitluse, võib alati vastuseid näha.'
@@ -101,6 +110,7 @@ fof-polls:
         alt_label: 'Pildi alt tekst'
         help: 'Laadi üles pilt, mida näidatakse küsitluse kõrval (valikuline).'
         label: 'Küsitluse pilt'
+        url_deprecated: 'See küsitlus kasutab välise pildi URL-i. Välised URL-id pole enam toetatud ja eemaldatakse tulevases versioonis. Palun laadi pilt üleslaadimisnupu abil uuesti üles.'
       poll_option_image:
         help: 'Laadi üles pilt, mida näidatakse küsitluse vastusevariantide juures (valikuline).'
         label: 'Küsitluse vastuse pilt'
@@ -127,6 +137,7 @@ fof-polls:
       cannot_change_vote: 'Sa ei saa oma vastust pärast vastamist enam muuta.'
       cannot_start_poll_button: 'Küsitluse käivitamine ebaõnnestus'
       draft_label: Mustand
+      scheduled_error_tooltip: 'Ajastatud avaldamine ebaõnnestus. Ava küsitlus, et näha miks.'
       scheduled_label: 'Ajastatud {date}'
       start_poll_button: 'Alusta üldist küsitlust'
       submit_button: Vasta
@@ -143,6 +154,7 @@ fof-polls:
       publish_label: 'Avalda kohe'
       publish_success: 'Küsitlus on avaldatud.'
       schedule_publish_label: 'Ajasta avaldamine'
+      toggle_dropdown_accessible_label: 'Lülita küsitluse menüüd'
       unpublish_confirmation: 'Kas teha see küsitlus tagasi mustandiks? See pole seejärel enam nähtav.'
       unpublish_error_has_votes: 'Ei saa peita. Küsitlusele on juba vastatud. Alternatiivina võid selle hoopis kustutada.'
       unpublish_label: 'Mine tagasi mustandisse'

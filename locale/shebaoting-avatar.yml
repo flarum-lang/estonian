@@ -25,7 +25,14 @@ shebaoting-avatar:
       saved: 'Avatar on salvestatud.'
       sign_in_title: 'Logi sisse, et stiliseerida oma avatari.'
       tabs:
+        Bottoms: Püksid
+        Eyes: Silmad
+        Face: Nägu
+        Hair: Juuksed
+        Hats: Mütsid
+        Left_Hand: 'Vasak käsi'
         Outfits: Riided
+        Right_Hand: 'Parem käsi'
         Tops: Särgid
       title: 'Stiliseeri avatar'
     nav:

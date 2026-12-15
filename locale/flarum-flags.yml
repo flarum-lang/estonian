@@ -2,6 +2,12 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-flags/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      post:
+        dismissed_flags: 'Kasutaja {postuser} postituselt {post} vestluses {discussion} eemaldati mittesobivuse märgistus'
+        flagged: 'Kasutaja {postuser} postitus {post} vestluses {discussion} märgiti mittesobivaks. Põhjus {reason}'
 flarum-flags:
   admin:
     permissions:

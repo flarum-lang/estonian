@@ -5,8 +5,13 @@
 nwnuyhs-history:
   forum:
     clear: Tühjenda
+    clear_confirm: 'Kas kustutada kogu sirvimise ajalugu? Seda ei saa tühistada.'
     cleared: 'Ajalugu on tühjendatud'
+    empty: 'Siin pole veel midagi. Sinu alustatud vestluseid näidatakse siin.'
     nav: Ajalugu
     pause: 'Peata ajalugu'
+    paused: 'Ajaloo salvestamine on peatatud, seega praegu alustatud vestluseid ei lisata.'
+    remove: 'Eemalda ajaloost'
     resume: 'Taasta ajalugu'
+    subtitle: 'Vestlused, mida sa oled alustanud. Värskeimad on üleval. Seda näed ainult sina.'
     title: Ajalugu

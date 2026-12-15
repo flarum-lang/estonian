@@ -5,6 +5,7 @@
 fof-rich-text:
   admin:
     settings:
+      force_compact_paragraphs: 'Kasuta kõikide kasutajate jaoks jõuga kompaktseid lõike (Sisestab uue lõigu asemel reavahetuse)'
       toggle_on_editor: 'Näita redaktoris vormindatud teksti lülitit'
   forum:
     settings:
@@ -34,7 +35,7 @@ fof-rich-text:
       ordered_list_tooltip: 'Nummerdatud loetelu({modifierKey}-shift-9)'
       paragraph_tooltip: 'Muuda lõiguks ({modifierKey}-shift-0)'
       quote_tooltip: 'Sisesta tsitaat ({modifierKey}-q)'
-      spoiler_block_tooltip: 'Bloeeri spoiler/Rippvalik'
+      spoiler_block_tooltip: 'Blokeeri spoiler/Rippvalik'
       spoiler_inline_tooltip: 'Spoiler ({modifierKey}-;)'
       strike_tooltip: 'Maha tõmmatud (alt-shift-5)'
       sub_tooltip: 'Alaindeks ({modifierKey}-,)'
