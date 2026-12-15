@@ -134,7 +134,7 @@ linkrobins-support:
     index:
       back_to_desk: 'Tagasi kasutajatoe juurde'
       deleted_badge: Kustutatud
-      empty: 'Pole pöördumisi, mida näidata'
+      empty: 'Pole pöördumisi, mida näidata.'
       empty_status:
         in_progress: 'Ühtegi pöördumist pole töös.'
         open: 'Avatud pöördumisi pole.'

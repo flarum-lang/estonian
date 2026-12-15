@@ -16,12 +16,17 @@ antoinefr-money:
       edit_money_label: 'Muuda raha'
     settings:
       autoremove: 'Uuenda raha automaatselt'
+      cascaderemove: 'Eemalda postituste eest antud raha, kui vestlus kustutatakse'
       helpextensionlikes: 'Nõuab lisaprogrammi <code>flarum/likes</code>'
+      helpmoneyname: 'Kasuta väärtuse lisamiseks kohatäidet <code>[money]</code>'
+      helppostminimumlength: 'Välja lülitamiseks sisesta 0'
+      ignore_notifying_users: 'Kui kontrollitakse sõnade arvu vastustes, siis keskendu ainult sisu osale'
       moneyfordiscussion: 'Uue vestluse alustamise eest antud raha'
       moneyforlike: 'Postituse meeldimise eest antud raha'
       moneyforpost: 'Uue postituse eest antud raha'
       moneyname: 'Raha nimi'
       noshowzero: 'Ära näita, kui väärtus on null'
+      postminimumlength: 'Postituse minimaalne pikkus raha saamiseks'
       title: Seaded
   forum:
     modal:

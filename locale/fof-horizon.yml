@@ -5,6 +5,15 @@
 fof-horizon:
   admin:
     settings:
+      email_concurrency: 'Samaaegselt väljaminevad e-mailid'
+      email_concurrency_help: "Korraga edastatavate e-kirjade maksimaalne arv. Kui keskkonnamuutuja\n(REDIS_HORIZON_EMAIL_CONCURRENCY) või faili config.php väärtus on määratud,\nkirjutab see siinse valiku üle.\n"
+      locked_by_code: 'Määratud koodis (config.php või extend.php) väärtusele {value} — muuda seda seal, mitte siin.'
+      locked_by_env: 'Määratud keskkonnamuutujaga väärtusele {value} — muuda seda seal, mitte siin.'
+      mail_help: "Määra, mitu e-kirja saadetakse korraga. Iga töötaja saadab ühe e-kirja korraga,\nseega tähistab see samaaegselt väljuvate kirjade arvu. Sea see oma meiliteenuse\npakkuja samaaegsete ühenduste piirangule vastavaks, et sa seda ei ületaks.\nVaikeväärtuse (1) kasutamiseks jäta väli tühjaks.\n"
+      mail_title: 'E-kirjade kohaletoimetamine'
+      memory_limit: 'Peaprotsessi mälulimiit (MB)'
+      memory_limit_help: "Horizoni peamise järelevalveprotsessi mälulimiit: selle ületamisel\ntaaskäivitab peaprotsess end ise. Iga töötaja mälu määrab tema enda järelevalveprotsess.\n"
+      supervisor_help: "Horizon käitab järjekorra töötajaid tasandatud profiilides (standard, fast,\nlong, emails). Töötajate arvu, mälu ja järjekordi seadistatakse igas paigalduses\neraldi keskkonnamuutujate REDIS_HORIZON_*, faili config.php (võtme \"horizon\" all)\nvõi failis extend.php oleva Horizoni laiendaja kaudu — täpsemat teavet vaata\nlisaprogrammi README-failist. Pärast töötajate seadistuse muutmist taaskäivita Horizon.\n"
       supervisor_title: 'Töötaja seaded'
       trim_completed: 'Kärbi lõpetatud tööd'
       trim_completed_help: "Seda tabelit kasutatakse Horizon töölaual lõpetatud tööde näitamiseks.\n"
@@ -25,6 +34,7 @@ fof-horizon:
       data:
         failed-jobs: 'Ebaõnnestunud tööd'
         failed-last-seconds: 'Ebaõnnestunud tööd viimase sekundi jooksul'
+        highest-throughput-queue: 'Kõige hõivatum järjekord'
         jobs-past-hour: 'Töid viimase tunni jooksul'
         jobs-per-minute: 'Töid minutis'
         max-runtime: 'Maks. käivitusaeg'
@@ -32,6 +42,7 @@ fof-horizon:
         max-wait: 'Maksimaalne ootamine'
         max-wait-time: 'Maks. ootamise aeg'
         pending-jobs: 'Ootel tööd'
+        processes: Tööprotsessid
         recent-jobs: Tööd
         redis-blocked-clients: 'Blokeeritud kliente'
         redis-connected-clients: 'Ühendatud kliente'
@@ -48,25 +59,38 @@ fof-horizon:
           running: Käimas
         total-processes: 'Protsesse kokku'
       error:
+        fetch_failed: 'Horizoni statistika tõmbamine ebaõnnestus. Palun kontrolli oma Redise seadeid.'
+        setup_docs: 'Vaata Redise seadistamise dokumentatsiooni'
         title: 'Ühenduse viga'
       full_dashboard: 'Horizon töölaud'
       heading: 'Järjekorra ülevaade'
       health:
         critical: Kriitiline
         excellent: Suurepärane
+        factor:
+          memory: 'Redise mälukoormus: {value}'
+          status: 'Horizon on {value}'
+          wait: 'Pikk järjekorra ooteaeg: {value}'
         good: Hea
         poor: Vilets
         tooltip_heading: 'Tervis: {score}/100'
       horizon_max_wait_none: Pole
+      horizon_max_wait_value: '{seconds}s järjekorras {queue}'
       period:
         day: 'viimane päev'
+        days: 'viimased {count} päeva'
         hour: 'viimane tund'
+        hours: 'viimased {count} tundi'
+        minutes: 'viimased {count} minutit'
       queue_heading: Järjekord
       refresh: Värskenda
       status:
         inactive: Mitteaktiivne
         paused: Peatatud
+        paused_pending: 'Peatatud · {count} ootamas'
         running: Käimas
       tile:
+        jobs_per_minute: 'Tööd /Min'
         max_wait: 'Maks. ootamine'
+        processes: 'Töötaja protsessid'
         status: Staatus

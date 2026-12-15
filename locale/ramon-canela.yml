@@ -72,7 +72,7 @@ ramon-canela:
         ai_title: 'Paranda AI-ga'
         browser: Brauser
         copied: Kopeeritud!
-        copy_failed: 'Kopeerimine ebaõnnestus'
+        copy_failed: 'Kopeerimine ebaõnnestus.'
         copy_image: 'Kopeeri ekraanipilt'
         copy_prompt: 'Kopeeri AI-st'
         current_text: 'Praegune tekst'

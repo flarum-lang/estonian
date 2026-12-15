@@ -18,5 +18,5 @@ ianm-html-head:
       description_label: Kirjeldus
       drag_handle: 'Järjekorra muutmiseks lohista'
       edit_button: Muuda
-      empty_text: 'Sissekandeid pole'
+      empty_text: 'Sissekandeid pole.'
       header_label: Päis

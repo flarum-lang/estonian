@@ -98,7 +98,7 @@ ernestdefoe-callboard:
       accept: Aktsepteeri
       decline: 'Lükka tagasi'
       message: Sõnum
-      none: 'Pole veel päringuid'
+      none: 'Pole veel päringuid.'
       status:
         accepted: 'vastu võetud'
         declined: 'tagasi lükatud'

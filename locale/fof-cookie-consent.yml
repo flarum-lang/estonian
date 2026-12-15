@@ -5,12 +5,20 @@
 fof-cookie-consent:
   admin:
     settings:
+      allowedCookies: 'Ära kustuta neid küpsiseid'
+      allowedCookies_help: "Üks nimi rea kohta. Mustri määramiseks ümbritse see kaldkriipsudega, nt /^app_/.\nKüpsised, mille Flarum ise määrab, jäetakse alati alles.\n"
       appearance_title: Välimus
       backgroundColor: Taust
       buttonBackgroundColor: Taust
       buttonTextColor: Tekst
+      catchall_title: 'Deklareerimata küpsised'
+      colors_help: "Bänner järgib sinu foorumi kujundust, sealhulgas tumedat režiimi.\nMäära värv ainult selle ülekirjutamiseks — kujunduse värvi kasutamiseks jäta väli tühjaks.\n"
+      configuration_button_title: 'Lisainfo link'
       configuration_title: 'Seadistamise valikud'
+      equalWeightButtons: 'Anna mõlemale nupule võrdne kaal'
+      equalWeightButtons_help: 'Soovitatud. Nõustumise ja keeldumise nuppude ühesugune kujundus väldib külastajate suunamist nõustumise poole.'
       layout: Paigutus
+      layout_help: 'Määrab nõusolekubänneri kuju.'
       layouts:
         bar: Riba
         bar_inline: 'Riba (teksti sees)'
@@ -20,6 +28,7 @@ fof-cookie-consent:
         cloud: Pilv
         cloud_inline: 'Pilv (teksti sees)'
       learnMoreLinkUrl: Link
+      learnMoreLinkUrl_help: 'Lingi peitmiseks jäta see tühjaks.'
       position: Asukoht
       positions:
         bottom_center: 'All keskel'
@@ -31,25 +40,39 @@ fof-cookie-consent:
         top_center: 'Üleval keskel'
         top_left: 'Üleval vasakul'
         top_right: 'Üleval paremal'
+      sweepUndeclared: 'Kustuta küpsised, mida ükski laiendus pole deklareerinud'
+      sweepUndeclared_help: "Kui külastaja keeldub, kustutatakse ka küpsised, mida ükski lisaprogramm pole\nküpsiste nõusoleku lisaprogrammi kaudu deklareerinud. See püüab kinni jälgijad\nlisaprogrammidest, mis pole seda veel kasutusele võtnud — kuid kustutab ka küpsised,\nmida mõni lisaprogramm tegelikult vajab, mis võib selle töö rikkuda. Nende\nsäästmiseks kasuta allolevat lubatud küpsiste nimekirja.\n"
       textColor: Tekst
+      text_help: "Külastajatele näidatav sõnastus asub selle lisaprogrammi keelefailides,\nseega saab seda tõlkida. Kirjuta see üle lisaprogrammiga FoF Linguist või keelepakiga.\n"
       theme_dismiss_title: 'Nuppude värvid'
       theme_popup_title: 'Hüpikakna värvid'
   forum:
     banner:
       accept: Nõus
       decline: Keeldu
+      description: 'Sellel saidil kasutatakse küpsiseid. Saad hallata oma eelistusi või nõustuda kõigi küpsistega.'
+      label: 'Nõusolek küpsistega'
       learn_more: 'Loe lisa'
       preferences: 'Halda eelistusi'
     categories:
       analytics:
+        description: 'Aita meil mõista, kuidas foorumit kasutatakse, et saaksime seda paremaks muuta. Ükski siinsetest küpsistest ei ole foorumi toimimiseks vajalik.'
         title: Analüütika
       marketing:
+        description: 'Kasutatakse reklaamide tõhususe mõõtmiseks ja sulle reklaamide näitamiseks teistel saitidel.'
         title: Turundus
       necessary:
+        description: 'Vajalikud saidi toimimiseks — sisselogimiseks, sisselogituna püsimiseks ja sinu küpsisevaliku meeldejätmiseks. Neid ei saa välja lülitada.'
         title: 'Rangelt vajalik'
+    cookies:
+      cc_cookie: 'Peab sinu küpsise valikut meeles, et seda sinu käest uuesti ei küsitaks.'
+      flarum_remember: 'Logib sind järgmisel külastusel automaatselt uuesti sisse.'
+      flarum_session: 'Hoiab sind sirvimise ajal sisselogituna.'
+      locale: 'Peab meeles sinu valitud keelekoodi.'
     preferences:
       cookie_table:
         description: Eesmärk
         name: Küpsised
+      description: 'Küpsised on väikesed failid, mille see sait sinu veebisirvijas salvestab. Allpool on kirjas, mida ja miks salvestatakse. Saad oma valikut igal ajal muuta.'
       save: 'Salvesta eelistused'
       title: 'Küpsise eelistused'

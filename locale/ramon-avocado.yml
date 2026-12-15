@@ -235,11 +235,11 @@ ramon-avocado:
       load_more: 'Laadi rohkem'
       new_release: 'Uus väljalase'
       not_found: 'Toodet ei leitud.'
-      notes_failed: 'Märkmete laadimine ebaõnnestus'
+      notes_failed: 'Märkmete laadimine ebaõnnestus.'
       notes_loading: 'Märkmete laadimine…'
       products_label: Tooted
       read_notes: 'Loe märkmeid'
-      retry: 'Proovi uuesti.'
+      retry: 'Proovi uuesti'
       title: 'Muudatuste nimekiri'
       types_label: 'Filtreeri liigi järgi'
       version_label: Versioon

@@ -7,6 +7,12 @@ core:
     notification:
       types:
         discussionMerged: 'Sinu liidetavad vestlused'
+flarum-audit:
+  lib:
+    browser:
+      discussion:
+        merged_away: 'Vestlus {discussion} liideti vestlusega {new_discussion}'
+        merged_into: 'Ühendati {post_count} postitust vestlusest {original_discussion_ids_count} vestlusega {discussion}'
 fof-merge-discussions:
   admin:
     permissions:
@@ -25,6 +31,7 @@ fof-merge-discussions:
       updating_failed: 'Vestluse üksikasjade uuendamine ebaõnnestus.'
   email:
     merged:
+      body: "{actor_display_name} ühendas sinu vestluse {merged_discussion_title} vestlusega {discussion_title}.\n\nVaata seda siit: {discussion_url}\n"
       subject: 'Sinu vestlus "{merged_discussion_title}" liideti teise vestlusega'
   forum:
     discussion:
@@ -36,15 +43,20 @@ fof-merge-discussions:
       ordering_heading: 'Liitmise järjestus'
       ordering_suffix_help: 'Postitused, mis liidetakse lõpliku teemaga pannakse vestluse lõppu'
       ordering_suffix_label: 'Lisa liidetud sõnumid vestluse lõppu'
+      preview_truncated: 'Näidatakse postitusi {from} kuni {to}. Postitusi kokku: {total}.'
       search_discussions_placeholder: 'Otsi vestluseid...'
       submit_button: Liida
       title: 'Liida vestlused'
+      type_from_help_text: 'Vali vestlus, millega see vestlus {title} ühendada.'
       type_from_label: 'Liida see vestlus teisega'
       type_heading: 'Liitmise liik'
       type_target_help_text: 'Vali vestlus(ed), mis liita teemasse {title}.'
       type_target_label: 'Liida vestlusega'
     notification:
+      discussion_merged: 'Sinu vestlus {oldTitle} liideti selle vestlusega, mille algatas kasutaja {username}.'
       preferences:
         discussion_merged: 'Kui keegi liidab minu vestluse teisega'
+    post:
+      merged: '{count, plural, one {Liideti 1 postitus vestlusest {titles}.} other {Liideti {count} postitust vestlusest {titles}.}}'
   ref:
     merge: Liida

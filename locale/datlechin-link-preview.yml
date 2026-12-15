@@ -5,9 +5,13 @@
 datlechin-link-preview:
   admin:
     sections:
+      appearance_description: 'Kuidas eelvaate kaardid välja näevad ja kuidas nende lingid avanevad.'
       appearance_label: Välimus
+      behaviour_description: 'Vali, millistele linkidele antakse postituses eelvaade.'
       behaviour_label: Käitumine
+      filtering_description: "Vali, milliste saitide eelvaadet saab näidata. Sisesta üks sait rea kohta või eralda need komadega. Domeen hõlmab ka oma alamdomeene ning * vastab domeeninime ühele osale, näiteks *.example.com.\n"
       filtering_label: Filtreerimine
+      performance_description: 'Kuidas eelvaateid laaditakse ja kui kaua neid vahemälus hoitakse.'
       performance_label: Jõudlus
     settings:
       allowlist_help: 'Kui see on määratud, siis näidatakse ainult nende saitide linkide eelvaateid.'
@@ -25,10 +29,14 @@ datlechin-link-preview:
       convert_media_urls_label: 'Meedia URL-ide eelvaade'
       enable_batch_requests_help: "Paranda kiirust töödeldes mitut lingi eelvaadet samaaegselt. Lülita see välja ainult siis, kui su foorumi vaheserver või tulemüür blokeerib need päringud.\n"
       enable_batch_requests_label: 'Vaata eevaateid hulgi'
+      google_favicon_fallback_help: "Kui saidil puudub ikoon, siis kasutatakse Google'i saidiikoonide teenust. Google näeb sel juhul, millistele saitidele sinu kasutajad viitavad.\n"
+      google_favicon_fallback_label: 'Saidi ikoonid saadakse varuvariandina Google-ist'
       max_previews_per_post_help: 'Linke pärast seda numbrit näidatakse lihtsate linkidena.'
       max_previews_per_post_label: 'Eelvaateid postituse kohta'
       open_links_in_new_tab_help: 'Rakendatakse linkidele teistel saitidel. Lingid sellele foorumile avatakse alati samal vahekaardil.'
       open_links_in_new_tab_label: 'Ava lingid uuel vahekaardil'
+      preview_internal_links_help: "Selle foorumi aruteludele, kasutajatele, siltidele ja teistele lehtedele viitavate linkide eelvaated kuvatakse andmebaasist. Kasutajad näevad ainult seda, mille nägemiseks neil on õigus.\n"
+      preview_internal_links_label: 'Eelvaade linkidele selles foorumis'
       skip_media_links_help: 'Ära näita eelvaateid linkidele, mis viitavad piltidele ning heli- ja audiofailidele.'
       skip_media_links_label: 'Jäta meediafailide lingid vahele'
       use_google_favicons_help: 'Näita saidi ikooni kasutades Google-i Favicon teenust.'
