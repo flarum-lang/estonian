@@ -10,7 +10,7 @@ ianm-syndication:
         help: 'Näitab uudisvoogude ikoone kõigi vestluste, siltide ja vestlustel lehel.'
         label: 'Näita foorumis Atom/RSS linke'
       forum-link-format:
-        help: 'Vali, mis vormingut (Atom või RSS) peaks foorumi linkidel kasutama.'
+        help: 'Vali, mis vormingut (Atom või RSS) peaks veebisirvijatele ja uudivoolugejatele ning uudisvoo ikoonidel, kui neid näidatakse.'
         label: 'Foorumi uudisvoo vorming'
       full-text:
         help: 'Kui see on välja lülitatud, siis uudisvood sisaldavad ainult väljavõtteid postitusest ja kasutajad peavad kõige lugemiseks foorumisse minema. Soovitame selle valiku jätta sisse lülitatuks, et olla lugupidavad kasutajate vasu, kes kasutavad RSS lugejaid.'

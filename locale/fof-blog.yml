@@ -113,6 +113,7 @@ fof-blog:
       edit_article: 'Muuda artiklit'
       enable_comments: 'Lülita kommentaarid sisse'
       hide_article: 'Peida artikkel'
+      manage: Halda
       recover_article: 'Taasta artikkel'
       rename_article: 'Nimeta artikkel ümber'
       update_category: 'Uuenda kategooriaid'

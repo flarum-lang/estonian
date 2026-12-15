@@ -3,5 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 nwnuyhs-for-you:
+  admin:
+    settings:
+      default_help: '"For you" is the first sort on the home and tag pages and the list visitors see first. Off: it comes after the other sorts and "Latest" stays the default.'
+      default_label: 'Ava alguses "Sinu jaoks"'
   forum:
     sort: 'Sinu jaoks'

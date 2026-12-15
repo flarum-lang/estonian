@@ -6,4 +6,6 @@ ernestdefoe-maintenance:
   admin:
     assets_button: 'Avalda ressursid'
     failed: 'Hooldusülesanne ebaõnnestus - vaata lisainfot Flarumi logist.'
+    migrate_button: 'Kolimised on käimas'
+    migrated: 'Kolimised on lõpetatud. Uuesti laadimine, et kõik muudatused sisse loetaks.'
     published: 'Ressursid on avaldatud.'
