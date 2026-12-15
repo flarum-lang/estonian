@@ -5,7 +5,7 @@
 nwnuyhs-for-you:
   admin:
     settings:
-      default_help: '"For you" is the first sort on the home and tag pages and the list visitors see first. Off: it comes after the other sorts and "Latest" stays the default.'
+      default_help: '"Sinu jaoks" on avalehe ja siltide lehe esmane sorteerimine ja kasutajate nimekiri, kes seda näevad. Väljas: seda näidatakse pärast teisi sorteerimise valikuid ja vaikeväärtusena kasutatakse valikut "Viimased".'
       default_label: 'Ava alguses "Sinu jaoks"'
   forum:
     sort: 'Sinu jaoks'

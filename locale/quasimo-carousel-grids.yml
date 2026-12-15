@@ -7,6 +7,7 @@ carousel-grids:
     add_item: 'Lisa kirje'
     background_image: 'Taustapildi URL'
     columns_label: 'Veerge rea kohta (töölaud)'
+    delete_confirmation: 'Oled sa kindel, et soovid selle kirje kustutada?'
     description: Kirjeldus
     edit_item: 'Muuda kirjet'
     image_position: 'Logo asukoht'
@@ -19,7 +20,9 @@ carousel-grids:
     position_label: 'Näitamise asukoht'
     position_left: Vasakul
     position_top: Üleval
+    save_button: Salvesta
     save_settings: 'Salvesta seaded'
+    saved_message: 'Seaded on salvestatud'
     scope_all: 'Kõik lehel'
     scope_homepage: 'Ainult avalehel'
     scope_label: 'Näita ulatust'

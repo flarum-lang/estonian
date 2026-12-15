@@ -5,7 +5,10 @@
 jslirola-registration-policy:
   admin:
     settings:
+      block_token_unconfirmed_help: 'Õige parool lükatakse tagasi (sisselogimisvormil, päringus POST /api/token ja SSO-klientides), kuni konto e-posti aadress on kinnitatud. Vale parooli korral antakse tavapärane veateade.'
       block_token_unconfirmed_label: 'Keeldu sisse logimisest, kui e-posti aadress on kinnitamata'
+      override_sso_activation_help: 'See lisaprogramm kinnitab iga uue konto automaatselt. Kui see säte on sisse lülitatud, peavad foorumi registreerimisvormi kaudu loodud kontod oma e-posti aadressi siiski kinnitama, kuid SSO-kliendi kaudu loodud kontod jäävad automaatselt kinnitatuks. Kui see lisaprogramm on välja lülitatud, pole sättel mingit mõju.'
+      override_sso_activation_label: 'Nõua kiinitust isegi lisaprogrammiga maicol07/flarum-ext-sso'
   forum:
     pending_confirmation:
       close_button: Selge

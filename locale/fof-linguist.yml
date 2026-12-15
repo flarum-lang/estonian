@@ -36,6 +36,7 @@ fof-linguist:
         percent: Protsent
     export:
       download: 'Laadi alla'
+      include-all: 'Kaasa "Kõigile" keeltele määratud tõlked'
       include-originals: 'Kaasa algsed tõlked'
       locale: Keel
       locale-all: 'Liba tõlge "Kõik"'
@@ -52,6 +53,7 @@ fof-linguist:
       frontend-all-except-admin: 'Kõik v.a. admin'
       mass-edit: 'Hulgi muutmine'
       missing: 'Leia puuduvad tõlked'
+      missing-middle-label: tõlked
       negation-options:
         with: Koos
         without: Ilma
@@ -69,6 +71,7 @@ fof-linguist:
       input: Sisend
       input-placeholder: 'Kogudus oma Yaml failid siia'
       locale: Keel
+      locale-all: 'Pseudokeel „Kõik“'
       override-existing: 'Kirjuta minu olemas olevad kohandatud tõlked üle'
       results: "Importimine on lõpetatud. {imported} teksti impodriti ja {identical} identset ja {empty} tühja teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n"
       results-with-ignore: "Importimine on lõpetatud. {imported} teksti imporditi, {ignored} olemasolevat teksti ignoreeriti ja {identical} identset ja {empty} tühja teksti jäeti vahele. Lehekülge värskendatakse nüüd, et näidata uusi tõlkeid.\n"
@@ -98,3 +101,4 @@ fof-linguist:
       strings: Tõlked
   api:
     cannot_change_key_or_locale: 'Salvestatud tõlke võtit ja keelekoodi ei saa muuta.'
+    invalid_icu_syntax: 'Tõlge ei vasta kehtivale ICU-sõnumisüntaksile, näiteks seetõttu, et sulg on sulgemata.'
