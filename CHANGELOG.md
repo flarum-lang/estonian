@@ -7,8 +7,10 @@ CHANGELOG
 
 **Added support for new extensions**:
 
+* [`ekumanov/flarum-ext-cls-fix`](https://github.com/ekumanov/flarum-ext-cls-fix) (100% complete)
 * [`ernestdefoe/pacer`](https://github.com/ernestdefoe/pacer) (36% complete)
 * [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) (39% complete)
+* [`nuovacaptur/registration-roles`](https://github.com/Dom-9494/registration-roles) (100% complete)
 
 
 **Updated translations for extensions**:
@@ -25,6 +27,7 @@ CHANGELOG
 * [`ernestdefoe/kiosk`](https://github.com/ernestdefoe/kiosk) (171 added, 25% complete)
 * [`ernestdefoe/logo-manager`](https://github.com/ernestdefoe/logo-manager) (118 added, 51% complete)
 * [`ernestdefoe/longshot`](https://github.com/ernestdefoe/longshot) (11 added, 3% complete)
+* [`ernestdefoe/maintenance`](https://github.com/ernestdefoe/maintenance) (2 added, 100% complete)
 * [`ernestdefoe/member-map`](https://github.com/ernestdefoe/member-map) (75 added, 48% complete)
 * [`ernestdefoe/pigeonhole`](https://github.com/ernestdefoe/pigeonhole) (35 added, 100% complete)
 * [`ernestdefoe/recipes`](https://github.com/ernestdefoe/recipes) (82 added, 75% complete)
@@ -37,7 +40,8 @@ CHANGELOG
 * [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (1 added, 48% complete)
 * [`flarum/suspend`](https://github.com/flarum/suspend) (7 added, 100% complete)
 * [`fof/analytics`](https://github.com/FriendsOfFlarum/analytics) (8 added, 100% complete)
-* [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (1 added, 98% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (42 added, 2 changed, 45% complete)
+* [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (2 added, 100% complete)
 * [`fof/doorman`](https://github.com/FriendsOfFlarum/doorman) (8 added, 100% complete)
 * [`fof/follow-tags`](https://github.com/FriendsOfFlarum/follow-tags) (6 added, 79% complete)
 * [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (45 added, 73% complete)
@@ -50,7 +54,9 @@ CHANGELOG
 * [`forumaker/profile-cover`](https://github.com/forumaker/Profile-Cover) (31 added, 100% complete)
 * [`huseyinfiliz/custom-profile-page`](https://github.com/huseyinfiliz/custom-profile-page) (24 added, 82% complete)
 * [`huseyinfiliz/rewind`](https://github.com/huseyinfiliz/rewind) (63 added, 20% complete)
+* [`ianm/syndication`](https://github.com/imorland/syndication) (1 changed, 100% complete)
 * [`linkrobins/font-sizer`](https://github.com/linkrobins/font-sizer) (4 added, 33% complete)
+* [`nwnuyhs/flarum-for-you`](https://github.com/nwnuyhs/flarum-for-you) (2 added, 100% complete)
 * [`nwnuyhs/flarum-user-manager`](https://github.com/nwnuyhs/flarum-user-manager) (114 added, 56% complete)
 * [`prm/analytics`](https://github.com/smmpanelscripts1/prm-analytics) (26 added, 70% complete)
 * [`ramon/backup`](https://github.com/ram0ng1/backup) (120 added, 48% complete)
