@@ -37,7 +37,7 @@ CHANGELOG
 * [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (1 added, 48% complete)
 * [`flarum/suspend`](https://github.com/flarum/suspend) (7 added, 100% complete)
 * [`fof/analytics`](https://github.com/FriendsOfFlarum/analytics) (8 added, 100% complete)
-* [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (1 added, 100% complete)
+* [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (1 added, 98% complete)
 * [`fof/doorman`](https://github.com/FriendsOfFlarum/doorman) (8 added, 100% complete)
 * [`fof/follow-tags`](https://github.com/FriendsOfFlarum/follow-tags) (6 added, 79% complete)
 * [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (45 added, 73% complete)
