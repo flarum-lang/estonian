@@ -9,9 +9,10 @@ CHANGELOG
 
 * [`cc2562/flarum-ext-cap`](https://github.com/cc2562/flarum-ext-cap) (51% complete)
 * [`ekumanov/flarum-ext-cls-fix`](https://github.com/ekumanov/flarum-ext-cls-fix) (100% complete)
-* [`ernestdefoe/forum-pet`](https://github.com/ernestdefoe/forum-pet) (11% complete)
+* [`ernestdefoe/forum-pet`](https://github.com/ernestdefoe/forum-pet) (25% complete)
 * [`ernestdefoe/mural`](https://github.com/ernestdefoe/mural) (51% complete)
 * [`ernestdefoe/pacer`](https://github.com/ernestdefoe/pacer) (36% complete)
+* [`ernestdefoe/redline`](https://github.com/ernestdefoe/redline) (81% complete)
 * [`ernestdefoe/shelf`](https://github.com/ernestdefoe/shelf) (77% complete)
 * [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) (39% complete)
 * [`ernestdefoe/wintertide`](https://github.com/ernestdefoe/wintertide) (44% complete)
