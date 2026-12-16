@@ -3,12 +3,40 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-forum-pet:
+  admin:
+    permissions:
+      care: 'Sööda ja mängi foorumi lemmikloomaga'
+      view: 'See on foorumi lemmikloom'
+    settings:
+      art: 'Sinu enda kunst'
+      art_remove: Eemalda
+      art_replace: Asenda
+      art_upload: 'Üles laaditud'
+      name_help: 'Kuni 40 märki.'
+      skin: Nahk
+    skins:
+      autumn: Kevad
+      peach: Virsik
+      sky: Taevas
+      snow: Lumi
+    species:
+      comet: Komeet
+    states:
+      eating: Sööb
+      excited: Elevil
+      happy: Õnnelik
+      sleepy: Unine
   forum:
     care:
       feed: Sööda
       play: Mängi
+    corner:
+      close: Sulge
     done:
       feed: 'Täna söödetud'
+      play: 'Täna mängitud'
+    error:
+      dismiss: Eira
     meter:
       energy: Energia
       energy_low: 'Foorum on vaikne'
@@ -19,7 +47,7 @@ ernestdefoe-forum-pet:
       evolved_baby: '{pet} koorus täna! Ütle tere.'
     mood_name:
       eating: söömine
-      excited: erutatud
+      excited: elevil
       happy: õnnelik
       idle: rahulolev
       sleepy: unine
@@ -29,3 +57,9 @@ ernestdefoe-forum-pet:
     stage:
       adult: 'Üles kasvanud'
       baby: Beebi
+    thanks:
+      feed:
+        4: '{member}, see oli maitsev!'
+  lib:
+    gdpr:
+      export: 'Päevad, mil toitsid või mängisid foorumi lemmikloomaga.'
