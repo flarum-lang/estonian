@@ -9,15 +9,21 @@ CHANGELOG
 
 * [`cc2562/flarum-ext-cap`](https://github.com/cc2562/flarum-ext-cap) (51% complete)
 * [`ekumanov/flarum-ext-cls-fix`](https://github.com/ekumanov/flarum-ext-cls-fix) (100% complete)
+* [`ernestdefoe/forum-pet`](https://github.com/ernestdefoe/forum-pet) (11% complete)
+* [`ernestdefoe/mural`](https://github.com/ernestdefoe/mural) (51% complete)
 * [`ernestdefoe/pacer`](https://github.com/ernestdefoe/pacer) (36% complete)
+* [`ernestdefoe/shelf`](https://github.com/ernestdefoe/shelf) (77% complete)
 * [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) (39% complete)
+* [`ernestdefoe/wintertide`](https://github.com/ernestdefoe/wintertide) (44% complete)
 * [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
 * [`huseyinfiliz/discussion-ban`](https://github.com/huseyinfiliz/discussion-ban) (14% complete)
 * [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
 * [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (100% complete)
+* [`linkrobins/badge-labels`](https://github.com/linkrobins/flarum-badge-labels) (35% complete)
 * [`nuovacaptur/registration-roles`](https://github.com/Dom-9494/registration-roles) (100% complete)
 * [`peopleinside/flarum-ext-antiflood`](https://github.com/PeopleInside/flarum-ext-antiflood) (38% complete)
-* [`tryhackx/flarum-thumb-sliders`](https://github.com/TryHackX/flarum-thumb-sliders) (54% complete)
+* [`ramon/mail-reply`](https://github.com/ram0ng1/mail-reply) (31% complete)
+* [`tryhackx/flarum-thumb-sliders`](https://github.com/TryHackX/flarum-thumb-sliders) (100% complete)
 
 
 **Updated translations for extensions**:
