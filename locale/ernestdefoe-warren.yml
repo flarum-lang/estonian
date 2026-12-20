@@ -5,13 +5,21 @@
 ernestdefoe-warren:
   admin:
     settings:
+      default_sort_label: 'Vaikimisi vaade'
+      default_sort_latest: 'Viimased - viimati vastatud'
+      density_compact: 'Kompaktne - klassikaline tihe nimekiri'
       density_label: 'Ridade tihedus'
+      hashtag_count_label: 'Hashtagid pilves'
+      show_about_label: 'Näita infopaneeli'
+      thread_depth_label: 'Maksimaalne vastuse taane'
   forum:
     rail:
       about: 'Selle kogukonna info'
       comments: Kommentaarid
       create: 'Loo postitus'
       discussions: Vestlused
+      hashtags: 'Populaarsed hashtagid'
+      hashtags_count: '{count, plural, one {# postitus} other {# postitust}}'
       members: Liikmed
     row:
       share: Jaga
@@ -19,5 +27,8 @@ ernestdefoe-warren:
     sidebar:
       collapse: 'Sulge külgriba'
       expand: 'Näita külgriba'
+    sort:
+      hot: Kuum
     thread:
+      collapse: Sulge
       expand: '{count, plural, one {# vastus} other {# vastust}}'

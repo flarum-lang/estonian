@@ -3,8 +3,13 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 cengizkemec-passkeys:
+  admin:
+    settings:
+      origin_label: Lähtekoht
   forum:
     settings:
       delete: Eemalda
       error: 'Midagi läks valesti. Palun proovi uuesti.'
       unnamed_device: 'Nimetamata seade'
+    sign_up:
+      already_authenticated: 'Oled juba sisse loginud.'

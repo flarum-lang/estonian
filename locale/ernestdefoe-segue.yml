@@ -5,6 +5,25 @@
 ernestdefoe-segue:
   admin:
     color_label: 'Ikooni värv'
+    icons:
+      bars: Ribad
+      custom: 'Sinu ikoon {number}'
+      dots: Punktid
+      label: 'Laadimise ikoon'
+      logo: 'Sinu logo'
+      orbit: Orbiit
+      pulse: Pulss
+      remove: 'Eemalda see ikoon'
+      upload: 'Lisa enda oma'
+    loader_label: 'Näita laadimise lehte'
     size:
+      large: Suur
+      medium: Keskmine
       small: Väike
     size_label: 'Ikooni suurus'
+    transitions:
+      fade: Hajumine
+      'off': Väljas
+    transitions_label: 'Lehekülje üleminekud'
+  api:
+    missing: 'Vali pilt, mida üles laadida.'

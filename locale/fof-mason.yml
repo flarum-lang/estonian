@@ -49,6 +49,7 @@ fof-mason:
       fields-section-title-placeholder: 'Vaikimisi pealkirja ei näidata'
       hide-empty-fields-section: 'Peida pealkiri ja juhtelemendid, kui kõik väljad tühjad ja peidetud'
       labels-as-placeholders: 'Näita veerge kui kohatäitjaid vormis'
+      n-columns: '{count, plural, one {# veerg} other {# veergu}}'
       tags-as-field: 'Näita siltide valijat väljana'
       tags-field-name: 'Siltide välja silt'
       tags-field-name-placeholder: '=> fof-mason.forum.tags.tags-label'

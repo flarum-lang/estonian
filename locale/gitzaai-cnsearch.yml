@@ -10,6 +10,7 @@ cnsearch:
 gitzaai-cnsearch:
   admin:
     buttons:
+      help: 'Kasuta neid funktsioone, et kinnitada ja uuesti indekseerida Meilisearch vestluste register.'
       indexed_count: 'Meilisearch dokumente: {count}'
       last_sync: 'Viimane indekseerimine: {time}'
       not_synced: 'Pole kunagi sünkroonitud'
@@ -30,5 +31,7 @@ gitzaai-cnsearch:
     settings:
       meili_host_help: 'Vajalik enne testimist või indekseerimist. Näiteks: http://127.0.0.1:7700'
       meili_host_label: 'Meilisearchi host'
+      meili_index_help: 'Meilisearchi regisrit kasutatakse vestluste otsimiseks.'
       meili_index_label: 'Meilisearch registri nimi'
+      meili_key_help: 'Sisesta oma Meilisearch API võiti ainult siis, kui sinu Meilisearch seda küsib.'
       meili_key_label: 'Meilisearch API võti'

@@ -11,3 +11,7 @@ fof-open-collective:
       title: 'FriendsOfFlarum Open Collective'
       use_legacy_api_key_help: "Kui sul on vana API võti, siis võid selle kasutamist jätkata, aga on soovitatav lülituda ümbel isiklike kontrollkoodide kasutamisele. Hetkel näib kasutuses olevat API võtme režiim (nt. \"API-Key\" päis), aga see pole dokumenteeritud.\n"
       use_legacy_api_key_label: 'Kasuta vana rakenduse API võtit'
+    status:
+      heading: 'Sünkroonimise staatus'
+      request_failed: 'Ühenduse testimine ebaõnnestus.'
+      test_button: 'Testi ühendust'

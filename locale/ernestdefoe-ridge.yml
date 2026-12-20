@@ -4,4 +4,23 @@
 
 ernestdefoe-ridge:
   admin:
+    big_number_label: 'Suur postituse number'
     min_posts_label: 'Minimaalsed postitused'
+    years_date_activity: 'Millal see oli viimati aktiivne'
+    years_date_created: 'Millal see algas'
+    years_date_label: 'Vestluse aasta on'
+    years_label: 'Aasta vahe vestluste nimekirjas'
+    years_min_label: 'Minimaalne aastate arv'
+    years_pages_both: 'Vestluste nimekiri ja siltide lehed'
+    years_pages_index: 'Ainult vestluste nimekiri'
+    years_pages_tags: 'Ainult siltide lehed'
+  forum:
+    event_row: 'Vestluse uuendus'
+    lens_label: 'Postitused selle punkti lähedal'
+    years:
+      back: 'Tagasi viimaste juurde'
+      count: '{count, plural, one {# vestlus} other {# vestlust}}'
+      label: 'Sirvi aasta järgi'
+      preview_empty: 'Pole midagi, mille eelvaadet näidata.'
+      preview_heading: 'Kõige aktiivsem aastal {year}'
+      showing: 'Näidatakse aastat {year}'

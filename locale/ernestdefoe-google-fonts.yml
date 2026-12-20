@@ -4,6 +4,34 @@
 
 ernestdefoe-google-fonts:
   admin:
+    add_weight: 'Laadi üles .woff2'
     body_font_label: 'Sisu font'
     clear: Tühjenda
+    family_name: 'Fondi nimi'
+    family_placeholder: 'nt. My Brand Sans'
     heading_font_label: 'Päise font'
+    name_your_font: 'Fondi eelvaate nägemiseks sisesta selle nimi.'
+    no_font: 'Fonti pole valitud - teema vaikeväärtuse kasutamine.'
+    only_woff2: 'Toetatud on ainult .woff2 failid. Teisenda oma font esmalt vormingusse woff2.'
+    placeholder: 'nt. Inter, Roboto, Poppins…'
+    remove_weight: 'Eemalda see paksus'
+    switch_to_google: 'Kasuta selle asemel Google fonte'
+    upload_error: 'Üleslaadimine ebaõnnestus. Palun proovi uuesti.'
+    uploading: Üleslaadimine…
+    weight_100: Peenike
+    weight_200: 'Eriti peenike'
+    weight_300: Õhuline
+    weight_400: Tavaline
+    weight_500: Kesimine
+    weight_600: Poolpaks
+    weight_700: Paks
+    weight_800: 'Eriti paks'
+    weight_900: Must
+  api:
+    delete_failed: 'Kustutamine ebaõnnestus.'
+    invalid_weight: 'Vigane fondi paksus.'
+    no_file: 'Ühtegi faili pole üles laaditud.'
+    not_woff2: 'Fail pole korrektne WOFF2 font.'
+    size: 'Fondi suurus peab olema 1 kuni {max} baiti.'
+    upload_failed: 'Üleslaadimine ebaõnnestus.'
+    woff2_only: 'Lubatud on ainult .woff2 fondifailid.'
