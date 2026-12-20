@@ -5,6 +5,11 @@ CHANGELOG
 2.0.8 (XXXX-XX-XX)
 ------------------
 
+**General changes**:
+
+* Updated Flarum core translations (2 added).
+
+
 **Added support for new extensions**:
 
 * [`kbexit/auto-lock`](https://linkrobins.com/Karl/flarum-auto-lock.git) (21% complete)
@@ -26,6 +31,18 @@ CHANGELOG
 * [`kbexit/toc`](https://linkrobins.com/Karl/flarum-toc.git) (100% complete)
 * [`kbexit/warble`](https://linkrobins.com/Karl/flarum-warble.git) (5% complete)
 * [`kbexit/wiki`](https://linkrobins.com/Karl/flarum-wiki.git) (53% complete)
+
+
+**Updated translations for extensions**:
+
+* [`ernestdefoe/quickdraw`](https://github.com/ernestdefoe/quickdraw) (20 added, 100% complete)
+* [`ernestdefoe/reel`](https://github.com/ernestdefoe/reel) (20 added, 100% complete)
+* [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) (20 added, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (22 added, 69% complete)
+* [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 100% complete)
+* [`resofire/blog-cards`](https://github.com/ResofireV2/blog-cards) (20 added, 100% complete)
+* [`yippy/flarum-ext-auth-ldap`](https://github.com/Yippy/flarum-ext-auth-ldap) (7 added, 80% complete)
 
 
 All changes: [2.0.7...2.0.8](https://github.com/flarum-lang/estonian/compare/2.0.7...2.0.8).
