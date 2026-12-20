@@ -35,12 +35,15 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (3 added, 42% complete)
+* [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (21 added, 100% complete)
 * [`ernestdefoe/quickdraw`](https://github.com/ernestdefoe/quickdraw) (20 added, 100% complete)
 * [`ernestdefoe/reel`](https://github.com/ernestdefoe/reel) (20 added, 100% complete)
 * [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) (20 added, 100% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (22 added, 69% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
 * [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 100% complete)
+* [`gitzaai/cnsearch`](https://github.com/gitzaai/cnsearch) (23 added, 88% complete)
 * [`resofire/blog-cards`](https://github.com/ResofireV2/blog-cards) (20 added, 100% complete)
 * [`yippy/flarum-ext-auth-ldap`](https://github.com/Yippy/flarum-ext-auth-ldap) (7 added, 80% complete)
 
