@@ -4,19 +4,40 @@
 
 ernestdefoe-teaser:
   admin:
+    permissions:
+      bypass_label: 'VIP vestluste lugemine ja neile vastamine'
     settings:
+      access_section: 'Kes näevad VIP vestlusi'
+      bullets_help: 'Üks rea kohta. Jäta tühjaks, et nimekirja mitte näidata.'
+      bullets_label: 'Loetelu punktid'
+      button2_text_help: 'Vaikuline. Näidatakse peamise kõrval vaiksemas stiilis. Näiteks "Vaata kõiki boonuseid" valiku "Osta kohe" kõrval.'
       button2_text_label: 'Teise nupu tekst'
       button2_url_label: 'Teise nupu link'
       button_text_label: 'Peamise nupu tekst'
+      button_url_help: 'Täielik aadress koos eesliitega https:// või asukoht foorumis nagu näiteks /p/2-membership.'
       button_url_label: 'Peamise nupu link'
       choose_group: 'Gruppi pole veel'
+      content_section: 'Kast alguse ridade all'
+      guest_help: 'Jäta sõnumi pealkiri või sõnum tühjaks, et kasutada neid, mis on üleval. Kui peamise nupu linki pole, siis see avab sisselogimisakna ja selle kõrval liitumise nuppu.'
       guest_section: 'Külalised (pole sisse loginud)'
       heading_label: Pealkiri
+      intro: 'VIP märgiga vestlused on kõigis nimekirjades koos pealkirjaga nähtavad. Kõik, kes pole VIP grupis (külalised ja ka otsingumootorid) näevad ainult esimese postituse algust ja siis selle all kasti. Ülejäänud postitust, vastuseid või vastamise nuppu ei näidata. Siin ei küsita mingit raha. Lisa liikmeid gruppi käsitsi.'
       lines_2: '2 rida'
       lines_3: '3 rida'
       lines_4: '4 rida'
       lines_5: '5 rida'
+      lines_help: 'Kui palju esimesest postitusest näidatakse, enne kui see hajub kasti taha. See toimib samuti nii arvutis kui ka telefonil. Serverist näidatakse umbes 120 märki, lõigatakse ära sõnade vahelt ja näidatakse lihttekstina.'
+      lines_label: 'Mitut alguse rida näidatakse'
+      member_help: 'Jäta sõnumi pealkiri või sõnum tühjaks, et kasutada neid, mis on üleval. Nuppu näidatakse ainult siis kui mõlemas on tekst ja link.'
+      member_section: 'Sisse loginud liikmed, kes pole VIP-id'
       message_label: Sõnum
+      no_tags: 'Lülita siltide lisaprogramm sisse ja loo silt VIP vestluste jaoks.'
+      premium_group_help: 'Selle grupi liikmed saavad VIP vestlusi lugeda ja neile vastata. Adminid saavad seda alati teha ning samuti ka moderaatorid (õigusega "VIP vestluste lugemine ja neile vastamine").'
+      premium_group_label: 'VIP grupp'
+      premium_tags_help: 'Nende siltidega märgitud vestlused on VIP vestlused.'
+      premium_tags_label: 'VIP sildid'
+      section_heading_label: 'Pealkiri nende jaoks'
+      section_message_label: 'Sõnum nende jaoks'
   forum:
     teaser:
       sign_up: Liitu

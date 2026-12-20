@@ -3,8 +3,32 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-quickdraw:
+  admin:
+    layout:
+      fan: Lehvik
+      panel: Paneel
+    layout_help: 'Lehvik näitab nuppe ühest nurgast. Paneel avab kaardi sildistatud tegevustega.'
+    layout_label: Paigutus
+    screens:
+      all: 'Telefonid ja arvutid'
+      phone: 'Ainult telefonid'
+    screens_label: 'Näita seadmes'
+    side:
+      left: 'All vasakul'
+      right: 'All paremal'
+    side_label: Nurk
   forum:
     close: 'Sulge kiirtoimingud'
+    copy_failed: 'Sin brauser blokeerid kopeerimise. Siin on link: {url}'
     copy_link: 'Kopeeri link'
+    first_post: 'Esimene postitus'
+    flagged_posts: 'Sobimatuks märgistatud postitused'
+    last_post: 'Viimane postitus'
+    link_copied: 'Link on kopeeritud.'
+    menu_label: 'Selle vestluse kiirtegevused'
+    moderate: Modereeri
+    more: Veel
     open: 'Ava kiirtoimingud'
+    replies: '{count, plural, one {# vastus} other {# vastust}}'
     share: Jaga
+    where_left_off: 'Kuhu ma pooleli jäin'

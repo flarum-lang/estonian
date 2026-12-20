@@ -8,9 +8,12 @@ flarum-audit:
       title: Audit
     limitedSettings:
       configure: Seadista
+      introduction: 'Seadista, mida piiratud õigustega kasutajad näevad'
+      requiresExtension: 'Nõuab lisaprogrammi {extension}'
       title: 'Piiratud ligipääsuseaded'
     permissions:
       view: 'Vaata auditi logi'
+      viewLimited: 'Piiratud logi vaatamine'
     settings:
       limitedIpAddress: 'Vaata IP aadressi'
     tabs:
@@ -22,9 +25,11 @@ flarum-audit:
       user-audit: 'Auditi logi (konto muudatused)'
     modal:
       all-title: 'Auditi logi'
+      discussion-title: 'Vestluse logi'
       user-title: 'Kasutaja auditi logi'
   lib:
     browser:
+      cache_cleared: 'Tühjendas käsitsi vahemälu'
       client:
         access_token: 'Ligipääsu kontrollkood'
         api_key: 'API võti'
@@ -34,6 +39,7 @@ flarum-audit:
         unknown: 'Tundmatu klient'
       controls:
         filterClient: 'Näita selle kliendi liigi logisid'
+        filterDiscussion: 'Näita logisid, mis mõjutavad sama vestlust'
         filterIp: 'Näita selle IP logisid'
         hideRaw: 'Peida toorlogi'
         showRaw: 'Näita toorlogi'
@@ -46,6 +52,7 @@ flarum-audit:
         tag: 'Silt #{id}'
         user: 'Kasutaja #{id}'
       discussion:
+        created: 'Alusti vestlust {discussion}'
         deleted: 'Kustutatud vestlused {discussion}'
         hidden: 'Peida vestlus {discussion}'
         restored: 'Vestlus {discussion} taastati'
@@ -53,6 +60,7 @@ flarum-audit:
       extension:
         disabled: 'Lisaprogrammi {package} lülitati välja'
         enabled: 'Lisaprogramm {package} lülitati sisse'
+        uninstalled: 'Eemaldati lisaprogramm {package}'
       filterApply: Rakenda
       filterClear: 'Tühjenda filter'
       filterPlaceholder: 'Filtreeri logi'
@@ -66,17 +74,33 @@ flarum-audit:
       group:
         created: 'Loodi grupp {name}'
         deleted: 'Grupp {name} kustutati'
+        renamed: 'Muutis grupi nime. Vana nimi {old_name}. Uus nimi {new_name}'
+      help:
+        toggle: 'Otsingu abi'
       loadMore: 'Laadi rohkem'
       noReason: '(põhjust pole)'
       noValue: '(väärtust pole)'
       permissionGroup:
         everyone: '=> core.admin.permissions_controls.everyone_button'
         members: '=> core.admin.permissions_controls.members_button'
+      post:
+        created: 'Lõi postituse {post} vestlusesse {discussion}'
       refresh: Värskenda
       setting_changed: 'Muudeti sätet {key}'
+      unknownPostUser: 'tundmatu kasutaja'
       user:
+        activated: 'Aktiveeris kasutaja {username} konto käsitsi'
+        activated_with_email: 'Aktiveeris kasutaja {username} konto kinnituslingiga'
+        avatar_changed: 'Muutis kasutaja {username} avatari'
         avatar_removed: 'Kasutaja {username} avatar eemaldati'
         created: 'Loodi kasutaja {username} konto'
         deleted: 'Kustutati {username}'
+        email_bounced: 'Kiri kasutajale {username} põrkas tagasi: {reason}'
+        email_complained: '{username} märkis meili foorumist rämpspostiks'
+        logged_in: 'Logis sisse kasutaja {username} konto'
+        logged_out: 'Logis välja kasutaja {username} konto'
+        logged_out_everywhere: 'Kasutaja {username} konto logiti kõikjalt välja'
+        login_failed: 'Kasutaja {username} kontoga sisselogimine ebaõnnestus'
+        login_failed_unmatched: 'Tundmatu kasutajanime või e-posti aadressiga sisselogimine ebaõnnestus'
         password_changed: 'Muutis kasutaja {username} parooli'
       withoutActor: '=> core.group.guest'

@@ -68,6 +68,8 @@ flarum-mentions:
       notify_group_mentioned_label: 'Keegi mainis gruppi, mille liige ma olen postituses'
       notify_post_mentioned_label: 'Keegi vastab minu postitusele'
       notify_user_mentioned_label: 'Keegi mainib mind oma postituses'
+    tag_mention:
+      unavailable_text: '[pole saadaval]'
     user:
       mentions_link: Mainimised
   lib:

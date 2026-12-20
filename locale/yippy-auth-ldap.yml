@@ -5,16 +5,21 @@
 yippy-auth-ldap:
   admin:
     settings:
+      display_detailed_error: 'Näita üksikasjalikke LDAP veateateid ebaõnnestunud sisselogimiskatsete kohta'
       domains:
         add: 'Lisa domeen'
         banner: 'Domeen {index} - [{isEnabled}]'
         data:
           admin_dn_help: 'Anonüümseks sidumiseks jäta tühjaks'
           admin_password: Parool
+          admin_password_help: 'Jäta tühjaks kui soovid kasutada anonüümseid sidumisi'
           base_dn: 'Baas DN-id'
           filter: 'Filter, mida rakendada'
           host: 'Domeenis või serveri IP-aadressid'
           host_help: 'Komadega eraldatud'
+          is_enabled: 'Lülita LDAP server sisse'
+          permission_groups: 'Määra konkreetsed õigused'
+          permission_groups_help: 'Seda rakendatakse liitumisel'
           port: Port
           port_help: 'Mitte-SSL (port 389) või SSL (port 636).'
           search_user_fields: Otsinguväljad
@@ -32,6 +37,9 @@ yippy-auth-ldap:
           search_fields: 'LDAP konto otsing'
           search_fields_description: 'Loo nimekiri LDAP väljadest, mida võrrelda kasutaja poolt antud kasutajanimega.'
           server: 'LDAP serveri seaded'
+        is_enabled:
+          disabled: 'Välja lülitatud'
+          enabled: 'Lülita sisse'
         title: 'LDAP domeen'
       method_name: 'LDAP serveri nimi (näidatakse pärast teksti "Logi sisse kasutades")'
       onlyUse: 'Peida tavapärane Flarumi sisselogimise viis'

@@ -4,9 +4,29 @@
 
 resofire_blog_cards:
   admin:
+    recalculate_button: 'Arvuta osalejad ümber'
+    recalculate_error: 'Tekkis tõrge. Palun proovi uuesti või kasuta käsurea käsku.'
+    recalculate_help: 'Arvutab kõigis vestlustes osalejate avatarid. Käivita see pärast esmast lisaprogrammi paigaldamist olemasolevas foorumis või ükskõik millal, kui sa kahtlustad, et sinu eelvaate andmed pole sünkroonis.'
+    recalculate_modal_close: Sulge
+    recalculate_modal_complete: 'Valmis! {total} vestlust arvutati uuesti.'
+    recalculate_modal_progress: '{processed} kokku {total} vestlust'
+    recalculate_modal_title: 'Osalejate uuesti arvutamine'
+    recalculate_modal_warning: 'Ära sulge seda akent või liigu mujale enne, kui tegevus on lõpetatud.'
+    recalculate_success: 'Valmis. {count} vestlust arvutati uuesti üle {duration} sekundiga.'
+    recalculating_button: 'Uuesti arvutamine…'
     settings:
+      fullWidth_help: 'Kui see on sisse lülitatud, siis iga kaarti näidatakse täislaiuses selle asemel, et näidata kahte rea kohta.'
+      fullWidth_label: 'Täis laiuses kaardid'
+      onIndexPage_help: 'Kui see on sisse lülitatud, siis vestluste nimekirjas näidatakse kaarte.'
       onIndexPage_label: 'Kasuta vestluste nimekirjas'
+      showParticipants_help: 'Kui see on sisse lülitatus, siis iga kaart näitab all riba vestluses osalejate avataridest.'
+      showParticipants_label: 'Näita osalejate avatare'
+      tagIds_help: 'Vali sildid, millel kaarte näidata. Kui midagi pole valitud, siis näidatakse kaarte kõigil siltide lehekülgedel.'
+      tagIds_label: 'Piira siltidele'
+    tools_heading: Tööriistad
   forum:
+    load_more: 'Laadi rohkem'
+    modal_title: '{count} osalejad'
     more_participants: '{count}+'
     replies: 'Vastuseid: {count}'
     show_all_participants: 'Näita kõiki osalejaid'

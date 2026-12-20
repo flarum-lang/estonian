@@ -3,9 +3,32 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-reel:
+  admin:
+    giphy_key: 'GIPHY API võti'
+    giphy_key_help: 'Loo rakendus (vali API, mitte SDK) ja kopeeri selle võti siia'
+    klipy_key: 'KLIPY API võti'
+    klipy_key_help: 'Liitu, loo rakendus ja kopeeri selle võti'
+    permission: 'Otsi GIF-i'
+    provider: 'GIF-i teenusepakkuja'
+    provider_help: 'Kust GIF-id tulevad. Kõigi jaoks on vaja tasuta API võtit.'
+    rating: 'Sisu sobivus'
+    rating_g: 'G, sobib kõigile'
+    rating_help: 'Millisele vanuserühmale sobivaid tulemusi näidatakse.'
+    rating_pg: PG
+    rating_pg13: PG-13
+    rating_r: 'R, ainult täiskasvanutele'
   forum:
     button: 'Lisa GIF'
+    failed: 'GIF-i laadimine ebaõnnestus. Palun proovi uuesti.'
+    no_results: 'Ühtegi GIF-i ei leitud. Proovi mõnda teist sõna.'
     powered_by: 'Kasutatud tarkvara {provider}'
+    results_for: 'Tulemused päringule "{query}"'
     search_placeholder: 'Otsi GIF-e'
+    slow_down: 'Otsid väga kiiresti. Oota hetk ja proovi uuesti.'
     title: 'Lisa GIF'
+    trending: 'Hetkel kuum'
     untitled: GIF
+  lib:
+    errors:
+      not_configured: 'GIF-ide otsing pole selles foorumis veel seadistatud.'
+      unavailable: 'GIF-i teenus ei vastanud. Palun proovi hetke pärast uuesti.'

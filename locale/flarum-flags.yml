@@ -21,6 +21,7 @@ flarum-flags:
     flag_post:
       confirmation_message: 'Aitäh raporteerimast. Meie moderaatorid uurivad asja.'
       dismiss_button: '=> core.ref.okay'
+      reason_details_label: Üksikasjad
       reason_details_placeholder: 'Lisainfo (valikuline)'
       reason_inappropriate_label: Sobimatu
       reason_inappropriate_text: 'See postitus on solvav, kuritahtlik või vastuolus <a>foorumi kasutusreeglitega</a>.'

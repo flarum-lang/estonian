@@ -851,6 +851,7 @@ core:
       token_item_title: '{title} - {token}'
       token_revoked: 'Kontrollkood on eemaldatud.'
       token_title_placeholder: /
+      unknown_device: 'Tundmatu seade'
     settings:
       account_heading: Konto
       change_email_button: '=> core.ref.change_email'
@@ -1257,3 +1258,5 @@ core:
       return_to_forum: 'Tagasi foorumisse {forumTitle}'
       success_message: 'Oled tühistanud "{type}" tüüpi e-posti teavitused foorumis {forumTitle}. Kui soovid neid hiljem uuesti saada, siis palun [uuenda oma seadeid]({settingsLink}).'
       title: 'Tellimuse tühistamise kinnitus'
+    unsubscribe_email_error:
+      title: 'Vigane jälgimise lõpetamise link'
