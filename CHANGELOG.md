@@ -12,6 +12,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
+* [`fof/pinned-posts`](https://github.com/FriendsOfFlarum/pinned-posts) (76% complete)
 * [`kbexit/auto-lock`](https://linkrobins.com/Karl/flarum-auto-lock.git) (21% complete)
 * [`kbexit/auto-verify`](https://linkrobins.com/Karl/flarum-auto-verify.git) (100% complete)
 * [`kbexit/badge-labels`](https://linkrobins.com/Karl/flarum-badge-labels.git) (35% complete)
@@ -36,14 +37,21 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (3 added, 42% complete)
+* [`cengizkemec/passkeys`](https://github.com/cengizkemec/flarum-passkeys) (2 added, 16% complete)
 * [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (21 added, 100% complete)
+* [`ernestdefoe/google-fonts`](https://github.com/ernestdefoe/google-fonts) (27 added, 83% complete)
 * [`ernestdefoe/quickdraw`](https://github.com/ernestdefoe/quickdraw) (20 added, 100% complete)
 * [`ernestdefoe/reel`](https://github.com/ernestdefoe/reel) (20 added, 100% complete)
+* [`ernestdefoe/ridge`](https://github.com/ernestdefoe/ridge) (17 added, 69% complete)
+* [`ernestdefoe/segue`](https://github.com/ernestdefoe/segue) (16 added, 51% complete)
 * [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) (20 added, 100% complete)
+* [`ernestdefoe/warren`](https://github.com/ernestdefoe/warren) (10 added, 58% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (22 added, 69% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
 * [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 100% complete)
-* [`gitzaai/cnsearch`](https://github.com/gitzaai/cnsearch) (23 added, 88% complete)
+* [`fof/mason`](https://github.com/FriendsOfFlarum/mason) (1 added, 69% complete)
+* [`fof/open-collective`](https://github.com/FriendsOfFlarum/open-collective) (3 added, 22% complete)
+* [`gitzaai/cnsearch`](https://github.com/gitzaai/cnsearch) (26 added, 100% complete)
 * [`resofire/blog-cards`](https://github.com/ResofireV2/blog-cards) (20 added, 100% complete)
 * [`yippy/flarum-ext-auth-ldap`](https://github.com/Yippy/flarum-ext-auth-ldap) (7 added, 80% complete)
 
