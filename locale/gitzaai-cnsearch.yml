@@ -4,4 +4,31 @@
 
 cnsearch:
   meili:
+    host: 'Meilisearchi host'
+    index: 'Meilisearchi registri nimi'
     key: 'Meilisearch API võti'
+gitzaai-cnsearch:
+  admin:
+    buttons:
+      indexed_count: 'Meilisearch dokumente: {count}'
+      last_sync: 'Viimane indekseerimine: {time}'
+      not_synced: 'Pole kunagi sünkroonitud'
+      reindex: 'Ehita register uuesti'
+      reindex_failed: 'Registri taasloomine ebaõnnestus. Palun vaata logisid.'
+      reindex_success: 'Registri taasloomise päring on edastatud.'
+      source_discussions: 'Lähtevestlusi: {count}'
+      source_posts: 'Indekseeritud lähtepostitusi: {count}'
+      status_connected: Ühendatud
+      status_disconnected: 'Pole ühendatud'
+      status_label: 'Ühenduse staatus'
+      status_last_checked: 'Viimati kontrollitud: {time}'
+      status_unknown: 'Ühendust pole veel kontrollitud'
+      test_connection: 'Testi ühendust'
+      test_connection_failed: 'Meilisearchiga ühenduse loomine ebaõnnestus.'
+      test_connection_success: 'Meilisearchiga on ühendus loodud.'
+      title: 'Meilisearch toimingud'
+    settings:
+      meili_host_help: 'Vajalik enne testimist või indekseerimist. Näiteks: http://127.0.0.1:7700'
+      meili_host_label: 'Meilisearchi host'
+      meili_index_label: 'Meilisearch registri nimi'
+      meili_key_label: 'Meilisearch API võti'

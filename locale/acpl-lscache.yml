@@ -11,6 +11,9 @@ acpl-lscache:
     public_cache_ttl_label: 'Vaikimisi avalik vahemälu TTL'
     purge_all: '=> acpl-lscache.ref.purge_cache'
     purge_modal:
+      all_label: 'Kõik vahemälusse loetud lehed'
+      empty_list_error: 'Sisesta vähemalt üks kirje.'
+      paths_label: URL
       title: '=> acpl-lscache.ref.purge_cache'
     serve_stale_label: 'Edasta seismajäänud sisu'
   forum:

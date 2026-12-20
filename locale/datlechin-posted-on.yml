@@ -5,11 +5,33 @@
 datlechin-posted-on:
   admin:
     settings:
+      display_mode_help: 'Postitusepõhised üksikasjad. Täielik info on alati näha hiirekursoriga info kohale minnes.'
       display_mode_label: 'Mida näidata postituse kõrval'
+      display_mode_os_browser: 'OS ja brauser (nt. Windows 11 · Chrome 121)'
+      display_mode_os_only: 'Ainult OS (nt. Windows 11)'
+      skip_guests_help: 'Kui see on sisse lülitatud, siis külaliste kontode kohta ei näidata platformi infot.'
+      skip_guests_label: 'Ära säilita külaliste jaoks'
   forum:
+    device_types:
+      camera: Kaamera
+      'car browser': Auto
+      console: Konsool
+      desktop: Arvuti
+      'feature phone': Telefon
+      peripheral: Lisaseade
+      phablet: 'Suur nutitelefon'
+      'portable media player': Meediapleier
+      'smart display': Nutiekraan
+      'smart speaker': Nutikõlar
+      smartphone: Telefon
+      tablet: Tahvel
+      tv: TV
+      wearable: 'Kantav tehnika'
     post:
       posted_on_text: 'Postitatud süsteemilt {posted_on}'
       tooltip:
+        client: Brauser
+        device: Seade
         os: Operatsioonisüsteem
     settings:
       privacy_disclose_posted_on_label: 'Luba teistel näha, mis seadmetelt ma postitan'
