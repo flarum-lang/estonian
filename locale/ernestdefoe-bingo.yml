@@ -6,3 +6,72 @@ ernestdefoe-bingo:
   admin:
     permissions:
       play: 'Mängi Bingot'
+      view: 'Vaata bingo mänge'
+    settings:
+      nav: 'Näita foorumi külgribal linki "Bingo"'
+  forum:
+    calls:
+      accept: Aktsepteeri
+      dispute: Vaidlusta
+      reject: 'Lükka tagasi'
+      reject_title: 'Lükka see bingo tagasi'
+      rejected: 'Pole aktsepteeritud'
+    card:
+      bingo: Bingo!
+      free: Tasuta
+      label: 'Sinu bingo kaart'
+      one_away: 'Üks veel!'
+      open_page: 'Ava mängu lehekülg'
+      over: 'See mäng on läbi.'
+      won: 'Said {place} koha! 🎉'
+    clock:
+      ended: 'Lõppes {time}'
+      ends_in: 'Lõpeb {time}'
+      starts_in: 'Algab {time}'
+    form:
+      description: 'Kirjeldus (valikuline)'
+      edit_title: 'Muuda mängu'
+      ends: Lõppes
+      name: Nimi
+      places: Võitjad
+      places_2: '1. ja 2.'
+      places_3: '1., 2. ja 3.'
+      save: Salvesta
+      starts: Algas
+      title: 'Uus bingo mäng'
+    game:
+      winners: Võitjad
+    hub:
+      board: Võitjad
+      board_medal: '{place} ×{count}'
+      create: 'Uus mäng'
+      live: 'Praegu käimas'
+      mine_bingo: 'Sa said bingo!'
+      more: 'Näita rohkem'
+      past: Lõpetatud
+      title: Bingo
+      upcoming: Tulemas
+    join:
+      log_in: 'Mängimiseks logi sisse'
+      over: 'See mäng on läbi.'
+    manage:
+      delete: Kustuta
+      edit: Muuda
+      end: 'Lõpeta kohe'
+      start: 'Alusta kohe'
+    nav: Bingo
+    place:
+      1: '1. koht'
+      2: '2. koht'
+      3: '3. koht'
+    post:
+      results: '{game} on läbi.'
+    reason:
+      send: Saada
+    squares:
+      happened: 'See juhtuski'
+      undo: Tühista
+    status:
+      finished: Lõpetatud
+      live: Käimas
+      upcoming: Tulemas

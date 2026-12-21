@@ -4,5 +4,54 @@
 
 ralkage-civility-filter:
   admin:
+    log:
+      action: Tegevus
+      actions_col: Tegevused
+      all_actions: 'Kõik tegevused'
+      allowed: Lubatud
+      approve: 'Kiida heaks'
+      approved: 'Heaks kiidetud'
+      blocked: BLokeeritud
+      categories: Kategooriad
+      clear: 'Tühjenda logi'
+      date: Kuupäev
+      delete: Kustuta
+      deleted: Kustutatud
+      discussion: Vestlus
+      excerpt: 'Väljavõte sõnumist'
+      export: 'Ekspordi CSV'
+      filter_action: 'Filtreeri tegevuste järgi'
+      moderated: Modereeritud
+      score: Skoor
+      username: Kasutajanimi
+      warned: Hoiatatud
+    nav:
+      stats: Statistika
     settings:
+      api_key_label: 'Anthropic API võti'
+      block_threshold_label: 'Blokeerimise lävi (0-100)'
+      monitored_tags_label: 'Jälgitud sildid'
       openai_api_key_label: 'OpenAI API võti'
+      openrouter_api_key_label: 'OpenRouter API võti'
+      warn_threshold_label: 'Hoiatamise lävi (0-100)'
+    stats:
+      average_score: 'Keskmine skoor'
+      avg_score: 'Keskm. skoor'
+      date: Kuupäev
+      total: Kokku
+      total_checks: 'Kontrolle kokku'
+      user: Kasutaja
+      violations: Rikkumised
+    test:
+      message_label: 'Sõnum mida analüüsida'
+      message_placeholder: 'Sisesta testisõnum, mida analüüsida...'
+      result_action: Tegevus
+      result_categories: Kategooriad
+      result_reason: Põhjus
+      submit: Analüüsi
+      title: 'Testi analüüsija'
+  forum:
+    user_profile:
+      average_score: 'Keskmine skoor'
+      total_checks: 'Kontrolle kokku'
+      violations: Rikkumised

@@ -4,4 +4,65 @@
 
 ernestdefoe-who-said-it:
   admin:
+    settings:
+      nav: 'Näita foorumi külgribal "Kes seda ütles?"'
+    status:
+      title: Täna
     widget: 'Kes seda ütles? (tänane viktoriin)'
+  forum:
+    boards:
+      all: 'Kõigi aegade'
+      all_empty: 'Punkte pole veel.'
+      title: Edetabel
+      today: Täna
+      today_sub: '{correct}/{count} õige'
+    card:
+      title: 'Kes seda ütles?'
+    done:
+      answers: 'Tänased vastused'
+      copied: 'Kopeeritud! Aseta see kuhuiganes.'
+      copy: 'Kopeeri minu tulemus'
+      grid_label: 'Sinu tulemus'
+      next: 'Järgmine viktoriin toimub {time}'
+      points: 'punkte täna'
+    errors:
+      generic: 'Midagi läks valesti. Palun proovi uuesti.'
+      load: '"Kes seda ütles?" laadimine ebaõnnestus. Palun proovi uuesti.'
+      wsi_bad_choice: 'See pole üks valikutest.'
+      wsi_closed: 'See viktoriin on läbi. Siin on tänane.'
+      wsi_making: 'Tänane viktoriin on tulemas. Proovi hetke pärast uuesti.'
+      wsi_no_quiz: 'Täna pole viktoriini.'
+      wsi_not_shown: 'See tsitaat pole veel avatud.'
+      wsi_withdrawn: 'Viktoriin just suleti. Edasi järgmise juurde!'
+    nav: 'Kes seda ütles?'
+    notification:
+      reminder: 'Tänane "Kes seda ütles" on valmis: {count} uut tsitaati. Kes neid ütlesid?'
+    page:
+      title: 'Kes seda ütles?'
+    recap:
+      percent: '{percent}% vastasid õigesti'
+      read: 'Loe postitust'
+    settings:
+      quotable: 'Mäng Kes seda ütles? võib tsiteerida minu postitusi (ja näita mind kui ühte valikutest)'
+      remind: 'Tuleta mulle meelde, kui viktoriin Kes seda ütles? on üleval'
+    share:
+      streak: '🔥 {count}-päeva järjest'
+      title: 'Kes seda ütles? · {forum} · {date}'
+    stage:
+      ask: 'Kes seda ütles?'
+      bonus: '(+{bonus} kiiruse eest)'
+      continue: 'Jätka ({done}/{count})'
+      deleted: '[kustutatud]'
+      left: 'Liige, kes lahkus mängust'
+      log_in: 'Mängimiseks logi sisse'
+      next: 'Järgmine tsitaat'
+      no_speed: 'Kiiruse boonust pole järgi'
+      none_title: 'Täna viktoriini pole'
+      points: '+{points} punkti'
+      see_result: 'Vaata oma tulemust'
+      source: 'Loe seda vestlusest "{title}"'
+      speed: 'Kiiruse boonus'
+      start: Alusta
+    yesterday:
+      empty: 'Eile polnud viktoriini.'
+      title: 'Eilsed vastused'

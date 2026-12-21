@@ -4,6 +4,29 @@
 
 huseyinfiliz-theme-transitions:
   admin:
+    effects:
+      blinds:
+        name: 'Veneetsia kardinad'
+      circle-blur:
+        name: 'Ringi hägustamine'
+      circle-shrink:
+        name: 'Ringi kahanemine'
+      diagonal:
+        name: 'Diogonaalne pühkimine'
+      diamond:
+        name: 'Teemanti plahvatamine'
+      flip:
+        name: '3D kaardi pööramine'
+      iris:
+        name: 'Kaamera iiris'
+      slide:
+        name: 'Parallaks slaid'
+      split:
+        name: 'Kardinate lahutamine'
+      wipe:
+        name: 'Suunaga pühkimine'
+      zoom:
+        name: 'Fookus suum'
     integrations:
       simple_dark_mode:
         copied_command: Kopeeritud
@@ -15,6 +38,26 @@ huseyinfiliz-theme-transitions:
       status_disabled: 'Paigaldatud (välja lülitatud)'
       status_not_installed: 'Pole paigaldatud'
     navigation: 'Teema ülemineku sektsioonid'
+    options:
+      direction:
+        bottom-to-top: 'Alt üles'
+        left-to-right: 'Vasakult paremale'
+        right-to-left: 'Paremalt vasakule'
+        top-to-bottom: 'Ülevalt alla'
+      easing:
+        linear: Lineaarne
+        smooth: 'Material sujuv'
+      reverse_mode:
+        none: 'Ära kunagi pööra'
+    preview:
+      button: 'Ülemineku eelvaade'
+      card_button: '{effect} eelvaade'
+    sections:
+      behavior: 'Käitumine ja ühilduvus'
+      effect_options: 'Efekti kohandamine'
+    settings:
+      duration_label: 'Kestus (ms)'
+      effect_label: Üleminekuefekt
     tabs:
       customization: Kohandamine
       effects: Efektid

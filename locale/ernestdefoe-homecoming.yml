@@ -3,7 +3,62 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-homecoming:
+  admin:
+    settings:
+      geolocate: 'Paku valikut "kasuta minu asukohta"'
+      stat: 'Statistika {number}'
+      stat_options:
+        collections: 'Kogud (Curio)'
+        discussions: 'Vestlused algasid'
+        joined: 'Liige alates'
+        posts: Postitusi
+      stats_heading: Statistika
+      weather: 'Näita ilma'
+      weather_unit: 'Temeratuuri ühik'
   forum:
     greeting:
       afternoon: 'Tere päevast'
       morning: 'Tere hommikust'
+    guest:
+      log_in: 'Logi sisse'
+      sign_up: Liitu
+    level: 'Tase {level}'
+    new_posts: 'Uued postitused'
+    notifications_short: Teavitused
+    points: '{count} punkti'
+    settings:
+      celsius: 'Celsius (°C)'
+      fahrenheit: 'Fahrenheit (°F)'
+      heading: Ilm
+      no_results: 'Selle nimega linna pole.'
+      pick: 'Kasuta seda linna'
+      remove: 'Unusta minu asukoht'
+      search: Otsi
+      search_label: 'Sinu linn'
+      search_placeholder: 'Trüki linn'
+      unit: Temperatuur
+      unit_default: 'Foorumi vaikeväärtus'
+      use_location: 'Kasuta minu praegust asukohta'
+    start_discussion: 'Alusta vestlust'
+    stats:
+      best_answers: 'Parimad vastused'
+      collections: Kogud
+      joined: 'Liige alates'
+      level: Tase
+      likes: 'Meeldimis saadud'
+      points: Punktid
+      posts: Postitust
+    unread_short: 'Lugemata vestlused'
+    weather:
+      clear: selge
+      cloudy: pilvine
+      fog: udune
+      for_my_location: 'Ilm minu asukohas'
+      mostly_clear: 'enamasti selge'
+      partly_cloudy: 'osaliselt pilves'
+      rain: vihm
+      showers: hoovihmad
+      snow: lumi
+      thunderstorm: äikesetormid
+      your_location: 'sinu asukoht'
+    your_stats: 'Sinu statistika'
