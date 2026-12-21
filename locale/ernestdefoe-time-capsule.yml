@@ -6,3 +6,48 @@ ernestdefoe-time-capsule:
   admin:
     settings:
       tag_none: 'Vali silt'
+  forum:
+    card:
+      delete: 'Kustuta see kiri'
+      deleted: 'Kiri on kustutatud.'
+      discussion: Vestlus
+      locked: 'Isegi sina ei saa seda veel lugeda'
+      new: Uus
+      private: 'Ainult sina'
+      public_post: 'Kõik vestluses'
+      read: 'Loe kirja'
+      reread: 'Loe seda uuesti'
+      sealed_label: 'Pitseeritud kiri'
+      untitled: 'Kiri tulevikku'
+      you: Sina
+    community:
+      add: 'Lisa oma kiri'
+      add_another: 'Lisa teine kiri'
+      delete: Kustuta
+      edit: Muuda
+      field_title: Nimi
+      more: 'Näita rohkem kirju'
+      save: Salvesta
+    countdown:
+      days: päeva
+      hours: tundi
+      minutes: min
+      seconds: sek
+      years: aastat
+    letter:
+      close: Sulge
+      delete: Kustuta
+      discussion: 'Mine vestlusesse'
+      from: 'Saatjalt {name}'
+      photo_view: Foto
+    seal:
+      photo_remove: 'Eemalda see foto'
+      preset:
+        custom: 'Vali kuupäev'
+      private: 'Ainult mina'
+      public: 'Kõik siin'
+      title: 'Kirjuta kiri tulevikku'
+      where: 'Kuhu see läheb'
+    time:
+      months: '{count, plural, one {# kuu} other {# kuud}}'
+      years: '{count, plural, one {# aasta} other {# aastat}}'

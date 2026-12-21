@@ -28,6 +28,18 @@ ernestdefoe-bingo:
       ended: 'Lõppes {time}'
       ends_in: 'Lõpeb {time}'
       starts_in: 'Algab {time}'
+    controls:
+      start: 'Alusta bingo mängu'
+    errors:
+      bingo_bad_action: 'Seda ei saa mängug teha.'
+      bingo_bad_squares: 'Ruutude lugemine ebaõnnestus.'
+      bingo_bad_times: 'Märgi alguse ja lõpu aeg.'
+      bingo_ends_before_start: 'Mängu lõpu aeg peab olema hilisem kui algus.'
+      bingo_no_title: 'Anna mängule nimi.'
+      bingo_not_player: 'Hangi esmalt oma kaart.'
+      bingo_not_started: 'See mäng pole veel alanud.'
+      bingo_over: 'See mäng on läbi.'
+      bingo_too_long: 'Mäng võib kesta maksimaalselt 14 päeva.'
     form:
       description: 'Kirjeldus (valikuline)'
       edit_title: 'Muuda mängu'
@@ -65,6 +77,7 @@ ernestdefoe-bingo:
       2: '2. koht'
       3: '3. koht'
     post:
+      play: Esita
       results: '{game} on läbi.'
     reason:
       send: Saada
@@ -75,3 +88,6 @@ ernestdefoe-bingo:
       finished: Lõpetatud
       live: Käimas
       upcoming: Tulemas
+    strip:
+      card: 'Minu kaart'
+      results: Tulemused

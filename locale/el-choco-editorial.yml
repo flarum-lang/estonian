@@ -5,3 +5,78 @@
 el-choco-editorial:
   admin:
     approvals: 'Nõutud heakskiitmised'
+    layout_cards: Kaardid
+    layout_list: Nimekiri
+    status_all: 'Kõik staatused'
+    status_approved: 'Heaks kiidetud'
+    status_archived: Arhiveeritud
+    status_draft: Mustand
+    status_published: Avaldatud
+    status_review: Ülevaatamisel
+  forum:
+    action_approve: 'Versioon on heaks kiidetud'
+    action_archive: 'Mustand on arhiveeritud'
+    action_changes: 'Muudatused on nõutud'
+    action_comment: 'Kommentaar on lisatud'
+    action_create: 'Mustand on loodud'
+    action_remove: 'Meeskonna liig eon eemaldatud'
+    action_restore: 'Versioon on taastatud'
+    action_save: 'Versioon on salvestatud'
+    approve: 'Kiida versioon heaks'
+    approve_directly: 'Kiida otse heaks'
+    archive: Arhiiv
+    bold: Rasvane
+    comment: 'Lisa kommentaar'
+    comment_label: 'Sinu tagasiside'
+    comments: 'Sisemine tagasiside'
+    content: Tekst
+    create: 'Loo mustand'
+    delete: 'Kustuta mustand'
+    deleted_user: 'Kustutatud liige'
+    download: 'Laadi käsikiri alla'
+    filter_status: Staatus
+    invite: 'Lisa meeskonda'
+    italic: Kaldkiri
+    link: Link
+    manuscript: Käsikiri
+    next: Järgmine
+    previous: Eelmine
+    publication_target: 'Avalda kui'
+    publish: Avalda
+    quote: Tsitaat
+    refresh: Värskenda
+    reload: 'Laadi viimane versioon alla'
+    remove: Eemalda
+    request_changes: 'Küsi muudatust'
+    restore: 'Taasta uue versioonina'
+    revision_label: 'Versioon {number}'
+    role: Roll
+    role_editor: Toimetaja
+    role_manager: 'Administraator / haldaja'
+    role_owner: Omanik
+    role_reviewer: Ülevaataja
+    save: 'Salvesta versioon'
+    saved: Salvestatud
+    searching: 'Liikmete otsimine…'
+    show_diff: 'Näita muudatusi'
+    show_text: 'Loe täielikku teksti'
+    sort: Sorteeri
+    sort_latest: 'Hiljuti uuendatud'
+    sort_oldest: 'Vanim uuendus'
+    status_all: 'Kõik staatused'
+    status_approved: 'Heaks kiidetud'
+    status_archived: Arhiveeritud
+    status_draft: Mustand
+    status_published: Avaldatud
+    suggestions: 'Liikme soovitused'
+    tab_history: Ajalugu
+    tab_team: Meeskond
+    tab_write: Kirjuta
+    tag_ids: 'Kategooria ID-d'
+    target_blog: 'FoF blogi'
+    target_discussion: Vestlus
+    title: Pealkiri
+    unsaved: 'Salvestamata muudatused'
+    username: 'Täpne kasutajanimi'
+    view_revision: 'Loe versiooni'
+    wiki_uncategorized: Liigitamata
