@@ -12,7 +12,17 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`fof/pinned-posts`](https://github.com/FriendsOfFlarum/pinned-posts) (76% complete)
+* [`aurorum/flarum-cloud-document-preview`](https://github.com/Aurorum-Studio/flarum-cloud-document-preview) (100% complete)
+* [`ernestdefoe/docket`](https://github.com/ernestdefoe/docket) (15% complete)
+* [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) (31% complete)
+* [`ernestdefoe/estuary`](https://github.com/ernestdefoe/estuary) (78% complete)
+* [`ernestdefoe/herald`](https://github.com/ernestdefoe/herald) (35% complete)
+* [`ernestdefoe/hot-seat`](https://github.com/ernestdefoe/hot-seat) (26% complete)
+* [`ernestdefoe/quote-to-message`](https://github.com/ernestdefoe/quote-to-message) (100% complete)
+* [`ernestdefoe/story-chain`](https://github.com/ernestdefoe/story-chain) (36% complete)
+* [`fof/pinned-posts`](https://github.com/FriendsOfFlarum/pinned-posts) (100% complete)
+* [`huoxin/money-reward`](https://github.com/huoxin233/flarum-ext-money-reward) (40% complete)
+* [`huseyinfiliz/traderfeedback`](https://github.com/huseyinfiliz/traderfeedback) (15% complete)
 * [`kbexit/auto-lock`](https://linkrobins.com/Karl/flarum-auto-lock.git) (21% complete)
 * [`kbexit/auto-verify`](https://linkrobins.com/Karl/flarum-auto-verify.git) (100% complete)
 * [`kbexit/badge-labels`](https://linkrobins.com/Karl/flarum-badge-labels.git) (35% complete)
@@ -32,6 +42,8 @@ CHANGELOG
 * [`kbexit/toc`](https://linkrobins.com/Karl/flarum-toc.git) (100% complete)
 * [`kbexit/warble`](https://linkrobins.com/Karl/flarum-warble.git) (5% complete)
 * [`kbexit/wiki`](https://linkrobins.com/Karl/flarum-wiki.git) (53% complete)
+* [`nuovacaptur/flarum-themoneytizer`](https://github.com/Dom-9494/flarum-themoneytizer) (17% complete)
+* [`ramon/marketplace`](https://github.com/ram0ng1/marketplace) (2% complete)
 
 
 **Updated translations for extensions**:
@@ -49,6 +61,7 @@ CHANGELOG
 * [`flarum/audit`](https://github.com/flarum/audit) (22 added, 69% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
 * [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 100% complete)
+* [`fof/default-user-preferences`](https://github.com/FriendsOfFlarum/default-user-preferences) (7 added, 100% complete)
 * [`fof/mason`](https://github.com/FriendsOfFlarum/mason) (1 added, 69% complete)
 * [`fof/open-collective`](https://github.com/FriendsOfFlarum/open-collective) (3 added, 22% complete)
 * [`gitzaai/cnsearch`](https://github.com/gitzaai/cnsearch) (26 added, 100% complete)
