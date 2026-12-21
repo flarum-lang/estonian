@@ -5,4 +5,34 @@
 ernestdefoe-respawn:
   admin:
     settings:
+      chips_placeholder: 'halo, elden-ring, diilid'
+      eyebrow_placeholder: '▸ Mängija on ühendatud'
       mode_label: 'Teema režiim'
+      mode_option_dark: Tume
+      mode_option_light: Hele
+  forum:
+    hero:
+      new_discussion: '+ Uus vestlus'
+      search_placeholder: 'Otsi vestlusi, mängijaid, silte…'
+      welcome: 'Teretulemast foorumisse {forum}'
+    mode:
+      to_dark: 'Lülita tumedale režiimile'
+      to_light: 'Lülita heledale režiimile'
+    player:
+      level: 'TASE {level} · {posts} POSTITUST'
+      next: 'JÄRGMINE: TASE {level}'
+      progress: '{progress} / 100'
+    rarity:
+      common: Tavaline
+      epic: Eepiline
+      legendary: Legendaarne
+      rare: Haruldane
+      title: Haruldus
+    stats:
+      discussions: Vestlused
+      empty: —
+      live: LAIVIS
+      members: Liikmed
+      online: 'Praegu lehel'
+      posts: Postitused
+      title: 'Serveri staatus'

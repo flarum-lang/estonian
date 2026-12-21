@@ -4,6 +4,35 @@
 
 ernestdefoe-gatehouse:
   admin:
+    allow: 'Lase need automaatselt sisse'
+    messages_heading: E-postid
     queue_heading: 'Ootab heakskiitu'
+    rules_heading: Reeglid
+    usernames_heading: Kasutajanimed
+  email:
+    admin_new:
+      answer: 'Nad kirjutasid:'
+      answer_to: 'Nende vastus küsimusele "{question}":'
+      button: 'Kiida need heaks või lükka tagasi'
+    declined:
+      subject: 'Sinu foorumi {forum} konto'
+    held:
+      subject: 'Sinu foorumi {forum} konto ootab heaks kiitmist'
   forum:
     optional: valikuline
+  lib:
+    queue:
+      answer: 'Nende vastus'
+      approve: 'Kiida heaks'
+      decline: 'Lükka tagasi'
+      empty_declined: 'Edagi pole tagasi lükatud.'
+      empty_pending: 'Keegi ei oota.'
+      load_more: 'Laadi rohkem'
+      signed_up: Liitunud
+      tab_approved: 'Heaks kiidetud'
+      tab_declined: 'Tagasi lükatud'
+      tab_pending: Ootamas
+    reason_required: 'Palun vasta küsimusele, et sinu konto saaks heaks kiita.'
+    signin_declined: 'See konto pole heaks kiidetud ning seega ei saa seda siin foorumis kasutada.'
+    signin_pending: 'Sinu konto ootab heaks kiitmist. Saadame sulle e-kirja kui see on valmis.'
+    username_reserved: 'Kasutajanimi pole saadaval. Palun vali mõni teine.'

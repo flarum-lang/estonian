@@ -3,9 +3,31 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-anthology:
+  admin:
+    permissions:
+      view: 'Vaata seeriaid'
+    settings:
+      noun: 'Mida kutsuda seeriaks'
+      nouns:
+        book: Raamat
+        novel: Romaan
+        series: Seeriad
+        story: Lugu
+  api:
+    title_required: 'Anna sellele pealkiri.'
   forum:
+    add_modal:
+      added: 'Lisatud {title}-le.'
+      change_title: 'Liiguta või eemalda'
+      create_and_add: 'Loo ja lisa'
+      new_title: Pealkiri
+      remove: 'Eemalda {title}-st'
     card:
       by: 'autor {author}'
+    chapter_bar:
+      contents: 'Kõik peatükid'
+      next: Järgmine
+      previous: Eelmine
     directory:
       all: Kõik
       all_tags: 'Kõik sildid'
@@ -19,14 +41,28 @@ ernestdefoe-anthology:
         title: Pealkiri
       sort_label: Sorteeri
       tag_label: Silt
+    edit_modal:
+      cover: Kaanepilt
+      cover_remove: 'Eemalda kaanepilt'
+      create: Loo
+      description: Kirjeldus
+      edit_title: 'Muuda {title}'
+      save: Salvesta
+      status: Staatus
+      title: Pealkiri
+    profile:
+      empty: 'Pole veel midagi näidata.'
     series:
       again: 'Loe algusest'
       contents: Peatükid
       continue: 'Jätka lugemist'
       delete: Kustuta
       edit: Muuda
+      empty: 'Peatükke pole veel.'
       follow: Jälgi
       following: Jälgimine
+      move_down: 'Liiguta alla'
+      move_up: 'Liiguta üles'
       read: Loe
       start: 'Alusta lugemist'
     status:
