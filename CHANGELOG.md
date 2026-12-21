@@ -7,7 +7,7 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (2 added).
+* Updated Flarum core translations (2 added, 4 changed).
 
 
 **Added support for new extensions**:
@@ -53,15 +53,20 @@ CHANGELOG
 * [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (21 added, 100% complete)
 * [`el-choco/admin-console`](https://github.com/el-choco/flarum-admin-console) (48 added, 43% complete)
 * [`el-choco/editorial`](https://github.com/el-choco/editorial) (74 added, 42% complete)
+* [`ernestdefoe/anthology`](https://github.com/ernestdefoe/anthology) (20 added, 22% complete)
 * [`ernestdefoe/bingo`](https://github.com/ernestdefoe/bingo) (67 added, 37% complete)
+* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (117 added, 51% complete)
 * [`ernestdefoe/flarumverse`](https://github.com/ernestdefoe/flarumverse) (100 added, 87% complete)
 * [`ernestdefoe/google-fonts`](https://github.com/ernestdefoe/google-fonts) (27 added, 83% complete)
 * [`ernestdefoe/homecoming`](https://github.com/ernestdefoe/homecoming) (48 added, 48% complete)
+* [`ernestdefoe/janitor`](https://github.com/ernestdefoe/janitor) (47 added, 65% complete)
+* [`ernestdefoe/onair`](https://github.com/ernestdefoe/onair) (2 added, 8% complete)
 * [`ernestdefoe/quickdraw`](https://github.com/ernestdefoe/quickdraw) (20 added, 100% complete)
 * [`ernestdefoe/reel`](https://github.com/ernestdefoe/reel) (20 added, 100% complete)
 * [`ernestdefoe/ridge`](https://github.com/ernestdefoe/ridge) (17 added, 69% complete)
 * [`ernestdefoe/segue`](https://github.com/ernestdefoe/segue) (16 added, 51% complete)
 * [`ernestdefoe/spoiler-shield`](https://github.com/ernestdefoe/spoiler-shield) (54 added, 49% complete)
+* [`ernestdefoe/studio`](https://github.com/ernestdefoe/studio) (31 added, 70% complete)
 * [`ernestdefoe/teaser`](https://github.com/ernestdefoe/teaser) (20 added, 100% complete)
 * [`ernestdefoe/time-capsule`](https://github.com/ernestdefoe/time-capsule) (37 added, 21% complete)
 * [`ernestdefoe/vantage`](https://github.com/ernestdefoe/vantage) (58 added, 53% complete)
@@ -69,10 +74,12 @@ CHANGELOG
 * [`ernestdefoe/who-said-it`](https://github.com/ernestdefoe/who-said-it) (47 added, 45% complete)
 * [`flarum/audit`](https://github.com/flarum/audit) (22 added, 69% complete)
 * [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
-* [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 2 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (1 added, 100% complete)
 * [`fof/default-user-preferences`](https://github.com/FriendsOfFlarum/default-user-preferences) (7 added, 100% complete)
 * [`fof/mason`](https://github.com/FriendsOfFlarum/mason) (1 added, 69% complete)
 * [`fof/open-collective`](https://github.com/FriendsOfFlarum/open-collective) (3 added, 22% complete)
+* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (3 added, 1 changed, 100% complete)
 * [`fof/upgrade-advisor`](https://github.com/FriendsOfFlarum/upgrade-advisor) (30 added, 76% complete)
 * [`gitzaai/cnsearch`](https://github.com/gitzaai/cnsearch) (26 added, 100% complete)
 * [`huseyinfiliz/theme-transitions`](https://github.com/huseyinfiliz/theme-transitions) (34 added, 32% complete)
@@ -80,6 +87,8 @@ CHANGELOG
 * [`ralkage/flarum-ext-civility-filter`](https://github.com/Ralkage/flarum-ext-civility-filter) (43 added, 42% complete)
 * [`ralkage/flarum-ext-linked-accounts`](https://github.com/Ralkage/flarum-ext-linked-accounts) (51 added, 100% complete)
 * [`resofire/blog-cards`](https://github.com/ResofireV2/blog-cards) (20 added, 100% complete)
+* [`stezkoy/flarum-ai-openreply`](https://github.com/Stezkoy/flarum-ai-openreply) (24 added, 39% complete)
+* [`stezkoy/flarum-modularis`](https://github.com/Stezkoy/flarum-modularis) (48 added, 100% complete)
 * [`yippy/flarum-ext-auth-ldap`](https://github.com/Yippy/flarum-ext-auth-ldap) (7 added, 80% complete)
 
 
