@@ -5,11 +5,27 @@
 peopleinside-powcaptcha:
   admin:
     logs:
+      actions:
+        forgot: 'Parooli taastamine'
+        login: Sisselogimine
+        signup: Liitumine
+        token: 'API sisselogimine'
       clear: 'Tühjenda logi'
+      col_ip: 'IP aadress'
+      col_reason: Põhjus
+      col_result: Tulemus
+      col_time: Aeg
       counter: '{label}: {count} / {keep}'
       filter_all: Kõik
+      filter_fail: Ebaõnnestus
       filter_ok: Läbitud
+      reasons:
+        cache_error: 'Vahemälu pole saadaval'
+        ok: Kinnitatud
+        too_fast: 'Liiga kiiresti saadetud'
       refresh: Värskenda
+      result_fail: Ebaõnnestus
+      result_ok: Läbitud
       title: 'Viimased CAPTCHA sündmused'
     settings:
       adaptive_label: 'Kohanduv raskus'
@@ -21,3 +37,12 @@ peopleinside-powcaptcha:
       privacy_align_left: Vasakul
       privacy_align_right: Paremal
       privacy_url_label: 'Privaatsuspoliitika link (valikuline)'
+    widget:
+      cell_blocked: Blokeeritud
+      cell_passed: Läbitud
+      load_error: 'Statistika laadimine ebaõnnestus.'
+      open_logs: 'Ava logi'
+      refresh: Värskenda
+      title: 'PoW CAPTCHA'
+      today: Täna
+      week: 'Viimsed 7 päeva'
