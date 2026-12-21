@@ -48,7 +48,7 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
-* [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (3 added, 42% complete)
+* [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (3 added, 35% complete)
 * [`cengizkemec/passkeys`](https://github.com/cengizkemec/flarum-passkeys) (2 added, 16% complete)
 * [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (21 added, 100% complete)
 * [`ernestdefoe/google-fonts`](https://github.com/ernestdefoe/google-fonts) (27 added, 83% complete)
