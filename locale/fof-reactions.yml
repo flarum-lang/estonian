@@ -60,15 +60,17 @@ fof-reactions:
             Label: 'Teisenda reaktsioonid meeldimisteks'
             legend: Meeldimised
           warning: 'Sama reaktsiooni <strong>ei saa</strong> teisendada meeldimiseks <strong>ja</strong> ülespoole hääletamiseks'
-        react_own_posts_help: 'Kui see on sisse lülitatud, siis võib kasutaja (sõltuvalt õigustest) reageerida nende endi postitustele. Kui sa ei soovi, et kasutajad saaksid omaenda postitustele reageerida, siis lülita see valik välja.'
+        react_own_posts_help: 'Kui see on sisse lülitatud, siis võib kasutaja (sõltuvalt õigustest) reageerida omaenda postitustele. Kui sa ei soovi, et kasutajad saaksid omaenda postitustele reageerida, siis lülita see valik välja.'
         react_own_posts_label: 'Kasutajad võivad reageerida omaenda postitustele,'
         save_settings: 'Salvesta seaded'
     permissions:
       delete_post_reactions_label: 'Kustuta reageeringud postitustele'
+      react_messages_label: 'Sõnumitele reageerimine'
       react_posts_label: 'Reageeri postitustele'
       see_reactions_label: 'Vaata, kes reageerisid postitustele'
   forum:
     disabled-reaction: 'Sa ei saa hetkel seda reaktsiooni kasutada. Palun värskenda lehekülge'
+    message_notification: '{username} reageeris sinu sõnumile ikooniga {reaction}'
     mod_item: 'Vaata reaktsioone'
     modal:
       anonymous_count: '{count, plural, one {# anonüümne kasutaja} other {# anonüümset kasutajat}}'
@@ -86,6 +88,7 @@ fof-reactions:
     reacting-own-post: 'Sa ei saa reageerida omaenda postitusele'
     reaction_button_label: 'Reageeri {reaction}'
     settings:
+      notify_message_reacted_label: 'Keegi reageerib minu sõnumile'
       notify_post_reacted_label: 'Keegi reageeris minu postitusele'
     unreact_button_label: 'Eemalda reaktsioon'
     warning: 'Sinu reaktsioon on teisendatud'

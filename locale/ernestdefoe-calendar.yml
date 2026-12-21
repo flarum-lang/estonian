@@ -3,10 +3,131 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-calendar:
+  admin:
+    calendar_gregory: Gregooriani
+    calendar_hebrew: Heebrea
+    calendar_japanese: Jaapani
+    calendar_system: 'Kalendri süsteem'
+    date_order: 'Kuupäeva vorming'
+    date_order_auto: Automaatne
+    numerals: Numbrid
+    second_calendar: 'Teine kalender'
+    second_calendar_none: Pole
+    settings_title: Kalender
+    view_day_opt: Päev
+    view_list_opt: 'Tulevane nimekiri'
+    view_week_opt: Nädal
+    week_monday: Esmaspäev
+    week_sunday: Pühapäev
+  api:
+    category_name_required: 'Kategooria nimi on nõutud.'
+    end_before_start: 'Lõpp peab olema hilisem kui algus.'
+    title_required: 'Pealkiri on nõutud.'
   forum:
+    add_event: 'Lisa sündmus'
+    add_to_google: 'Lisa Google-i kalendrisse'
+    all_day: 'Kogu päev'
+    attendees_going: 'Kes lähevad'
+    attendees_interested: 'Samuti huviatud'
+    badge_100posts: Sõnasepp
+    badge_1kposts: Legend
+    badge_month: Peatamatu
+    badge_roll: 'Hoog sees'
+    badge_week: 'Nädala sõdalane'
+    birthday_day: Päev
+    birthday_month: Kuu
+    birthday_save: Salvesta
+    birthday_saved: 'Sünnipäev on salvestatud.'
+    birthday_section: Sünnipäev
+    cancel: Loobu
+    cd_days: päeva
+    cd_here: 'on siin!'
+    cd_hours: tundi
+    cd_mins: min
+    cd_secs: sek
+    celebrations_birthday: 'Sünnipäev 🎂'
+    celebrations_title: 'Tänased tähistamised'
+    coming_up: Tulemas
+    cover_browse: 'Vali minu üleslaaidmistest'
+    cover_browse_close: 'Sulge minu üleslaadimised'
+    cover_browse_more: 'Laadi rohkem'
+    cover_or_url: '... või kopeeri siia pilti URL'
+    cover_remove: 'Eemalda pilt'
+    cover_upload: 'Laadi pilt üles'
+    cover_uploading: Üleslaadimine…
+    delete_confirm: 'Kas kustutada see sündmus? Seda ei saa tagasi võtta.'
+    delete_event: 'Kustuta sündmus'
+    download_ics: 'Laadi alla .ics'
+    edit_event: 'Muuda sündmust'
+    ends: Lõppeb
+    ends_at: 'Lõpeb {date}'
+    export: Ekspordi
+    field_category: Kategooria
+    field_cover: 'Pilt (valikuline)'
+    field_description: Kirjeldus
+    field_end: Lõpp
+    field_location: 'Asukoht (valikuline)'
+    field_organizer: Organiseerija
+    field_organizer_placeholder: 'Liige, kes lõi selle sündmuse'
+    field_repeat: Kordub
+    field_start: Algus
+    field_timezone: Ajavöönd
+    field_title: Pealkiri
+    field_url: 'Link (valikuline)'
+    filter_all: 'Kõik sündmused'
+    happening_now: 'Toimub praegu'
+    heat_active_days: 'aktiivsed päevad'
+    heat_cell: '{count} päeval {date}'
+    heat_less: Vähem
+    heat_more: Rohkem
+    link: Link
+    location: Asukoht
+    memories_title: 'Sellel päeval'
     nav: Kalender
     no_events: 'Sündmusi pole tulemas.'
+    no_events_day: 'Sellel päeval pole midagi.'
+    organizer: Organiseerija
     page_title: Kalender
+    picker_clear: Tühjenda
+    picker_empty: 'Vali kuupäev'
+    picker_next: 'Järgmine kuu'
+    picker_previous: 'Eelmine kuu'
+    picker_time: Kellaaeg
+    pulse_empty: 'Tegevusi pole veel.'
+    repeat_daily: Igapäevane
+    repeat_monthly: 'Iga kuu'
+    repeat_none: 'Ei kordu'
+    repeat_weekly: 'Iga nädal'
+    repeat_yearly: 'Iga aasta'
+    rsvp_going: Lähen
+    rsvp_going_count: '{count} lähevad'
+    rsvp_interested: Huvitatud
+    rsvp_interested_count: '{count} huvitatud'
+    save: 'Salvesta sündmus'
+    saved: 'Sündmus on salvestatud.'
+    section_details: Üksikasjad
+    section_when: Millal
+    start_discussion: 'Alusta vestlust'
+    starts: Algab
+    starts_in: Algab
+    subscribe: 'Telli (iCal voog)'
+    today: Täna
     upcoming: 'Tulevased sündmused'
     view_day: Päev
+    view_discussion: 'Ava vestlus'
+    view_event: 'Vaata sündmust'
+    view_list: Nimekiri
+    view_month: Kuu
     view_week: Nädal
+    week_number: 'n{number}'
+    week_number_title: 'Nädal {number}'
+    wf_how_many: 'Kui palju'
+    wf_title: Pealkiri
+    widget_celebrations: Tähistamised
+    widget_memories: 'Sellel päeval'
+    widget_title: 'Tulevased sündmused'
+  lib:
+    widgets:
+      calendarCelebrations: 'Tänase päeva tähistamised'
+      calendarMemories: 'Sellel päeval'
+      calendarUpcoming: 'Tulevased sündmused'

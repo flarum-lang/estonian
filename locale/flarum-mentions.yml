@@ -19,7 +19,7 @@ flarum-mentions:
         label: 'Mainimise vorming'
     settings:
       allow_username_format_label: 'Luba kasutajanimele viitamise formaat (@kasutajanimi)'
-      allow_username_format_text: "Hetkel on kasutajanimele viitamise formaadiks @\"kuvatav nimi\"#ID.\nLubatud on kasutada ka vana formaati @kasutajanimi, kuid salvestamisel teisendatakse see ikkagi uude formaati.\n"
+      allow_username_format_text: "Hetkel on kasutajanimele viitamise formaadiks @\"kuvatav nimi\"#ID.\nLubatud on kasutada ka vana formaati @kasutajanimi, kuid salvestamisel teisendatakse see ikkagi uude formaati.\nSoovituse sisestamine sisestab alati praeguse vormingu.\n"
   email:
     group_mentioned:
       html:
@@ -44,7 +44,7 @@ flarum-mentions:
       mention_tooltip: 'Viita kasutajale, grupile või postitusele'
       reply_to_post_text: 'Vastus postitusele #{number}'
     group_mention:
-      deleted_text: '[tundmatu grupp]'
+      deleted_text: '[pole saadaval]'
     mentioned_by:
       load_more_button: 'Laadi rohkem'
       title: 'Vastused sellele postitusele'

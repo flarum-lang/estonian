@@ -5,4 +5,44 @@
 ernestdefoe-studio:
   admin:
     accent_label: 'Aktsendi värv'
+    counts_label: 'Näita kaartidel vastuste arvu'
+    fonts_label: 'Kasuta Studio fonte'
     ground_label: 'Lehe taust (hele režiim)'
+    rail_label: 'Tume režiim galerii režiimis'
+    toggle_label: 'Näita galeriirežiimi nuppu'
+  forum:
+    card:
+      new: Uus
+      pictures: '{count, plural, one {# pilt} other {# pilt}}'
+      replies: '{count, plural, one {# vastus} other {# vastust}}'
+      views: '{count, plural, one {# vaatamine} other {# vaatamist}}'
+    chips:
+      everything: Kõik
+    creator:
+      follow: 'Jälgi {name}'
+      followers: '{count, plural, one {# jälgija} other {# jälgijat}}'
+      following: Jälgimine
+      gallery: Galerii
+      label: 'Selle töö kohta'
+      projects: Projektid
+      works: '{count, plural, one {# töö} other {# tööd}}'
+    mode:
+      gallery: Galeriirežiim
+      light: 'Hele režiim'
+    more:
+      title: 'Rohkem kasutajalt {name}'
+    share: 'Jaga oma tööd'
+    spec:
+      label: Üksikasjad
+      medium: Keskmine
+      pictures: Pildid
+      posted: Postitatud
+      replies: Vastued
+      views: Vaatamised
+    stage:
+      next: 'Järgmine pilt'
+      previous: 'Eelmine pilt'
+      show: 'Näita pilti {number}. Pilte kokku {count}'
+      thumbnails: Pildid
+    work:
+      replies: '{count, plural, =0 {Vastuseid pole} one {# vastus} other {# vastust}}'

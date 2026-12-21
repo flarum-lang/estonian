@@ -4,5 +4,30 @@
 
 stezkoy-ai-openreply:
   admin:
+    permissions:
+      use_ai_assistant_label: 'Kasuta AI assistenti'
     settings:
+      actions_label: Tegevused
+      check_connection_label: 'Kontrolli ühendust'
+      close_all_sessions_label: 'Sulge kõik sessioonid'
+      connection_section: 'OpenCode ühendus'
+      connection_success: 'Ühendus on loodud. Opencode server on kättesaadav.'
+      connection_success_with_model: 'Ühendus on loodud. Mudel: {model}.'
+      enabled_tags_label: Sildid
+      max_active_sessions_label: 'Maks. aktiivseid sessioone'
+      max_messages_per_session_label: 'Maks. sõnumeid sessiooni kohta'
+      model_label: Mudel
+      model_list_hint: 'Kliki mudelile, et väli täita:'
+      model_load_button: 'Hangi tasuta mudeleid'
+      model_loading: 'Tasuta mudelite laadimine…'
+      model_section: 'Mudel ja persona'
+      opencode_agent_default_option: '— vaikimisi —'
+      opencode_agent_label: 'Agent (käitumine)'
+      opencode_password_label: 'opencode serveri parool'
+      opencode_username_label: 'opencode serveri kasutajanimi'
+      reply_to_all_label: 'Vasta kõigile osalejatele'
+      session_count_label: 'Loenda sessioone'
+      session_ttl_days_label: 'Sessiooni TTL (päevades)'
+      sessions_closed: 'Sessioon on suletud.'
       trigger_section: 'Vastuse päästik'
+      user_prompt_label: 'Kasutaja assistent'

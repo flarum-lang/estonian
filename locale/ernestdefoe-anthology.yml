@@ -6,6 +6,29 @@ ernestdefoe-anthology:
   forum:
     card:
       by: 'autor {author}'
+    directory:
+      all: Kõik
+      all_tags: 'Kõik sildid'
+      forum: 'Mine peamisesse foorumisse'
+      more: 'Laadi rohkem'
+      no_results: 'Sinu otsingule ei vasta midagi.'
+      sort:
+        latest: 'Viimane peatükk'
+        new: Uusimad
+        popular: 'Enim jälgitud'
+        title: Pealkiri
+      sort_label: Sorteeri
+      tag_label: Silt
+    series:
+      again: 'Loe algusest'
+      contents: Peatükid
+      continue: 'Jätka lugemist'
+      delete: Kustuta
+      edit: Muuda
+      follow: Jälgi
+      following: Jälgimine
+      read: Loe
+      start: 'Alusta lugemist'
     status:
       complete: Valmis
       ongoing: Käimas

@@ -4,5 +4,56 @@
 
 ernestdefoe-janitor:
   admin:
+    action:
+      add_tag: 'Lisa silt'
+      delete: 'Kustuta jäädavalt'
+      hide: Peida
+      lock: Lukusta
+      move: 'Liiguta (muuda silti)'
+      remove_prefix: 'Eemalda eesliide'
+      remove_tag: 'Eemalda silt'
+      set_prefix: 'Määra eesliide'
+      unlock: 'Eemalda lukustus'
+    cond:
+      basis_created: 'loomise kuupäev'
+      basis_last_post: 'viimane tegevus'
+      has_tags: 'On ka silte'
+      include_locked: 'Kaasa lukustatud vestlused'
+      lacks_tags: 'Ei ole silte'
+      max_replies: 'Maks. vastuseid'
+      min_replies: 'Min. vastuseid'
+      replies: vastuseid
+    freq:
+      daily: 'Iga päev'
+      hourly: 'Iga tund'
+      weekly: 'Iga nädal'
+    log:
+      dry: eelvaade
+      none: 'Midagi pole veel logitud.'
+      title: 'Viimased tegevused'
     rules:
+      action: Siis…
+      action_prefix: 'Määratav eesliide'
+      action_tags: 'Siht sildid'
       add: 'Uus reegel'
+      conditions: 'Kattub kui…'
+      confirm_delete: 'Kas kustutada reegel"{name}"?'
+      edit: 'Muuda reeglit'
+      enabled: 'Sisse lülitatud'
+      frequency: 'Käivitamise sagedus'
+      in_all: 'kõikides siltides'
+      in_tags: 'sildiga {tags}'
+      name: 'Reegli nimi'
+      new: 'Uus reegel'
+      no_prefix: 'eesliidet pole'
+      preview: Eelvaade
+      ran: 'Valmis — käivitati {n} vestluses.'
+      ran_dry: 'Eelvaade — {n} vestlust kattusid (mitte midagi ei muutunud).'
+      run: 'Käivita kohe'
+      save: 'Salvesta reegel'
+      scope: 'Vaata siltide sisse'
+      title: Reeglid
+      with_prefix: 'eesliited {prefixes}'
+      with_tags: 'siltidega {tags}'
+      without_prefix: 'ilma eesliiteta {prefixes}'
+      without_tags: 'ilma siltideta {tags}'

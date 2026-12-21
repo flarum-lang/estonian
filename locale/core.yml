@@ -82,7 +82,7 @@ core:
         timeout_help: 'Maksimaalne aeg, mida üks tööprotsess võib enne aegumist kasutada. Vaikeväärtus on 60 sekundit.'
         timeout_label: 'Töö aegumine (sekundites)'
       search:
-        cjk_mode_help: 'Lülita sisse, kui su foorum on peamiselt hiina, jaapani või koreakeelne. Andmebaasi sõnapõhised otsingud ei kattu CJK keele osadega ning see kasutab alamstringi kattuvust. See on suurtes foorumites aeglasem ning CJK-toega täisteksti parsija andmebaasi tasemel (näiteks MySQL/MariaDB ngram parser) on kiirem alternatiiv.'
+        cjk_mode_help: 'Lülita sisse, kui su foorum on peamiselt hiina, jaapani või koreakeelne. Andmebaasi sõnapõhised otsingud ei kattu CJK keele osadega ning see kasutab alamstringi kattuvust. See on suurtes foorumites aeglasem ning CJK-toega täisteksti parsija andmebaasi tasemel (näiteks MySQL/MariaDB ngram parser) on kiirem alternatiiv. Üks CJK märk on sageli terve sõna, mis tähendab, et minimaalsete märkide arv otsingus võiks olla väiksem.'
         cjk_mode_label: 'Optimeeri otsingut CJK keelt'
         driver_heading: 'Otsi draiverit: {model}'
         driver_options:
@@ -173,7 +173,7 @@ core:
       email_logo_text: 'Laadi üles pilt, mida kuvatakse kirjade ülaosas. See salvestatakse vormingus, mida suudab näidata iga e-posti klient. Kui sa eraldi pilti üles ei laadi, kasutatakse kirjades sinu foorumi logo koopiat. Kui kirjades kuvatakse logo asemel foorumi pealkirja, laadi oma logo uuesti üles.'
       enter_hex_message: 'Sisesta kuueteistkümnendsüsteemis värvikood.'
       favicon_heading: Väikeikoon
-      favicon_text: 'Laadi üles pilt, mida näidatakse foorumi otsetee ikoonil.'
+      favicon_text: 'Laadi üles pilt, mida näidatakse foorumi otsetee ikoonil veebibrauseris ja järjehoidjates. Terava pildi jaoks peab see olema ruudukujuline ja vähemalt 48 piksli laiune. .ico fail töötab ka.'
       logo_dark_mode_heading: 'Tumeda režiimi logo'
       logo_dark_mode_text: 'Vali alternatiivne logo, mida näidatakse, kui tume režiim on sisse lülitatud.'
       logo_heading: Logo
@@ -641,10 +641,10 @@ core:
     notification:
       default_title: Teavitus
       footer:
-        main_text: 'See e-kiri saadeti aadressile {email}, kuna oled tellinud foorumi {forumTitle}({forumUrl}) teavitused „{type}“.'
+        main_text: 'See e-kiri saadeti aadressile {email}, kuna sinu foorumi {forumTitle}({forumUrl}) kontol on teavitused „{type}“ sisse lülitatud.'
         main_text_generic: 'See kiri saadeti aadressile {email} kuna sinu kontol foorumis [{forumTitle}]({forumUrl}) on sisse lülitatud teavitused e-postile.'
         main_text_generic_plain: 'See kiri saadeti aadressile {email} kuna sinu kontol foorumis {forumTitle} on sisse lülitatud teavitused e-postile.'
-        main_text_plain: 'See e-kiri saadeti aadressile {email}, kuna oled tellinud foorumi {forumTitle} teavitused „{type}“.'
+        main_text_plain: 'See e-kiri saadeti aadressile {email}, kuna sinu foorumi {forumTitle} kontol on teavitused „{type}“ sisse lülitatud.'
         settings_text: 'Halda oma teavituste seadeid [siin]({settingsLink}).'
         settings_text_plain: 'Halda oma teavituste seadeid siin: {settingsLink}'
         unsubscribe_text: 'Kui sa ei soovi seda tüüpi teavitusi saada, siis tühista need [siin]({unsubscribeLink}).'
