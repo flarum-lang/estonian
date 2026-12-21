@@ -22,6 +22,7 @@ peopleinside-powcaptcha:
       reasons:
         cache_error: 'Vahemälu pole saadaval'
         ok: Kinnitatud
+        replayed: 'Kinnituskoodi on juba kasutatatud'
         too_fast: 'Liiga kiiresti saadetud'
       refresh: Värskenda
       result_fail: Ebaõnnestus
@@ -46,3 +47,14 @@ peopleinside-powcaptcha:
       title: 'PoW CAPTCHA'
       today: Täna
       week: 'Viimsed 7 päeva'
+  forum:
+    error: 'Turvakontroll ebaõnnestus. Palun proovi uuesti.'
+    privacy:
+      policy: 'Loe privaatsuspoliitikat'
+      toggle: Privaatsus
+    rate_limited: 'Liiga palju katseid. Proovi uuesti {seconds} sekundi pärast.'
+    retry: 'Proovi uuesti'
+    verified: 'Turvakontroll on läbitud'
+  validation:
+    pow_captcha: 'Turvakontrolli kinnitamine ebaõnnestus. Palun proovi uuesti.'
+    rate_limited: 'Liiga palju katseid sinu võrgust. Palun proovi uuesti.'

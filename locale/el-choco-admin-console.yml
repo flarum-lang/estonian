@@ -4,5 +4,53 @@
 
 el-choco-admin-console:
   admin:
+    check: '{name}: {state}'
+    check_cache: Vahemälu
+    command: Käsk
+    command_placeholder: 'nt. cache:clear'
+    composer_show: 'Näita paigaldatud pakette'
+    duration: '{seconds} s'
+    error_binary_missing: 'Programmi {program} ei leitud.'
+    error_command_required: 'Sisesta käsk.'
+    error_confirmation: 'Muudatused tuleb eraldi heaks kiita.'
+    error_help_usage: 'Kasutamine: help käsu-nimi'
+    error_job_file_invalid: 'Vigane töö fail.'
+    error_job_id_invalid: 'Vigane töö ID.'
+    error_job_id_used: 'See töö ID on juba kasutuses.'
+    error_job_missing: 'Tööd ei leitud.'
+    error_lock_file_invalid: 'Vigane luku fail.'
+    error_lock_invalid: 'Vigane lukk.'
+    error_lock_open: 'Luku faili avamine ebaõnnestus.'
+    error_method: 'Meetod pole lubatud.'
+    error_path_unwritable: '{path} pole kirjutatav.'
+    error_state_create: 'Olekufaili loomine ebaõnnestus.'
+    execute: Käivita
+    executing: Käib…
+    exit: 'Välju {code}'
+    eyebrow: 'HOOLDAMINE · ADMINISTRAATOR'
+    helper: 'CrazyMax aitaja on aktiivne'
+    history: 'Viimased tööd'
+    no_commands: 'Vastavat käsku ei leitud.'
+    no_history: 'Töid pole veel.'
+    not_writable: 'pole kirjutatav'
+    output: Väljund
+    output_label: 'Käsu väljund'
+    queued: 'Salvestatud. Oodatakse taustateenust.'
+    request_failed: 'Päring ebaõnnestus. Vaata serveri logi.'
+    running: 'Käsk töötab…'
+    save: Salvesta
     saving: 'Töö salvestamine …'
+    search_label: 'Otsi käske'
+    search_placeholder: 'Otsi käske…'
+    status_acknowledged: 'Käsureal üle vaadatud'
+    status_failed: Ebaõnnestus
+    status_interrupted: Katkestatud
+    status_queued: Ootab
+    status_running: Käib
+    status_succeeded: Lõpetatud
     title: Adminikonsool
+    uid: 'PHP kasutaja ID: {uid}'
+    unknown: tundmatu
+    use_command: 'Kasuta käsku'
+    version: 'Konsool {version}'
+    writable: kirjutatav

@@ -4,7 +4,19 @@
 
 huseyinfiliz-theme-transitions:
   admin:
+    integrations:
+      simple_dark_mode:
+        copied_command: Kopeeritud
+        copy_command: Kopeeri
+        open_settings: 'Ava seaded'
+        package: huseyinfiliz/simple-dark-mode
+        title: 'Lihtne tume režiim'
+      status_active: Aktiivne
+      status_disabled: 'Paigaldatud (välja lülitatud)'
+      status_not_installed: 'Pole paigaldatud'
+    navigation: 'Teema ülemineku sektsioonid'
     tabs:
       customization: Kohandamine
       effects: Efektid
+      integrations: Integratsioonid
       settings: Seaded
