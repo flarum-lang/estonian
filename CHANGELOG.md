@@ -69,7 +69,7 @@ CHANGELOG
 * [`fof/open-collective`](https://github.com/FriendsOfFlarum/open-collective) (3 added, 22% complete)
 * [`fof/upgrade-advisor`](https://github.com/FriendsOfFlarum/upgrade-advisor) (30 added, 76% complete)
 * [`gitzaai/cnsearch`](https://github.com/gitzaai/cnsearch) (26 added, 100% complete)
-* [`peopleinside/fla-powcaptcha`](https://github.com/PeopleInside/fla-powcaptcha) (13 added, 13% complete)
+* [`peopleinside/fla-powcaptcha`](https://github.com/PeopleInside/fla-powcaptcha) (35 added, 32% complete)
 * [`ralkage/flarum-ext-linked-accounts`](https://github.com/Ralkage/flarum-ext-linked-accounts) (51 added, 100% complete)
 * [`resofire/blog-cards`](https://github.com/ResofireV2/blog-cards) (20 added, 100% complete)
 * [`yippy/flarum-ext-auth-ldap`](https://github.com/Yippy/flarum-ext-auth-ldap) (7 added, 80% complete)
