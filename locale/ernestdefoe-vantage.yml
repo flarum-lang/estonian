@@ -3,12 +3,82 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-vantage:
+  admin:
+    permissions:
+      view_dashboard: 'Kasuta statisika töölauda'
+    settings:
+      count_guests_label: 'Külaliste arv'
+      country_auto: Automaatne
+      country_header: 'Ainult vaheserveri päis'
+      country_header_label: 'Riigi päise nimi'
+      country_off: Väljas
+      country_source_label: 'Lugejate riigid'
+      import_label: 'Impordi vestluse vaatest'
+      post_views_label: 'Vaata postituste alt'
+      post_views_off: Peidetud
   forum:
+    audience:
+      ages: Vanus
+      countries: Riigid
+      genders: Sugu
+      genders_list:
+        man: Mees
+        woman: Naine
+      not_given: 'Pole antud'
+      other: Muu
+      title: 'Sinu publik'
+      unknown: Tundmatu
+    best_times:
+      less: Vähem
+      more: Rohkem
+      peak: 'Kiireim: {day}, {hour}'
+    chart:
+      day_value: '{date}: {value}'
+      empty: 'Sellel perioodil pole veel midagi toimunud.'
+    export: Ekspordi
+    export_csv: 'Arvutustabel (CSV)'
+    export_json: 'Andmed (JSON)'
     loading: 'Sinu statistika laadimine…'
+    locked:
+      available_to: 'Saadaval gruppides {groups}.'
+      title: 'Sinu täieliku statistikaga töölaud'
     nav: Statistika
+    new_value: Uus
+    no_change: 'Ei muuda'
     page_title: 'Kasutaja {username} statistika'
+    range_label: Periood
     ranges:
+      0: 'Kõik ajad'
       1: '34 tundi'
       28: '28 päeva'
+      365: '365 päeva'
       7: '7 päeva'
+      90: '90 päeva'
+    series:
+      bookmarks: Järjehoidjaid
+      follows: 'Uusi jälgijaid'
+      impressions: Vaatamisi
+      likes: Meeldimisi
+      profileVisits: 'Profiili külastusi'
+      reactions: Reaktsioone
+      replies: Vastuseid
+      reposts: 'Uuesti postitamisi'
+      shares: Jagamisi
     session_item: 'Sinu statistika'
+    settings:
+      birth_year: Sünniaasta
+      gender: Sugu
+      gender_none: 'Eelistan mitte öelda'
+      saved: Salvestatud
+      title: 'Statistika ja privaatsus'
+    tiles:
+      followers: Jälgijaid
+      impressions: Vaatamisi
+      profile_visits: 'Profiili külastamisi'
+    types:
+      image: Pilt
+      impressions: Vaatamisi
+      posts: 'Postitusi kirjutatud'
+      text: Tekst
+      type: Liik
+      video: Video

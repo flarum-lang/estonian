@@ -3,7 +3,120 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-flarumverse:
+  admin:
+    copied: Kopeeritud
+    copy: Kopeeri
+    directory:
+      heading: 'Flarumverse kataloog'
+      language: Keel
+      listed: 'Lisa minu foorum kataloogi'
+      logo_bg: 'Logo taust'
+      logo_bg_brand: 'Vali oma peamine värv'
+      logo_bg_dark: Tume
+      logo_bg_light: Hele
+      pick: Vali…
+      save: Salvesta
+      saved: Salvestatud.
+      several_languages: 'Mitu keelt'
+      status:
+        approved: 'Kirjas. Sinu foorum on kataloogis.'
+        pending: 'Ootab heakskiitu.'
+        rejected: 'Pole kataloogi vastu võetud.'
+        removed: 'Eemaldatud kataloogist.'
+      topic: Teema
+    how:
+      heading: 'Kuidas see töötab'
+    listings:
+      approve: 'Kiida heaks'
+      approved: Loetletud
+      heading: 'Kataloogi kirjed'
+      none: 'Ükski foorum pole palunud end veel lisada.'
+      pending: 'Ootab heakskiitu'
+      reject: 'Lükka tagasi'
+      rejected: 'Tagasi lükatud'
+      remove: Eemalda
+      stats: '{members} liiget · {discussions} vestlust'
+      unreachable: 'Viimase kontrolli ajal polnud kättesaadav'
+      view: 'Vaata kataloogi'
+    pair:
+      button: 'Saada päring'
+      heading: 'Seosta foorumiga'
+      label: 'Foorumi aadress'
+      placeholder: foorum.minusait.com
+    partner:
+      approve: 'Kiida heaks'
+      asked: 'Küsitud {ago}'
+      cancel: 'Tühista päring'
+      decline: 'Lükka tagasi'
+      forget: Unusta
+      paired_since: 'Seotud {ago}'
+      remove: Eemalda
+      threads: '{count, plural, one {# vestlus} other {# vestlust}} sinu Flarumverse lehel'
+    sections:
+      declined: 'Sinu poolt tagasi lükatud'
+      none_paired: 'Ühtegi seotud foorumit pole veel.'
+      paired: 'Seotud foorumid ({count} / {max})'
+      refused: 'Nende poolt tagasi lükatud'
+      requests: 'Nõuab heakskiitmist'
+      waiting: 'Ootab nende vastust'
+    suggestions:
+      heading: Soovitatud
+    your_address: 'Sinu foorumi aadress:'
+  api:
+    declined_recently: 'See foorum lükkas hiljuti sinu taotluse tagasi.'
+    directory_failed: 'Kataloogiga ei saadud ühendust. Proovi hiljem uuesti.'
+    directory_pick: 'Vali oma sissekande teema ja keel.'
+    not_a_flarumverse_forum: 'Sellel foorumil pole Flarumverse paigaldatud või sellega ei saadud ühendust.'
+    own_address: 'See on foorumi enda aadress.'
+    request_failed: 'Foorum ei võta päringut vastu. Proovi hiljem uuesti.'
+    they_are_busy: 'See foorum saab palju taotlusi. Proovi homme uuesti.'
+    they_are_full: 'Sellel foorumil on juba nii palju partnereid, kui see saab lisada.'
+    we_are_full: 'Sul on juba {max} partnerit. See on maksimum, mida Flarumverse lubab.'
   forum:
+    directory:
+      active: 'Aktiivne {ago}'
+      all_languages: 'Kõik keeled'
+      all_topics: 'Kõik teemad'
+      discussions: '{count, plural, one {# vestlus} other {# vestlust}}'
+      empty: 'Ükski foorum ei sobi.'
+      latest: 'Viimased vestlused'
+      load_more: 'Laadi rohkem'
+      members: '{count, plural, one {# liige} other {# liiget}}'
+      nav: 'Leia foorum'
+      search: 'Otsi foorumeid'
+      several_languages: 'Mitmed keeled'
+      title: 'Leia foorum'
+      visit: 'Külasta foorumit'
+    nav: Flarumverse
     page:
       all_forums: 'Kõik foorumid'
+      empty: 'Seotud foorumitest pole veel ühtegi postitust.'
+      filter: 'Näita vestlusi foorumist'
       load_more: 'Laadi lisa'
+      open_on: 'Avaneb foorumis {forum}'
+      replies: '{count, plural, one {# vastus} other {# vastust}}'
+      title: Flarumverse
+  lib:
+    topics:
+      art: 'Kunst ja disain'
+      books: 'Raamatud ja kirjtuamine'
+      business: 'Äri ja raha'
+      cars: 'Autod ja motosport'
+      development: 'Tarkvara ja veebiarendus'
+      education: Haridus
+      entertainment: 'Filmid ja TV'
+      faith: 'Religioon ja filosoofia'
+      food: 'Toit ja jook'
+      gaming: Mängud
+      general: 'Üldine vestlus'
+      health: Tervis
+      hobbies: 'Hobid ja käsitöö'
+      home: 'Kogu ja aed'
+      music: Muusika
+      other: Muu
+      science: Teadus
+      society: 'Uudised, poliitika ja ühiskond'
+      sports: Sport
+      support: Tootetugi
+      technology: Tehnoloogia
+      travel: Reisimine

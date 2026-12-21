@@ -3,6 +3,74 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-spoiler-shield:
+  admin:
+    permissions:
+      create_works: 'Lisa raamatuid, seriaale ja mänge'
+    settings:
+      guests: Külalised
+      show: 'Näita kõiki'
+  forum:
+    composer:
+      mark: 'Spoilerid?'
+      reply_mark: Spoilerid
+    kind:
+      book: Raamat
+      game: Mäng
+      movie: Film
+      music: Muusika
+      other: Muu
+      show: Seriaal
+    ladder:
+      chapter: 'Peatükk {number}'
+      choose: Vali…
+      episode: 'Osa {number}'
+      finished: Lõpetatud
+      season: 'Hooaeg {number}'
+      season_choose: Hooaeg…
+      whole_season: 'Kogu hooaeg'
+    mark:
+      automatic: 'Kasut minu kohta (automaatne)'
+      define: 'Lisa raamat, seriaal või mäng'
+      none_found: 'Selle nimega ei leitud midagi.'
+      nothing_past: 'Mitte midagi pärast {label}'
+      other_work: 'Vali teine'
+      revealed: '{label} (nähtavaks tehtud)'
+      search: 'Leia raamat, seriaal või mäng'
+      use: 'Kasuta seda'
+    page:
+      change: Muuda
+      define: 'Lisa üks'
+      edit: Muuda
+      mine: 'Kus sa oled'
+      search: Otsi
+      where: 'Kus ma olen?'
+      works_empty: 'Siin pole veel midagi.'
+    progress:
+      forget: 'Unusta minu koht'
+      loading: Laadimine…
+      save: Salvesta
+      title: 'Kas sa oled {work}?'
+    sidebar:
+      change: Vali
+      set: 'Määra minu koht'
+      you_are_at: 'Oled {label}'
+    veil:
+      revealing: Näitamine…
+      spoiler: Spoiler
+      tap: 'Näitamiseks vajuta'
+    work:
+      delete: Kustuta
+      edit_title: Muuda
+      error:
+        invalid_title: 'Anna sellele pealkiri.'
+        permission_denied: 'Sa ei saa seda muuta.'
+        unknown: 'Seda ei salvestatud. Proovi uuesti.'
+      kind: Liik
+      new_title: 'Lisa raamat, seriaal või mäng'
+      save: Salvesta
+      steps_placeholder: "Peatükk 1\nPeatükk 2\nPeatükk 3"
+      tags: Sildid
+      title: Pealkiri
   lib:
     chapter: 'Peatükk {number}'
     finished: Lõpetatud

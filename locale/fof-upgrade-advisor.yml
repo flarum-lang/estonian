@@ -6,33 +6,51 @@ fof-upgrade-advisor:
   admin:
     checks:
       database-version:
+        pass: 'Praegune {current}.'
         title: 'Andmebaasi versioon'
+        warning_unknown: 'Andmebaasi serveri versiooni tuvastamine ebaõnnestus.'
       extension-compatibility:
         title: 'Lisaprogrammide ühilduvus'
       php-version:
         chip: 'PHP {current}'
+        fail: 'PHP {current} on paigaldatud, aga nõutud on versioon {required} või uuem.'
         pass: 'Töötav PHP {current}.'
         title: 'PHP versioon'
         warning: 'PHP versiooni tuvastamine ebaõnnestus.'
+    errors:
+      load_failed: 'Valmisoleku kontrollide käivitamine ebaõnnestus. Palun proovi uuesti.'
     extensions:
       contact:
         issues: Probleemid
         source: Allikas
+    hints:
+      no_path_abandoned: 'Hüljatud ja asendust pole. Võta plaani selle eemaldamine või alternatiivi leidmine.'
+      none: 'Valmis: {version} toetab Flarumi versiooni {target}.'
+      none_unversioned: 'Valmis: märgitud vestluses {target}-ühilduvaks.'
+      swap_after_upgrade: 'Eemalda enne uuendamist ja seejärel pärast uuendamist paigalda {replacement}.'
+    latest:
+      title: 'Pole ühtegi tulevast Flarumi versiooni, mis vajaks kontrollimist'
     list:
       after: 'Pärast uuendamist'
       before: 'Enne uuendamist'
+      configure: 'Seadista ligipääsu hoidlale'
       copied: Kopeeritud
       copy: Kopeeri
       details:
         abandoned: 'Hüljatud, asendust pole'
+        latest: 'Viimane versioon {version} ei toeta versiooni {target}'
+        no_release: '{target} väljaannet pole'
         none: '{version}'
         remove: 'Tuuma sisse ehitatud'
         replacement: '→ {replacement}'
+        replacement_not_ready: 'Hüljatud → {replacement} (pole {target}-toega)'
+        replacement_unverified: '→ {replacement} (kontrolli {target} tuge)'
         unknown: 'Ei leitud'
       groups:
         decision:
           title: 'Vajab otsust'
         environment:
+          description: 'Paranda need enne uuendamist.'
           title: 'Serveri keskond'
         ready:
           title: Valmis
@@ -41,23 +59,38 @@ fof-upgrade-advisor:
         unknown:
           title: 'Kontrollimine ebaõnnestus'
     overall:
+      blocked: 'Blokeeritud: {reasons}'
+      ready: 'Valmis Flarumi versiooniks {target}'
       reasons:
         check: '{title} vajab parandamist'
+        unchecked: '{count, plural, one {# lisaprogrammi} other {# lisaprogrammi}} ei saanud kontrollida'
+      unchecked_only: 'Peaaegu valmis: {count, plural, one {# lisaprogrammi} other {# lisaprogrammi}} ei saanud kontrollida'
     repositories:
       add_composer: 'Lisa hoidla'
       add_floxum: 'Lisa Floxum'
+      empty: 'Lisahoidlaid pole seadistatud.'
       remove: 'Eemalda hoidla'
       test: 'Testi ühendust'
+      test_fail_auth: 'Autentimine ebaõnnestus - kontrolli kinnituskoodi'
+      test_fail_invalid: 'Vigane vastus - kontrolli URL-i'
       test_fail_unreachable: 'Koguga ühenduse loomine ebaõnnestus'
       test_ok: Ühendatud
       token: Kontrollkood
+      type_composer: 'Privaatne Packagist / Kohandatud'
       type_floxum: Floxum
       url: 'Hoidla URL'
       username: Kasutajanimi
     summary:
+      blocked: '{count} blokeeritud'
+      checked: 'Kontrollitud {time}'
+      data_as_of: 'Paki andmed ajast {time}'
       export: 'Ekspordi CSV'
+      progress: '{percent}% lisaprogrammi on valmis praegusel kujul'
+      ready: '{count} valmis praegusel kujul'
       recommended: 'Soovitatud versioon {version}'
       refresh: Värskenda
+      refresh_cooldown: 'Värskenda ({seconds}s)'
+      unknown: '{count} ei saanud kontrollida'
     tabs:
       report: 'Valmiduse aruanne'
       repositories: Hoidlad
