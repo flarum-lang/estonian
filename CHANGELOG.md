@@ -13,6 +13,9 @@ CHANGELOG
 **Added support for new extensions**:
 
 * [`aurorum/flarum-cloud-document-preview`](https://github.com/Aurorum-Studio/flarum-cloud-document-preview) (100% complete)
+* [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (50% complete)
+* [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (50% complete)
+* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (33% complete)
 * [`ernestdefoe/docket`](https://github.com/ernestdefoe/docket) (15% complete)
 * [`ernestdefoe/encore`](https://github.com/ernestdefoe/encore) (31% complete)
 * [`ernestdefoe/estuary`](https://github.com/ernestdefoe/estuary) (78% complete)
