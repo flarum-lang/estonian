@@ -7,6 +7,13 @@ datlechin-discussion-overview:
     created: Loodud
     last_reply: 'Viimane vastus'
     likes: Meeldimisi
+    overview:
+      created_label: Loodud
+      last_reply_label: 'Viimane vastus'
+      likes_label: '{count, plural, one {Meeldimine} other {Meeldimist}}'
+      participants_text: '{count, plural, one {# kasutaja} other {# kasutajat}}'
+      replies_label: '{count, plural, one {Vastus} other {Vastust}}'
+      views_label: '{count, plural, one {Vaatamine} other {Vaatamist}}'
     replies: Vastuseid
     users: Kasutajaid
     views: Vaatamisi
