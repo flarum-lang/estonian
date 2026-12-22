@@ -8,5 +8,25 @@ stezkoy-feed2forum:
       author_label: Autor
       author_select_button: 'Vali autor'
       author_unbind_tooltip: 'Eemalda seos autoriga'
+      edit_save: Salvesta
+      edit_title_label: Pealkiri
+      feeds_heading_actions: Tegevused
+      feeds_heading_mode: Avaldamine
+      feeds_heading_status: Staatus
+      feeds_heading_tag: Silt
+      feeds_heading_title: Pealkiri
+      feeds_heading_url: URL
       general_heading: 'Üldised seaded'
       general_help: 'Üldised seaded rakendatakse kõigile uudisvoogudele.'
+      log_level_error: viga
+      log_level_info: info
+      log_refresh: Värskenda
+      new_feed_url: 'https://sinusait.com/feed.xml'
+      preview_close: Sulge
+      preview_tooltip: Eelvaade
+      publish_mode_auto: Koheselt
+      queue_edited_badge: Muudetud
+      queue_heading_actions: Tegevused
+      queue_heading_feed: Uudisvoog
+      queue_heading_title: Pealkiri
+      queue_publish: Avalda

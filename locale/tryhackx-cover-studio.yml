@@ -4,5 +4,15 @@
 
 tryhackx-cover-studio:
   admin:
+    default:
+      picker_back: Tagasi
+      remove_button: Eemalda
+      saved: Salvestatud.
     max_size_label: 'Maksimaalne üleslaadimise suurus (KB)'
     overlay_gradient: 'Värviüleminek (sooviatud)'
+    overlay_none: Pole
+  forum:
+    editor:
+      remove_button: Eemalda
+      saved: Salvesta.
+      zoom_label: Suurendus

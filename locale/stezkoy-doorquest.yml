@@ -4,6 +4,28 @@
 
 stezkoy-doorquest:
   admin:
+    list:
+      actions:
+        delete: Kustuta
+        edit: Muuda
+      columns:
+        activates_user: Aktiveerub
+        answer: Vastus
+        group: Grupp
+        id: ID
+        manage: Halda
+        question: Küsimus
+      content:
+        invalid_column: —
+        no_created_by: —
+      heading: Küsimused
+    modals:
+      create_question:
+        answer:
+          label: Vastus
+        question:
+          label: Küsimus
+        submit_button: Loo
     settings:
       create_question_button: 'Loo küsimus'
       search: 'Otsi küsimusi...'

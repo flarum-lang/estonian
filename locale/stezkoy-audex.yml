@@ -5,5 +5,9 @@
 stezkoy-audex:
   admin:
     add_button: 'Lisa plokk'
+    cancel_button: Loobu
+    delete_button: Kustuta
+    edit_button: Muuda
     heading: Audex
+    position_label: Paigutus
     save_button: Salvesta

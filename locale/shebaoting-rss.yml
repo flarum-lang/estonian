@@ -7,6 +7,16 @@ shebaoting-rss:
     page:
       delete: Kustuta
       heading:
+        actions: Tegevused
         title: 'RSS voo pealkiri'
         url: 'RSS voor URL'
+      status_approved: 'Heaks kiidetud'
+      status_pending: Ootel
       view: Vaata
+  forum:
+    comment:
+      cancel_button: Loobu
+    settings:
+      heading: RSS
+    submit_modal:
+      submit_button: Saada

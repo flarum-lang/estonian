@@ -4,7 +4,20 @@
 
 stezkoy-time-of-magic:
   admin:
+    background_dots: Punktid
+    background_grid: Võrgustik
+    background_none: Pole
+    background_waves: Lained
     color_placeholder: 'Nt. #00a185'
     density_light: Hele
+    fog_label: Udu
+    leaves_density_medium: Keskmine
+    scheduler_cancel_button: Loobu
+    scheduler_confirm_button: Kustuta
+    scheduler_status_inactive: Mitteaktiivne
+    scheduler_title_label: Pealkiri
+    section_effects: Efektid
     section_scheduler: Ajastaja
     title: 'Maagia aeg'
+  forum:
+    effects_section_heading: Efektid

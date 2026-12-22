@@ -3,7 +3,36 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 resofire-digest-mail:
+  admin:
+    test_send:
+      frequency_label: Sagedus
+      sending_button: Saatmine…
+      theme_dark: Tume
+      theme_light: Hele
+  email:
+    awards:
+      categories: Kategooriad
+    featured:
+      badge: Funktsioonid
+    leaderboard:
+      col_member: Liige
+      col_move: Liiguta
+      col_score: Skoor
+      new_badge: UUS
+    pickem:
+      col_accuracy: Täpsus
+      col_rank: '#'
+    picks:
+      move_held: —
+      move_new: Uus
+      winner: Võitja
+    sections:
+      leaderboard: Edetabel
+    stats:
+      discussions: Vestlused
   forum:
     settings:
       frequency_daily: Igapäevane
       saved: Salvestatud
+  unsubscribe:
+    off_title: Väljas

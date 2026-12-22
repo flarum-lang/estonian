@@ -4,6 +4,10 @@
 
 ramon-verified:
   admin:
+    didit:
+      copied: Kopeeritud
+      copy: Kopeeri
+      workflow_label: Töövoog
     encryption:
       actions:
         generate: 'Loo võtmepaar'
@@ -85,6 +89,7 @@ ramon-verified:
         section_appearance: Välimus
         section_assignment: 'Automaatne määramine'
         section_badge: 'Kohandatud märk'
+        section_identity: Identiteet
         unnamed: '(nime pole)'
     tabs:
       aria_label: 'Paneeli osad'

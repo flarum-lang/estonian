@@ -4,6 +4,25 @@
 
 ramon-point-system:
   admin:
+    all_trades:
+      col_id: '#'
+      col_status: Staatus
+      col_updated: Uuendatud
+      filter_cancelled: Tühistatud
+      filter_completed: Lõpetatud
+      filter_pending: Ootel
+      next: Järgmine
+      prev: Eelmine
+      refresh: Värskenda
+      status_cancelled: Tühistatud
+      status_completed: Lõpetatud
+      status_pending: Ootel
+    availability:
+      unlisted_tag: Peidetud
+    avatar:
+      field_description: Kirjeldus
+      field_name: Nimi
+      field_price: Hind
     cancel: Loobu
     cover:
       field_description: Kirjeldus
@@ -16,8 +35,33 @@ ramon-point-system:
     disable: 'Lülita välja'
     edit: Muuda
     enable: 'Lülita sisse'
+    grant:
+      username_label: Kasutajanimi
+    groups:
+      add: Lisa
+      col_group: Grupp
+      col_mode: Režiimid
+      col_price: Hind
+      col_status: Staatus
+      field_group: Grupp
+    manual:
+      bulk_confirm_no: Loobu
+      bulk_errors: Viga
+      field_amount: Summa
+      field_username: Kasutajanimi
+      submit: Rakenda
+    name:
+      field_description: Kirjeldus
+      field_name: Nimi
+      field_preset: Eelseadistus
+      field_price: Hind
     permissions:
       view_shop: 'Vaata autasusid'
+    post_hl:
+      field_description: Kirjeldus
+      field_name: Nimi
+      field_price: Hind
+      preset: Eelvaade
     rules:
       save: 'Salvesta muudatused'
       section_currency_title: Valuuta
@@ -25,6 +69,10 @@ ramon-point-system:
       section_placement_title: Paigutus
       title: Seaded
     save: Salvesta
+    submissions:
+      approve: 'Kiida heaks'
+      refresh: Värskenda
+      reject: 'Lükka tagasi'
     tabs:
       all_trades: 'Kõik vahetused'
       avatar: 'Avatari raamid'
@@ -32,6 +80,18 @@ ramon-point-system:
       rules: 'Punktid ja reeglid'
       title: 'Kohandatud tiitlid'
       users: Kasutajad
+    title:
+      field_description: Kirjeldus
+      field_price: Hind
+    trade_detail:
+      cancelled_at: Tühistatud
+      close: Sulge
+      completed_at: Lõpetatud
+      recipient: Saaja
+      status_cancelled: Tühistatud
+      status_completed: Lõpetatud
+      status_pending: Ootel
+      updated_at: Uuendatud
     users:
       apply: Rakenda
       col_balance: Saldo
@@ -124,6 +184,7 @@ ramon-point-system:
       their_points: 'Punktid, mida nemad pakuvad'
       your_points: 'Punktid, mida sina pakud'
     trades_page:
+      open: Avatud
       retry: 'Proovi uuesti'
       start_cancel: Loobu
       start_clear: 'Tühjenda otsing'

@@ -4,9 +4,33 @@
 
 tryhackx-advanced-pages:
   admin:
+    edit_page:
+      cancel_button: Loobu
+      content_label: Sisu
+      delete_button: Kustuta
+      is_published_label: Avaldatud
+      preview: Eelvaade
+      title_label: Pealkiri
     pages:
+      actions_column: Tegevused
       create_button: 'Loo leht'
+      draft: Mustand
+      edit_button: Muuda
+      everyone: Kõik
+      groups_column: Grupid
+      hidden: Peidetud
+      published: Avaldatud
+      slug_column: URL
+      status_column: Staatus
       title_column: Pealkiri
+      type_column: Liik
     permissions:
       create_bbcode_label: 'Loo lehekülgi: BB-kood'
       view_spoilers_label: 'Vaata spoileri sisu'
+  forum:
+    code:
+      copied: Kopeeritud!
+      copy: Kopeeri
+      select: Vali
+    page:
+      loading: Laadimine...

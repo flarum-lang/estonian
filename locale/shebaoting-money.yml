@@ -16,6 +16,7 @@ shebaoting-money:
     settings:
       autoremove: 'Uuenda raha automaatselt'
       extra_char_threshold_help: 'Minimaalne märkide arv enne kui lisapunkte rakendatakse.'
+      feedback: Tagasiside
       helpextensionlikes: 'Nõuab lisaprogrammi <code>flarum/likes</code>'
       initialmoney: 'Algne rahasumma uuel kasutajal'
       moneyfordiscussion: 'Uue vestluse eest antud raha'

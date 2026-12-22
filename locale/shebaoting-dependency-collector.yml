@@ -12,6 +12,21 @@ shebaoting-dependency-collector:
       delete: 'Kustuta sõltuvus'
       reject: 'Lükka sõltuvus tagasi'
     modal:
+      icon_options:
+        bolt: Jõudlus
+        book: Dokumendid
+        cloud: Pilv
+        code: Kood
+        database: Andmebaas
+        layer_group: Kihid
+        link: Link
+        palette: Disain
+        puzzle_piece: Plugin
+        shield: Turvalisus
+        star: Esiletõstetud
+        tags: Kategooria
+        toolbox: Tööriistad
+      save_button: Salvesta
       tag_color_label: 'Värv (nt.,'
       tag_description_label: 'Kirjeldus (valikuline)'
       tag_icon_help: 'Otsi <a>Font Awesome</a> ikoone.'
@@ -41,9 +56,11 @@ shebaoting-dependency-collector:
       tag_icon: Ikoon
       tag_item_count: Kirjed
       tag_slug: Lühinimi
+      tags: Kategooriad
       title: Pealkiri
   forum:
     item:
+      approve_button: 'Kiida heaks'
       delete_button_label: Kustuta
       delete_confirmation_text: 'Oled sa kindel, et soovid sõltuvuse kustutada? Seda tegevust ei saa tagasi võtta.'
       delete_confirmation_title: 'Kustuta sõltuvus'
@@ -63,6 +80,7 @@ shebaoting-dependency-collector:
       link_label: Link
       submit_button: OK
       submit_title: 'Sisesta uus sõltuvus'
+      tags_label: Kategooriad
       title_label: Pealkiri
       title_placeholder: 'nt. Awesome Library'
     nav_title: Sõltuvused

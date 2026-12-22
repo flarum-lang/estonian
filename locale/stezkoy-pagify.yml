@@ -7,3 +7,9 @@ stezkoy-pagify:
     settings:
       discussion_list_heading: 'Vestluste nimekiri'
       enableDiscussionList: 'Jaga vestluste nimekiri lehekülgedeks'
+      iconClose: Sulge
+      iconReset: Nulli
+      pagerMode: Režiim
+      pagerPreview: Eelvaade
+      pager_mode_compact: Kompaktne
+      pager_mode_full: Täielik
