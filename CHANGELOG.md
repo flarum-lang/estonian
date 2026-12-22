@@ -50,7 +50,7 @@ CHANGELOG
 
 * [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (3 added, 35% complete)
 * [`cengizkemec/passkeys`](https://github.com/cengizkemec/flarum-passkeys) (2 added, 16% complete)
-* [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (21 added, 100% complete)
+* [`datlechin/flarum-posted-on`](https://github.com/datlechin/flarum-posted-on) (21 added, 73% complete)
 * [`el-choco/admin-console`](https://github.com/el-choco/flarum-admin-console) (48 added, 43% complete)
 * [`el-choco/editorial`](https://github.com/el-choco/editorial) (74 added, 42% complete)
 * [`ernestdefoe/anthology`](https://github.com/ernestdefoe/anthology) (47 added, 49% complete)
