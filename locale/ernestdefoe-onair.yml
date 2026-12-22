@@ -3,9 +3,52 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 onair:
+  admin:
+    permissions:
+      broadcast: 'Käivita otseülekanne'
+      manage: 'Teiste kasutajate otseülekannete haldamine ja lõpetamine'
+    settings:
+      default_provider_help: 'Eelvalitud allikas ülekande alustamise aknas.'
+      default_provider_label: 'Vaikimisi teenusepakkuja'
+      max_hours_help: 'Ülekanded, mis on veel selle arvu tundide järel eetris-märkega, lõpetab kord tunnis käivituv puhastustöö automaatselt. See püüab kinni striimerid, kes sulgesid vahekaardi ülekannet lõpetamata.'
+      max_hours_label: 'Maksimaalne otseülekande pikkus (tundides)'
+      poll_interval_help: 'Kui sageli kontrollitakse otseülekande vaatajaid, kui lisaprogramm flarum/realtime pole paigaldatud. Minimaalne on 10.'
+      poll_interval_label: 'Kohaloleku küsitluse intervall (sekundites)'
   forum:
+    directory:
+      empty: 'Keegi ei tee praegu otseülekannet. Ole esimene - vajuta "Käivita ülekanne".'
+      title: 'Nüüd eetris'
+    go_live:
+      button: 'Käivita ülekanne'
+      provider_label: 'Kas otseülekanne käib?'
+      submit: 'Käivita ülekanne'
+      success: 'Oled eetris! Näidatakse silti EETRIS.'
+      title: 'Käivita ülekanne'
+      title_label: 'Otseülekande pealkiri'
+      url_label: 'Kanal või video URL'
+    nav:
+      live: Eetris
+    stream:
+      by: autor
+      delete: 'Kustuta otseülekanne'
+      delete_confirm: 'Kas kustutada see otseülekanne? See eemaldab selle jäädavalt, kaasa arvatud ajaloo.'
+      delete_failed: 'Otseülekannet ei saa kustutada. Palun proovi uuesti.'
+      end: 'Lõpeta otseülekanne'
+      end_failed: 'Otseülekande lõpetamine ebaõnnestus. Palun proovi uuesti.'
+      has_ended: 'See otseülekanne on lõpetatud.'
+      not_found: 'See otseülekanne on nüüd lõpetatud.'
+      untitled: Otseülekanne
+    viewer:
+      unavailable: 'Seda otseülekannet ei saa praegu lisada.'
     widget:
       count_label: 'Kui palju'
+      empty: 'Keegi ei tee praegu otseülekannet.'
+      name: Otseülekanded
+      preview_label: 'Näita otseülekande eelvaateid'
       title_label: Pealkiri
   lib:
+    errors:
+      no_provider: 'See URL pole YouTube või Twitchi link, mida OnAir tunneb.'
+      url_required: 'Kopeeri siia oma YouTube või Twitchi otseülekande URL.'
     live: LAIVIS
+    live_now: Eetris

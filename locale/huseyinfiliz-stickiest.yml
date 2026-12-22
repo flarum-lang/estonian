@@ -3,6 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 huseyinfiliz-stickiest:
+  admin:
+    settings:
+      stickiest_icon_help: 'Font Awesome ikooni klass (nt., fas fa-star)'
   forum:
     sticky_modal:
       select_tags: 'Vali sildid'

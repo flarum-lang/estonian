@@ -5,4 +5,15 @@
 ralkage-cap-captcha:
   admin:
     settings:
+      api_endpoint_help: 'Cap-i aadress koos saidivõtmega, nt. https://cap.example.com/your-site-key/'
       api_endpoint_label: 'Cap API lõpppunktid'
+      protect_login_help: 'Näita sisselogimisvormil Cap vidinat.'
+      protect_login_label: 'Nõua sisselogimisel CAPTCHA kasutamist'
+      protect_registration_help: 'Näita Capi vidinat registreerimisvormil.'
+      protect_registration_label: 'Nõua liitumisel CAPTCHA kasutamist'
+      secret_key_help: 'Sinu saidi salajane võti Cap töölaualt.'
+      secret_key_label: 'Cap salajane võti'
+  api:
+    invalid_captcha: 'CAPTCHA kinnitamine ebaõnnestus. Palun lahenda ülesanne ja proovi uuesti.'
+  forum:
+    captcha_required: 'Palun kinnita, et oled inimene, lahendades CAPTCHA ülesande.'

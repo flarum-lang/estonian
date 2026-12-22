@@ -4,4 +4,7 @@
 
 anto0102-mailguard:
   admin:
+    check_mx_label: 'Kontrolli MX/DNS sissekandeid'
+    domains_label: 'E-posti domeenid (üks rea kohta)'
     message_label: 'Tagasilükkamise sõnum'
+    mode_label: 'Domeeni filtreerimise režiim'

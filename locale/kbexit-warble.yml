@@ -4,4 +4,6 @@
 
 linkrobins-warble:
   admin:
+    check:
+      updates_seen: 'Viimane uuendus saadeti {at}.'
     health_recheck: 'Kontrolli uuesti'

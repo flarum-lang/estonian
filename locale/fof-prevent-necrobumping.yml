@@ -5,8 +5,22 @@
 fof-prevent-necrobumping:
   admin:
     settings:
+      days_help: 'Vestlused märgitakse mitteaktiivseks, kui viimasest postitusest on möödas nii palju päevi. Sisesta <code>0</code>, et see vaikimisi välja lülitada.'
+      days_label: 'Mitme päeva pärast loetakse vestlust mitteaktiivseks'
       general_heading: 'Üldised seaded'
+      show_discussion_cta_help: 'Näita soovitust uue vestluse alustamiseks, kui kasutaja proovib vastata mitteaktiivsele vestlusele.'
+      show_discussion_cta_label: 'Näita valikut "Alusta uut vestlust"'
+      tags_help: 'Kirjuta vaikimisi mitteaktiivsuse lävi mõne konkreetse sildi puhul üle. Jäta tühjaks, et kasutada vaikeväärtust. Kui mitmel sildil on erinevad väärtused, siis kasutatakse lühemat perioodi.'
+      tags_placeholder: Vaikeväärtus
+      tags_title: 'Sildi-põhised seaded'
   forum:
     composer:
+      error: 'See vestlus on liiga vana, et sellele vastata.'
       inactive_discussion_alert:
+        confirmation: 'Saan aru, et vestlus pole aktiivne, aga mu vastus on oluline.'
+        confirmed: 'Vastamine mitteaktiivsele vestlusele.'
+        cta: 'Kui sul on uus küsimus või vaatenurk, siis kaalu uue vestluse alustamist.'
         cta_button: '=> core.ref.start_a_discussion'
+        description: 'Mõtle, kas sinu vastus lisab uut väärtust või kas teema on juba lahendatud.'
+        title: 'Viimane vastus selles vestluses oli {time}.'
+        undo: Tühista

@@ -5,5 +5,12 @@
 ernestdefoe-facebook-post:
   admin:
     settings:
+      destination_type_group: 'Facebooki grupp'
       destination_type_label: 'Sihtkoha liik'
+      destination_type_page: 'Facebooki leht'
+      enabled_label: 'Luba automaatne postitamine Facebooki'
+      graph_api_version_label: 'Graph API versioon'
+      group_id_label: 'Facebooki grupi ID'
+      group_id_placeholder: '123456789012345'
       page_id_label: 'Facebooki lehe ID'
+      page_id_placeholder: '123456789012345'
