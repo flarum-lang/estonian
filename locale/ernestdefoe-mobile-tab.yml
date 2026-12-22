@@ -15,6 +15,10 @@ ernestdefoe-mobile-tab:
     field_visibility: 'Kellele näidatakse'
     label_placeholder: valikuline
     label_placeholder_profile: 'Profiil või ''{username}'' et näidata liikme nime'
+    pinned_box_help: 'Vestlus- või sõnumikast, mille teine lisaprogramm kinnitab ekraani allserva, jääb riba alla, nii et seda ei saa puudutada. Peida riba seni, kuni kast on nähtaval, või tõsta kast ribast kõrgemale (see on parem vestluskasti puhul, mis on igal lehel). Mõlemal juhul tõmbub riba klaviatuuri avanedes eest ära.'
+    pinned_box_hide: 'Peida riba'
+    pinned_box_label: 'Kui sõnumikast jääb riba alla'
+    pinned_box_lift: 'Tõsta kast riba kohale'
     preview_caption: 'Reaalajas eelvaade (telefon) - lohista järjekorda nooltega'
     raised: 'Tõstetud (keskel)'
     remove: 'Eemalda vahekaart'

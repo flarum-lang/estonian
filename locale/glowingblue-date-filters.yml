@@ -6,6 +6,8 @@ glowingblue-date-filters:
   admin:
     permissions:
       view_date_filter_label: 'Kuupäeva filter foorumis'
+  api:
+    invalid_created_range_message: '{filter} eeldab kahte ISO 8601 aega (algus..lõpp), nii et lõppaeg jääb algusajast hilisemaks.'
   forum:
     custom_date_range_modal:
       apply_button: Rakenda

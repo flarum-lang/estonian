@@ -3,7 +3,304 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ramon-marketplace:
+  admin:
+    books:
+      back: Tagasi
+      col_active: Aktiivne
+      col_authors: Autorid
+      create: Loobu
+      field_active: Aktiivne
+      field_title: Pealkiri
+      product_price: Hind
+      saved: Salvestatud.
+      title: Raamatud
+    bundles:
+      add_product: Lisa
+      cancel: Loobu
+      col_products: Tooted
+      edit: Muuda
+      preview_savings: Salvestamine
+      savings: Salvestamine
+      section_identity: Identiteet
+      section_optional: (valikuline)
+      section_pricing: Hinnad
+    categories:
+      add: Lisa
+      name: Nimi
+      title: Kategooriad
+      type: Liik
+      type_digital: Digitaalne
+    collections:
+      add_product: Lisa
+      cancel: Loobu
+      delete: Kustuta
+      description: Kirjeldus
+      edit: Muuda
+      inactive: mitteaktiivne
+      name: Nimi
+      products_label: Tooted
+      remove_product: Eemalda
+      save: Salvesta
+      title: Kogud
+    coupons:
+      cancel: Loobu
+      col_rules: Reeglid
+      col_value: Allahindlus
+      col_window: Aken
+      confirm_delete_action: Kustuta
+      field_expires: Aegub
+      field_percent: Protsent
+      field_starts: Algab
+      loading: Laadimine…
+      preview: Eelvaade
+      section_discount: Allahindlus
+      section_identity: Identiteet
+      section_products_optional: (valikuline)
+      section_window_optional: (valikuline)
+    courses:
+      add: Lisa
+      col_title: Pealkiri
+      field_active: Aktiivne
+      field_title: Pealkiri
+      lesson_position: Asukoht
+      saved: Salvestatud
+    customers:
+      email: E-post
+      name: Nimi
+      notif_error_label: Viga
+      notif_type_manual: Käsitsi
+      notif_type_welcome: Teretulemast
+      orders: Tellimused
+      title: Kliendid
+    files:
+      back: Tagasi
+      cancel: Loobu
+      file: Fail
+      github_repo_choose: vali
+      saved: Salvestatud
+      set_current_action: Määra
+      stage_done: Valmis
+      webhook_reinstall: 'Paigalda uuesti'
+    gift_cards:
+      col_balance: Saldo
+      col_code: Kood
+      col_recipient: Saaja
+      col_status: Staatus
+      field_amount: Summa
+      status_active: Aktiivne
+      status_void: Kehtetu
+    invites:
+      col_expires: Aegub
+      col_mode: Režiim
+      col_uses: Kasutajad
+      mode_normal: Tavaline
+      status_expired: Aegunud
+    licenses:
+      add_domain: Lisa
+      all_statuses: Kõik
+      confirm_remove_action: Eemalda
+      domain_blocked: BLOKEERITUD
+      f_note: Märkus
+      manual: käsitsi
+      never: 'mitte kunagi'
+      result: Tulemus
+      st_active: Aktiivne
+      st_unpaid: Maksmata
+      status: Staatus
+      sub: Tellimus
+      title: Litsentsid
+      user: Klient
+      versions: Versioonid
+    manual_activations:
+      age_now: nüüd
+      col_customer: Klient
+      col_reference: Viide
+      col_status: Staatus
+      status_activated: Aktiveeritud
+      status_pending: Ootel
+      tab_all: Kõik
+    nav:
+      books: Raamat
+      collections: Kogud
+      coupons: Kupongid
+      dashboard: Töölaud
+      group_overview: Ülevaade
+      group_sales: Müügid
+      group_system: Süsteem
+      licenses: Litsentsid
+      orders: Tellimused
+      payouts: Väljamaksed
+      products: Tooted
+      settings: Seaded
+      subscriptions: Tellimused
+    orders:
+      activation_activated: Aktiveeritud
+      customer: Klient
+      download_reset: Nulli
+      download_unlimited: Piiramatud
+      item_downloads: Allalaadimised
+      item_price: Hind
+      item_product: Toode
+      pay_failed: Ebaõnnestus
+      reference: Viide
+      search: Otsi...
+      status_cancelled: Tühistatud
+      status_processing: Töötlemine
+      total: Kokku
+      update: Uuenda
+    packages:
+      billing_monthly: Kuu
+      billing_one_time: Ühekordne
+      billing_yearly: Iga-aastane
+      cycle: Mudel
+      one_time_buyers: Ostjad
+      price: Hind
+      status: Staatus
+      subnav_licenses: Litsentsid
+      subnav_packages: Paketid
+      subscriptions_tab: Tellijad
+      user: Klient
+      version: Versioon
+    payouts:
+      col_amount: Summa
+      col_seller: Müüja
+      col_status: Staatus
+      retry: Proovi
+      status_failed: Ebaõnnestus
+      status_paid: Makstud
+    plans:
+      active_no: Ei
+      cancel: Loobu
+      col_price: Hind
+      cycle_one_time: Ühekordne
+      cycle_yearly: Aastane
+      delete_hard: Kustuta
+      form_description: Kirjeldus
+      webhook_secret_generate: Loo
+    pool:
+      claimed: 'Kohale toimetatud'
+      col_filename: Fail
+      col_product: Toode
+      col_progress: Edenemine
+      col_status: Staatus
+      filter_available: Saadaval
+      manage: Halda
+      progress_claimed: 'kohale toimetatud'
+      stat_available: saadaval
+      stat_total: kokku
+    products:
+      activation_field_label: Silt
+      activation_field_required: Nõutud
+      activation_field_text: Tekst
+      activation_field_type: Liik
+      active: Aktiivne
+      active_no: Mitteaktiivne
+      cancel: Loobu
+      changelog: 'Muudatuste nimekiri'
+      claimed: 'Kohale toimetatud'
+      current: praegune
+      delete: Kustuta
+      description: Kirjeldus
+      features: Funktsioonid
+      field_book_format: Vorming
+      field_book_language: Keel
+      filename: Fail
+      free: Tasuta
+      image: Pilt
+      loading: Laadimine…
+      per_month: /k
+      pool_total: kokku
+      private_badge: Privaatne
+      remove_file_action: Eemalda
+      remove_screenshot_action: Eemalda
+      save: Salvesta
+      screenshots_title: Ekraanipildid
+      search: Otsi...
+      section_course_title: Kursus
+      set_current_action: Määra
+      shipping: Kohaletoimetamine
+      size: Suurus
+      status: Staatus
+      subnav_products: Tooted
+      tab_basic: Tagasi
+      tab_billing: Arveldamine
+      tab_course: Kursus
+      tab_delivery: Kohaletoimetamine
+      tab_digital: Digitaalne
+      tags: Sildid
+      title: Tooted
+      type: Liik
+      type_course_title: Kursus
+      version: Versioon
+      visibility: Nähtavus
+    refund_requests:
+      cancel: Loobu
+      decide: Ülevaade
+      deny: Keela
+      filter_approved: 'Heaks kiidetud'
+      product: Toode
+      status_denied: Keelatud
+      status_pending: Ootel
+    reports:
+      reason_other: Muu
+      status_all: Kõik
+      status_pending: Ootel
+    seller_reviews:
+      col_body: Kommentaar
+      col_rating: Hinnang
+      delete: Kustuta
+      tab_approved: Heakskiidetud
+    sellers:
+      col_products: Tooted
+      col_status: Staatus
+      col_store: Pood
+      commission_global: Üldine
+      connected_yes: Ühendatud
+      saved: Salvestatud.
+      status_active: Aktiivne
+      status_pending: Ootel
+      title: Müüjad
+      verified_no: Kinnita
+      verified_yes: Kinnitatud
+    settings:
+      course_enabled: Kursused
+      currency_symbol: Sümbol
+      features_card_title: Funktsioonid
+      github_connected_as: Ühendatud
+      github_webhook_secret_label: Saladus
+      group_features: Funktsioonid
+      nav_important: oluline
+      nav_item_books: Raamatud
+      nav_item_cart: Ostukorv
+      nav_item_orders: Tellimused
+      nav_item_packages: Paketid
+      nav_item_shop: Pood
+      nav_item_subscriptions: Tellimused
+      reviews: Ülevaated
+      signing_key_loading: Laadimine…
+      signing_key_reveal_copy: Kopeeri
+      stripe: Stripe
+      stripe_mode_test: Test
+      timezone: Ajavöönd
+    subscriptions:
+      change: Muuda
+      cycle: Tsükkel
+      manual_section_stripe: Stripe
+      manual_section_user: Klient
+      status: Staatus
+      status_cancelled: Tühistatud
+      status_unpaid: Maksmata
+    types:
+      course: Kursus
+      service: Teenus
   forum:
+    account:
+      go_courses: Kursused
+      orders_label: tellimused
+      packages_label: paketid
+      products_label: tooted
+      refunds_title: 'Raha tagastamised'
+      subs_hint_cancelled: tühistatud
     analytics:
       customers: Kliendid
       export_csv: 'Ekspordi CSV'
@@ -13,6 +310,124 @@ ramon-marketplace:
       free: Tasuta
       search: 'Otsi raamatuid'
       title: Raamatud
+    bump:
+      add: Lisa
+    bundle:
+      items: tooted
+      'off': VÄLJAS
+      service: Teenus
+    cart:
+      confirm_clear_action: Tühjenda
+      free: Tasuta
+      item_many: kirjet
+      subtotal: Vahesumma
+      title: Ostukorv
+    checkout:
+      activation_manual_close: Sulge
+      contact: Kontakt
+      cycle_monthly: Igakuine
+      cycle_one_time: Ühekordne
+      field:
+        address1: Aadress
+        city: Linn
+        country: Riik
+        email: E-post
+        phone: Telefon
+        postcode: Postiindeks
+      notes: Märkmed
+      service_chip: Teenus
+    collections:
+      free_price: Tasuta
+      title: Kogud
+      view: Vaata
+    coupon:
+      apply: Rakenda
+    course_store:
+      continue: Jätka
+      filter_free: Tasuta
+      filter_paid: Makstud
+      per_month_short: k
+      per_year_short: a
+      stat_courses: kursused
+      title: Kursused
+    courses:
+      retry: 'Proovi uuesti'
+      stat_done: lõpetatud
+      stat_total: kursused
+    discover:
+      book_chip: Raamat
+      copied: Kopeeritud
+      cycle_monthly: Igakuine
+      cycle_yearly: Iga-aastane
+      discover: Avasta
+      extensions: Lisaprogrammid
+      free: Tasuta
+      languages: Keeled
+      loading: Laadimine...
+      monthly: Iga-kuine
+      more: veel
+      package_label: Pakk
+      per_month_short: k
+      per_year: a
+      service: Teenus
+      sort_newest: Uusimad
+      subscription: Tellimus
+      subscription_desc: Tellimus
+      tab_changelog: 'Muudatuste nimekiri'
+      tab_overview: Ülevaade
+      tab_readme: 'LOE MIND'
+      tab_reviews: Ülevaated
+      themes: Teemad
+    downloads:
+      downloads: allalaadimist
+    embed:
+      free: Tasuta
+      modal:
+        billing: Arveldamine
+        close: Sulge
+        details: Üksikasjad
+        type: Liik
+      per_month: /kuu
+      per_year: /aastas
+      types:
+        digital: Digitaalne
+    gift:
+      apply: Rakenda
+    gift_cards:
+      field_amount: Summa
+      field_message: Sõnum
+    invite:
+      comp_badge: Kink
+    messages:
+      title: Sõnumid
+    my_orders:
+      date: Kuupäev
+      filter_all: Kõik
+      filter_cancelled: Tühistatud
+      filter_pending: Ootel
+      items_short: kirjet
+      orders_count: tellimusi
+      payment: Makse
+      reference: Viide
+      status_failed: Ebaõnnestus
+      status_paid: Makstud
+      status_pending: Ootel
+    my_products:
+      field_book_authors: Autorid
+      field_book_format: Vorming
+      field_category: Kategooria
+      field_description: Kirjeldus
+      field_price: Hind
+      field_stock: Laoseis
+      free: Tasuta
+      inactive: Mitteaktiivne
+      loading: Laadimine…
+      save: Salvesta
+      screenshots_title: Ekraanipildid
+      tab_media: Meedia
+      type_digital: Digitaalne
+      type_physical: Füüsiline
+      type_service: Teenus
     nav:
       books_store: Raamatud
       cart: Ostukorv
@@ -33,14 +448,48 @@ ramon-marketplace:
       my_wishlist: 'Soovide nimekiri'
       plans: Paketid
       shop: Pood
+    order:
+      activation_admin_note_label: Märkus
+      download: 'Laadi alla'
+    packages:
+      billing_monthly: Igakuine
+      copy: Kopeeri
+      token_name: Nimi
+      tokens_active: aktiivne
     plans:
       already_have: 'Sul juba on see pakett.'
+      buy: Osta
       eyebrow: Paketid
       one_time: 'ühekordne makse'
       per_month: /kuus
       per_year: /aastas
+    product:
+      close: Sulge
+      info: Informatsioon
+      prev: Eelmine
+      preview: Eelvaade
+      reactivate_action: 'Aktiveeri uuesti'
+      requirements: Nõuded
+      reviews_title: Ülevaated
+      screenshots: Ekraanipildid
+      tab_overview: Ülevaade
+      tab_readme: 'LOE MIND'
+      tab_reviews: Ülevaated
+      version: Versioon
+      version_updated_at: Uuendatud
+    refund_request:
+      section_title: 'Tagasta raha'
+      status_cancelled: Tühistatud
+      status_denied: Keelatud
+      target_item: 'Kirje:'
+      total_count: päringud
+    report:
+      reason_label: Põhjus
+      reason_other: Muu
     seller_coupons:
       back_to_store: 'Tagasi poodi'
+      cancel: Loobu
+      delete: Kustuta
       field_active: Aktiivne
       field_code: Kood
       field_type: Liik
@@ -48,6 +497,28 @@ ramon-marketplace:
       new: 'Uus kupong'
       title: 'Minu kupongid'
       type_percent: Protsent
+    seller_profile:
+      delete_review: Kustuta
+      free: Tasuta
+      products_title: Tooted
+      stat_products: Tooted
+      stat_rating: Hinnang
+      stat_sales: Müügid
+      tab: Müüja
+    shop:
+      all: Kõik
+      free: Tasuta
+      license_extended: Laiendatud
+      per_month_short: k
+      per_year_short: a
+      pool: Piletid
+      private_label: Privaatne
+      service: Teenus
+      sort:
+        name: Nimi
+        newest: Uusimad
+      stat_products: tooted
+      title: Pood
     store:
       create: 'Ava pood'
       edit_title: 'Müüja üksikasjad'
@@ -66,6 +537,19 @@ ramon-marketplace:
       stripe_refreshed: 'Staatus on uuendatud.'
       stripe_title: Väljamaksed
       title: 'Minu müügid'
+    subscriptions:
+      active_count: aktiivne
+      cancel_action: Loobu
+      filter_active: Aktiivne
+      filter_cancelled: Tühistatud
+      per_month: k
+      per_year: a
+      reactivate_action: 'Aktiveeri uuesti'
+      status_active: Aktiivne
+      status_canceled: Tühistatud
+      status_cancelled: Tühistatud
+      status_incomplete: Lõpetamata
+      status_unpaid: Maksmata
     user_reviews:
       cancel: Loobu
       delete: Kustuta
@@ -81,3 +565,7 @@ ramon-marketplace:
       remove: 'Eemalda soovide nimekirjast'
       retry: 'Proovi uuesti'
       title: 'Minu soovid enimekiri'
+      view: Vaata
+  lib:
+    errors:
+      expired: Aegunud.

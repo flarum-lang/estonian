@@ -3,6 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-curio:
+  admin:
+    settings:
+      ebay_help: 'Vöötkoodide puhul, mida UPCitemdb ja Open Icecat ei tunne, võimaldab tasuta eBay arendajakonto Curio''l küsida eBayst, kus on kirjas peaaegu iga karbitoode. Logi sisse (või liitu programmiga eBay Developers Program), ava Application Keys ja loo Production-võtmekomplekt (nimi pole oluline). Võtmekomplekti kõrval ava Notifications ning jaotises Marketplace Account Deletion lülita sisse erand „Not persisting eBay data“: Curio säilitab ainult loetud tootenime ja vöötkoodi, mitte kunagi kuulutusi, müüjaid ega ostjaid. Kopeeri App ID ja Cert ID siia. eBaylt küsitakse viimasena, kõige rohkem 1000 korda päevas; selle fotosid ei kasutata.'
   forum:
     progress:
       in_progress: Töös

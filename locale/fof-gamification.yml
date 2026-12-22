@@ -23,6 +23,7 @@ fof-gamification:
           maxPoints: 'Punkte maksimaalselt (kaasa arvatud)'
           minPoints: 'Punkte minimaalselt (kaasa arvatud)'
         delete: 'Kustuta reegel'
+        help: "Valitud grupid lisatakse või eemaldatakse vajaduse korral automaatselt, kui kasutaja punktide arv muutub. Kui tegid seadistuses muudatusi, käivita olemasolevate kasutajate uuendamiseks käsk <code>php flarum fof:gamification:assign-groups</code>. Kui soovid reegli kustutada ja kõik kasutajad grupist eemaldada, määra nii miinimum- kui ka maksimumväärtuseks tühi string, salvesta seaded ja käivita käsureakäsk. Lõpuks võid reegli seadetest täielikult kustutada.\n"
         title: 'Automaatselt määratud grupid'
       rankings:
         blocked:
@@ -99,3 +100,7 @@ fof-gamification:
       label_none: 'Hääletajaid pole veel'
       none: 'Hääletajaid pole veel'
     votes: Hääli
+lib:
+  gambits:
+    hot:
+      key: kuum

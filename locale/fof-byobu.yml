@@ -10,6 +10,7 @@ core:
         byobuPrivateDiscussionAdded: 'Lisatakse privaatsesse vestlusesse'
         byobuPrivateDiscussionCreated: 'Uued privaatsed vestlused, millesse sa kuulud'
         byobuPrivateDiscussionReplied: 'Uued postitused privaatses vestluses, milles sa oled'
+        byobuRecipientRemoved: 'Saajad lahkuvad privaatvestlustest, milles osaled'
 fof-byobu:
   admin:
     permission:
@@ -37,6 +38,12 @@ fof-byobu:
         help: 'Need seaded määravad foorumis kasutatavad byobu ikoonid.'
       post-event-icon: 'Byobu postituste sündmused'
   email:
+    body:
+      made_public: "{actor_display_name} eemaldas kõik saajad ja muutis vestluse avalikuks: {discussion_title}.\n\nVaata seda siit:\n{discussion_url}\n\nLingi avamiseks pead võib-olla esmalt sisse logima.\n"
+      private_discussion_added: "{actor_display_name} lisas sind olemasolevasse privaatsesse vestlusesse: {discussion_title}.\n\nVaata seda siit:\n{discussion_url}\n\nLingi avamiseks pead võib-olla esmalt sisse logima.\n"
+      private_discussion_created: "{actor_display_name} alustas uut privaatset vestlust, kus oled üks saajatest: {discussion_title}.\n\nVaata seda siit:\n{discussion_url}\n\nLingi avamiseks pead võib-olla esmalt sisse logima.\n"
+      private_discussion_replied: "{actor_display_name} postitas privaatses vestluses, kus oled üks saajatest: {discussion_title}.\n\nVaata seda siit:\n{post_url}\n\nLingi avamiseks pead võib-olla esmalt sisse logima.\n"
+      recipient_removed: "{actor_display_name} lahkus privaatsest vestlusest: {discussion_title}. Ta ei näe enam selle sisu.\n\nVaata seda siit:\n{discussion_url}\n\nLingi avamiseks pead võib-olla esmalt sisse logima.\n"
     subject:
       private_discussion_added: '[Privatne vestlus] {display_name} lisas sind privaatsesse vestlusesse'
       private_discussion_created: '[Privaatne vestlus] {display_name} alustas sinuga privaatset vestlust'
@@ -60,6 +67,7 @@ fof-byobu:
     confirm:
       make_public: 'Oled sa kindel, et soovid eemaldada saatjad ja teha see vestlus nähtavaks kõigile, kes näevad selle sildiga vestlusi?'
     hero:
+      moved_to_messages: 'Privaatsed vestlused on nüüd ainult lugemiseks. Jätka vestlusi lehel <a>Sõnumid</a>.'
       title: '=> fof-byobu.forum.nav.nav_item'
     input:
       search_recipients: 'Osaleja valimiseks trüki esimesed {count, plural, one {märk} other {# märki}}...'
@@ -108,6 +116,7 @@ fof-byobu:
     gambits:
       allows-pd:
         hint: jah
+        key: allows-pd
       byobu:
         hint: 'saaja kasutajanimi'
         key: byobu

@@ -6,6 +6,9 @@ ianm-syndication:
   admin:
     settings:
       entries-count: 'Kui palju sissekandeid uudisvoo kohta?'
+      entry-images:
+        help: 'Lisab iga postituse esimese pildi voogu eraldi väljana (Media RSS-is ja Atomi manuse lingina) vooglugejate ning Zapieri või IFTTT-i sarnaste tööriistade jaoks, kes kuvavad või avaldavad pildi koos iga kirjega.'
+        label: 'Kirje pildid'
       forum-icons:
         help: 'Näitab uudisvoogude ikoone kõigi vestluste, siltide ja vestlustel lehel.'
         label: 'Näita foorumis Atom/RSS linke'
