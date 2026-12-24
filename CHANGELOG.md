@@ -102,7 +102,7 @@ CHANGELOG
 * [`fof/open-collective`](https://github.com/FriendsOfFlarum/open-collective) (3 added, 22% complete)
 * [`fof/prevent-necrobumping`](https://github.com/FriendsOfFlarum/prevent-necrobumping) (14 added, 100% complete)
 * [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (1 added, 24% complete)
-* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (3 added, 1 changed, 100% complete)
+* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (3 added, 1 changed, 97% complete)
 * [`fof/upgrade-advisor`](https://github.com/FriendsOfFlarum/upgrade-advisor) (30 added, 76% complete)
 * [`gitzaai/cnsearch`](https://github.com/gitzaai/cnsearch) (26 added, 100% complete)
 * [`glowingblue/date-filters`](https://github.com/glowingblue/flarum-ext-date-filters) (1 added, 100% complete)
