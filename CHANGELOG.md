@@ -7,7 +7,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`kbexit/link-gate`](https://linkrobins.com/Karl/flarum-link-gate.git) (16% complete)
+* [`kbexit/link-gate`](https://linkrobins.com/KBExit/flarum-link-gate.git) (16% complete)
 
 
 All changes: [1.0.3...1.0.4](https://github.com/flarum-lang/estonian/compare/1.0.3...1.0.4).
