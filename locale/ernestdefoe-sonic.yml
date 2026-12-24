@@ -4,6 +4,15 @@
 
 ernestdefoe-sonic:
   admin:
+    error:
+      not_configured: 'Sisesta host ja kõigepealt salvesta.'
     host_label: Host
     password_label: Parool
     port_label: Port
+    rebuild_button: 'Ehita indeks uuesti'
+    rebuild_queued: 'Uuesti ehitamine käivitatud.'
+    status_button: 'Kontrolli ühendust'
+    status_label: Ühendus
+    use_for_discussions: 'Vestluse otsimine'
+    use_for_posts: 'Postituse otsimine'
+    use_for_users: 'Kasutaja otsimine'

@@ -3,11 +3,99 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 forumaker-friendship:
+  admin:
+    permissions:
+      add_friends: 'Sõprade lisamine'
+      manage: 'Sõpruste haldamine'
+      moderate: 'Sõpruste modereerimine'
+      view_others: 'Teise kasutaja sõprade vaatamine'
+    sections:
+      history: Ajalugu
+    settings:
+      badge_bg_color: 'Taustavärv postitustes'
+      badge_color: 'Värv ja ikoon profiilis'
+      badges_intro: 'Kui see on sisse lülitatud, siis kasutajad saavad omaenda eelistusi ise seadetes muuta'
+      event_retention_days: 'Säilita ajalugu (päeva)'
+      show_badge_on_post: 'Näita sõprade arvu postitustes avatari kõrval'
+      show_badge_on_post_help: 'Näita sõprade arvu postituse päises avatari kõrval'
+      show_badge_on_usercard: 'Näita sõprade arvu profiilis avatari kõrval'
   forum:
+    add_modal:
+      cancel_btn: Loobu
+      confirm_btn: 'Lisa sõber'
+      success: 'Sõbrataotlus on saadetud'
+      text: 'Kas saata kasutajale {username} sõbrataotlus?'
+      title: 'Lisa sõber'
+    cancel_request_modal:
+      title: 'Tühista sõbrataotlus'
+    dropdown:
+      add_friend_btn: 'Lisa sõber'
+      cancel_request_btn: 'Tühista sõbrataotlus'
+      remove_friend_btn: 'Eemalda sõber'
+    history:
+      accepted_other: '{username} võttis sinu taotluse vastu'
+      accepted_self: 'Võtsid vastu kasutaja {username} sõbra taotluse'
+      cancelled_other: '{username} tühistas selle taotluse'
+      cancelled_self: 'Muutsid oma meelt kasutaja {username} suhtes'
+      declined_other: '{username} lükkas sinu taotluse tagasi'
+      declined_self: 'Lükkasid kasutaja {username} taotluse tagasi'
+      removed_other: '{username} eemaldas sind sõprade hulgast'
+      removed_self: 'Eemaldasid kasutaja {username} oma sõprade hulgast'
+      requested_other: '{username} saatis sulle sõbrataotluse'
+      requested_self: 'Saatsid kasutajale {username} sõbrataotluse'
+    history_modal:
+      empty: 'Ajalugu pole veel'
+      load_more: 'Laadi rohkem'
+      title: Ajalugu
+    notifications:
+      accepted_text: '{name} võttis sinu sõbrataotluse vastu'
+      declined_text: '{name} lükkas sinu sõbrataotluse tagasi'
+      removed_text: '{name} eemaldas sind sõprade hulgast'
+      requested_text: '{name} soovib sind sõprade hulka lisada'
+    pending_modal:
+      accept_btn: 'Lisa sõber'
+      decline_btn: 'Lükka tagasi'
+      text: 'Kasutaja juba saatis sulle sõbrataotluse'
+    remove_modal:
+      cancel_btn: 'Ära eemalda'
+      confirm_btn: Eemalda
+      success: 'Te pole enam sõbrad'
+      text: 'Kas eemaldada kasutaja {username} sõprade hulgast?'
+      title: 'Eemalda sõber'
+    requests_modal:
+      accept_btn: 'Võta vastu'
+      accept_success: 'Olete nüüd sõbrad'
+      cancel_btn: Loobu
+      cancel_success: 'Sõbrataotlus tühistati'
+      decline_btn: 'Lükka tagasi'
+      history_btn: Ajalugu
+      incoming_tab: 'Sissetulevad — {count}'
+      no_incoming: 'Sissetulevait sõbrataotlusi pole'
+      no_outgoing: 'Saadetud sõbrataotlusi pole'
+      outgoing_tab: 'Väljaminevad — {count}'
+      search_placeholder: 'Otsi nime järgi'
+      title: Sõbrataotlused
+    settings:
+      notify_declined_label: 'Keegi lükkab minu sõbrataotluse tagasi'
+      notify_removed_label: 'Keegi eemaldab mind sõprade hulgast'
+      notify_request_accepted_label: 'Keegi võtab minu sõbrataotluse vastu'
+      notify_requested_label: 'Keegi saadab mulle sõbrataotluse'
+      section_label: Sõbrad
+      show_in_posts: 'Näita sõprade arvu postituses avatari kõrval'
+      show_on_usercard: 'Näita sõprade arvu profiilis avatari kõrval'
     user:
+      friends_count: '{count, plural, one {# sõber} other {# sõpra}}'
+      friends_hidden: 'Sõbrad on peidetud'
+      friends_since: 'Sõbrad alates {date}'
+      friends_tab: Sõbrad
+      load_more: 'Laadi rohkem'
+      no_friends: 'Sõpru pole veel'
       requests_btn: Päringud
+      requests_btn_count: '{count, plural, one {# sõbrataotlus} other {# sõbrataotlust}}'
   lib:
     errors:
+      already_friends: 'Sa juba oled selle kasutajaga sõber'
       not_friends: 'Sa pole selle kasutajaga sõber'
       request_not_found: 'Sõbrapäringut ei leitud'
+      self_request: 'Sa ei saa iseendale sõbrataotlust saata'
       user_not_found: 'Kasutajat ei leitud'

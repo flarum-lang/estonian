@@ -6,7 +6,16 @@ captchala-flarum:
   admin:
     settings:
       app_key_label: 'Rakenduse võti'
+      app_secret_label: 'Rakenduse saladus'
       forgot: '=> core.forum.forgot_password.title'
+      lang_label: Keel
       product_label: 'Vidina režiim'
+      product_options:
+        float: 'Hõljuv vidin'
       signin: '=> core.forum.log_in.title'
       signup: '=> core.forum.sign_up.title'
+    test:
+      button: 'Testi ühendust'
+      failure: 'Ühendus ebaõnnestus: {reason}'
+      success: 'Ühendus on OK.'
+      title: 'Testi ühendust'

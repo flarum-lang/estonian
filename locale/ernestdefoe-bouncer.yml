@@ -4,7 +4,35 @@
 
 ernestdefoe-bouncer:
   admin:
+    crawlers:
+      allowed: Lubatud
+      blocked: Blokeeritud
+      kinds:
+        seo: 'SEO tööriistad'
+      robots_heading: 'robots.txt ja ai.txt'
+      robots_only: 'ainult robots.txt'
+    log:
+      filter_all: Kõik
+    overview:
+      actions:
+        allowed: Lubatud
+        blocked: Blokeeritud
+        failed: 'Vastused ebaõnnestusid'
+      mode_label: Režiim
+      mode_monitor: 'Ainult jälgi'
+      mode_on: Sees
+      networks_heading: 'Andmekeskuse võrgud'
+      refresh_button: 'Värskenda kohe'
+      refresh_done: 'Võrkude nimekirja värskendati.'
+      week_heading: 'Viimased 7 päeva'
+    rules:
+      action_block: Blokeeri
+      action_off: Väljas
     tabs:
+      lists: Nimekirjad
+      log: Logi
+      map: Kaart
       overview: Ülevaade
+      rules: Reeglid
   challenge:
     heading: 'Üks hetke…'

@@ -9,3 +9,18 @@ datlechin-ai-summarize:
       view_label: 'Vaata AI kokkuvõtteid'
     settings:
       auto_per_hour_label: 'Automaatsed kokkuvõtted tunnis'
+      instructions_label: Lisajuhendid
+      min_posts_label: 'Kokkuvõtteks vajalike postituste arv'
+  forum:
+    discussion_controls:
+      remove_button: 'Eemalda kokkuvõte'
+      summarize_button: 'Tee kokkuvõte'
+      update_button: 'Uuenda kokkuvõtet'
+    summary:
+      collapse_button: 'Peida kokkuvõte'
+      expand_button: 'Näita kokkuvõtet'
+      generate_button: 'Tee sellest vestlusest kokkuvõte'
+      generating_text: 'Kokkuvõtte kirjutamine…'
+      heading: 'AI kokkuvõte'
+      remove_confirmation: 'Kas eemaldada see sissekanne? Igaüks, kellel on luba, saavad uue kirjutada.'
+      update_button: Uuenda

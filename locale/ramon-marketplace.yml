@@ -264,6 +264,7 @@ ramon-marketplace:
       claimed: 'Kohale toimetatud'
       clear: Tühjenda
       col_filename: Fail
+      col_order: Järjekord
       col_product: Toode
       col_progress: Edenemine
       col_status: Staatus
@@ -318,6 +319,7 @@ ramon-marketplace:
       shipping: Kohaletoimetamine
       size: Suurus
       status: Staatus
+      stock: Laoseis
       subnav_categories: Kategooriad
       subnav_products: Tooted
       tab_basic: Tagasi
@@ -412,6 +414,7 @@ ramon-marketplace:
       manual_section_period: Periood
       manual_section_stripe: Stripe
       manual_section_user: Klient
+      reactivate: 'Aktiveeri uuesti'
       status: Staatus
       status_active: Aktiivne
       status_cancelled: Tühistatud
@@ -420,10 +423,12 @@ ramon-marketplace:
       user: Klient
     types:
       course: Kursus
+      digital: Digitaalne
       service: Teenus
   forum:
     account:
       courses_label: kursused
+      go_cart: Ostukorv
       go_courses: Kursused
       orders_label: tellimused
       packages_label: paketid
@@ -460,6 +465,7 @@ ramon-marketplace:
       contact: Kontakt
       cycle_monthly: Igakuine
       cycle_one_time: Ühekordne
+      cycle_yearly: Iga-aastane
       field:
         address1: Aadress
         city: Linn
@@ -616,6 +622,7 @@ ramon-marketplace:
       tokens_active: aktiivne
     plans:
       already_have: 'Sul juba on see pakett.'
+      billing_annual: Iga-aastane
       buy: Osta
       eyebrow: Paketid
       one_time: 'ühekordne makse'
@@ -718,6 +725,7 @@ ramon-marketplace:
       filter_active: Aktiivne
       filter_cancelled: Tühistatud
       per_month: k
+      per_month_chip: Igakuine
       per_year: a
       reactivate_action: 'Aktiveeri uuesti'
       status_active: Aktiivne
@@ -725,6 +733,7 @@ ramon-marketplace:
       status_cancelled: Tühistatud
       status_incomplete: Lõpetamata
       status_incomplete_expired: Aegunud
+      status_paused: Peatatud
       status_unpaid: Maksmata
     success:
       reference: Viide
