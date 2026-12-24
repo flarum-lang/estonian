@@ -14,6 +14,7 @@ ramon-marketplace:
       create: Loobu
       field_active: Aktiivne
       field_authors: Autorid
+      field_format: Vorming
       field_isbn: ISBN
       field_language: Keel
       field_title: Pealkiri
@@ -32,6 +33,7 @@ ramon-marketplace:
       preview_savings: Salvestamine
       remove: Eemalda
       savings: Salvestamine
+      section_display: Näita
       section_identity: Identiteet
       section_optional: (valikuline)
       section_pricing: Hinnad
@@ -100,6 +102,7 @@ ramon-marketplace:
       stats:
         customers: KLiendid
         pending: Ootel
+        products: Tooted
       title: Ülevaade
     files:
       back: Tagasi
@@ -131,6 +134,7 @@ ramon-marketplace:
       col_note: Märkus
       col_url: URL
       col_uses: Kasutajad
+      mode_comp: Kingitus
       mode_normal: Tavaline
       status_available: Aktiivne
       status_expired: Aegunud
@@ -150,7 +154,9 @@ ramon-marketplace:
       manual: käsitsi
       never: 'mitte kunagi'
       result: Tulemus
+      source: Allikas
       st_active: Aktiivne
+      st_cancelled: Tühistatud
       st_paid: Makstud
       st_unpaid: Maksmata
       status: Staatus
@@ -160,6 +166,7 @@ ramon-marketplace:
       versions: Versioonid
     manual_activations:
       action_activate: Aktiveeri
+      action_view: Vaata
       age_now: nüüd
       col_customer: Klient
       col_reference: Viide
@@ -188,6 +195,7 @@ ramon-marketplace:
       payouts: Väljamaksed
       product_reports: Aruanded
       products: Tooted
+      seller_reviews: Ülevaated
       settings: Seaded
       subscriptions: Tellimused
     orders:
@@ -217,6 +225,7 @@ ramon-marketplace:
       billing_yearly: Iga-aastane
       copy: Kopeeri
       cycle: Mudel
+      inactive: Mitteaktiivne
       one_time_buyers: Ostjad
       package: Pakk
       price: Hind
@@ -280,6 +289,7 @@ ramon-marketplace:
       changelog: 'Muudatuste nimekiri'
       claimed: 'Kohale toimetatud'
       confirm_delete_action: Kustuta
+      course_link_none: Pole
       current: praegune
       delete: Kustuta
       description: Kirjeldus
@@ -296,6 +306,7 @@ ramon-marketplace:
       per_year: /a
       pool_available: saadaval
       pool_total: kokku
+      price: Hind
       private_badge: Privaatne
       remove_file_action: Eemalda
       remove_screenshot_action: Eemalda
@@ -366,6 +377,7 @@ ramon-marketplace:
       course_enabled: Kursused
       currency_symbol: Sümbol
       features_card_title: Funktsioonid
+      github_advanced: Lisavalikud
       github_connected_as: Ühendatud
       github_connecting: Ühendamine…
       github_webhook_secret_label: Saladus
@@ -384,8 +396,10 @@ ramon-marketplace:
       signing_key_loading: Laadimine…
       signing_key_reveal_copied: Kopeeritud!
       signing_key_reveal_copy: Kopeeri
+      store: Pood
       stripe: Stripe
       stripe_mode: Režiim
+      stripe_mode_live: Reaalajas
       stripe_mode_test: Test
       timezone: Ajavöönd
       title: Seaded
@@ -395,6 +409,7 @@ ramon-marketplace:
       change: Muuda
       cycle: Tsükkel
       manual_field_status: Staatus
+      manual_section_period: Periood
       manual_section_stripe: Stripe
       manual_section_user: Klient
       status: Staatus
@@ -551,6 +566,7 @@ ramon-marketplace:
       view: Vaata
     my_products:
       add_screenshot: Lisa
+      cancel: Tühista
       field_book_authors: Autorid
       field_book_format: Vorming
       field_book_language: Keel
@@ -563,6 +579,7 @@ ramon-marketplace:
       loading: Laadimine…
       save: Salvesta
       screenshots_title: Ekraanipildid
+      tab_delivery: Tarne
       tab_media: Meedia
       type_book: Raamat
       type_digital: Digitaalne
@@ -590,6 +607,7 @@ ramon-marketplace:
       shop: Pood
     order:
       activation_admin_note_label: Märkus
+      back: Tagasi
       download: 'Laadi alla'
     packages:
       billing_monthly: Igakuine
@@ -607,6 +625,7 @@ ramon-marketplace:
       close: Sulge
       features: Funktsioonid
       info: Informatsioon
+      loading: Laadimine...
       next: Järgmine
       prev: Eelmine
       preview: Eelvaade
@@ -653,6 +672,7 @@ ramon-marketplace:
       reviews_title: Ülevaated
       stat_products: Tooted
       stat_rating: Hinnang
+      stat_reviews: Ülevaated
       stat_sales: Müügid
       tab: Müüja
     shop:
