@@ -46,7 +46,7 @@ CHANGELOG
 * [`kbexit/warble`](https://linkrobins.com/KBExit/flarum-warble.git) (10% complete)
 * [`kbexit/wiki`](https://linkrobins.com/KBExit/flarum-wiki.git) (53% complete)
 * [`nuovacaptur/flarum-themoneytizer`](https://github.com/Dom-9494/flarum-themoneytizer) (17% complete)
-* [`ramon/marketplace`](https://github.com/ram0ng1/marketplace) (22% complete)
+* [`ramon/marketplace`](https://github.com/ram0ng1/marketplace) (23% complete)
 
 
 **Updated translations for extensions**:
