@@ -3,9 +3,276 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-dossier:
+  admin:
+    catalogue:
+      add_category: 'Lisa kategooria'
+      add_skill: 'Lisa oskus'
+      category_name: 'Kategooria nimi'
+      delete_category: 'Kustuta kategooria'
+      delete_skill: 'Eemalda {name}'
+      heading: 'Oskuste kataloog'
+      move_down: 'Liiguta alla'
+      move_up: 'Liiguta üles'
+      new_category: 'Uus kategooria'
+      new_skill: 'Uus oskus'
+      no_category: 'Kategooriat pole'
+    fields:
+      delete: 'Kustuta {name}'
+      delete_confirm: 'Kas kustutada väli {name}?'
+      edit: 'Muuda {name}'
+      empty_title: 'Profiili väljasid pole veel'
+      levels:
+        everyone: Kõik
+        members: Liikmed
+        owner: 'Ainult liige'
+        staff: Personal
+      modal:
+        domains: 'Lubatud saidid'
+        earliest: 'Varaseim kuupäev'
+        edit_by_options:
+          owner: Liige
+        edit_title: 'Muuda {name}'
+        groups: 'Ainult need grupid'
+        help: Abitekst
+        icon: Ikoon
+        key: Võti
+        latest: 'Hiliseim kuupäev'
+        max_picks: 'Enim valikuid'
+        min_picks: 'Vähim valikuid'
+        month: Täpsus
+        name: Nimi
+        narrow: 'Liikme valik'
+        new_title: 'Uus profiili väli'
+        option_add: 'Lisa valik'
+        option_label: 'Valik {number}'
+        option_remove: 'Eemalda valik'
+        option_up: 'Liiguta üles'
+        options: Valikud
+        placeholder: Kohahoidja
+        required: Nõutud
+        required_options:
+          none: 'Pole nõutud'
+          nudge: 'Tuleta liikmele meelde'
+        save: 'Salvesta väli'
+        searchable: 'Liikmete leidmine'
+        try_it: 'Proovi seda'
+        type: Liik
+        unit: Ühik
+        visibility: 'Kes seda näevad'
+      move_down: 'Liiguta {name} alla'
+      move_up: 'Liiguta {name} üles'
+      new: 'Uus väli'
+      types:
+        checkbox: Märkeruut
+        date: Kuupäev
+        dropdown: Rippvalik
+        multi: 'Mitu valikut'
+        number: Arv
+        text: Tekst
+        textarea: 'Pikk tekst'
+        url: Link
+    layout:
+      add_card: 'Lisa väli kaardile'
+      add_section: 'Lisa sektsioon'
+      count: '{count} / {max}'
+      heading: 'Profiili paigutus'
+      hidden: Peidetud
+      hide: 'Peida {name}'
+      kind_field: 'Üks väli'
+      modules:
+        languages: Keeled
+        links: Lingid
+        projects: Projektid
+        skills: Oskused
+        timeline: 'Kogemus ja haridus'
+      move_down: 'Liiguta {name} alla'
+      move_up: 'Liiguta {name} üles'
+      new_section: 'Sektsioon {number}'
+      remove: 'Eemalda {name}'
+      save: 'Salvesta paigutus'
+      saved: 'Paigutus on salvestatud.'
+      section_title: 'Sektsiooni nimi'
+      show: 'Näita {name}'
+      to_main: 'Peamisesse veergu'
+      to_sidebar: Külgribale
+      zone_card: 'Kasutaja kaart'
+      zone_empty: 'Siin pole veel midagi.'
+      zone_main: 'Peamine veerg'
+      zone_sidebar: Külgriba
+    open_to:
+      label: Nimi
+    pending:
+      actions: Tegevused
+      category: Kategooria
+      delete: Eemalda
+      none: 'Ükski oskus ei oota.'
+      promote: 'Lisa kataloogi'
+      skill: Oskus
+    save: Salveta
+    saved: Salvestatud
   api:
     end_before_start: 'Lõpp on enne algust.'
     invalid: 'See pole kehtiv.'
+    invalid_date: 'Sisesta korrektne kuupäev.'
     invalid_kind: 'Vali liik.'
     invalid_level: 'Vali tase.'
+    invalid_option: 'Vali nimekirjast.'
+    invalid_section: 'Seda sektsiooni pole olemas.'
+    invalid_visibility: 'Vali, kes saavad seda näha.'
+    key_taken: 'Teine väli juba kasutab seda võtit.'
+    not_a_number: 'Sisesta arv.'
+    options_required: 'Lisa vähemalt üks valik.'
+    pattern_unchecked: 'Vastuse kontrollimine ebaõnnestus. Proovi lühemat.'
     required: 'Täida see.'
+    required_field: 'Sisesta {name}.'
+    too_long: 'Hoia see lühemana kui {max} märki.'
+    unknown_field: 'Seda välja pole olemas.'
+    url_domain: 'Kasuta linki domeenile {domains}.'
+    whole_number: 'Sisesta täisarv.'
+  forum:
+    about:
+      bio: 'Minu kohta'
+      headline: Pealkiri
+      interests: Huvid
+      role: 'Praegune roll'
+      specializations: Erialad
+    builds:
+      finished: 'Lõpetatud {date}'
+      pinned: Kinnitatud
+      role: '{role} · Meeskond'
+      team: Meeskond
+    certificates:
+      from_course: 'Kursuse sertifikaat'
+      hide: Peida
+      show: Näita
+      verify: Kinnita
+    fields:
+      directory_at_least: '{number} või rohkem'
+      directory_clear: 'Tühjenda profiil filtrid'
+      directory_filter: 'Profiili väljad'
+      directory_yes: Jah
+      levels:
+        everyone: Kõik
+        members: Liikmed
+        owner: 'Ainult mina'
+        staff: 'Ainult personal'
+      modal_title: 'Sinu profiil'
+      none_picked: Määramata
+      nudge_button: 'Täida see'
+      nudge_text: 'Täida veel väljad: {fields}.'
+      nudge_title: 'Lõpeta oma profiil'
+      optional: (valikuline)
+      required: (nõutud)
+    languages:
+      levels:
+        a1: Algaja
+        a2: Elementaarne
+      native: Emakeel
+    links:
+      kinds:
+        custom: 'Muu link'
+        github: GitHub
+        gitlab: GitLab
+        linkedin: LinkedIn
+        mastodon: Mastodon
+        website: Veebisait
+        x: X
+    modals:
+      about:
+        title: Info
+      certificates:
+        add: 'Lisa sertifikaat'
+        edit: 'Muuda sertifikaati'
+        image: Pilt
+        issued: Väljastatud
+        issuer: Väljastas
+        remove_image: 'Pilt on eemaldatud'
+        title_label: Pealkiri
+        url: Kinnituslink
+      languages:
+        add: 'Lisa keel'
+        edit: 'Muuda keelt'
+        level: Tase
+        name: Keel
+        name_placeholder: Inglise
+        percent: 'Protsent (valikuline)'
+      links:
+        add: 'Lisa link'
+        edit: 'Muuda linki'
+        kind: Liik
+        label: Nimi
+        url: Aadress
+        visibility: 'Kes seda näevad'
+      month: Kuu
+      save: Salvesta
+      skills:
+        add: 'Lisa oskus'
+        category: Kategooria
+        edit: 'Muuda oskust'
+        level: Tase
+        level_percent: 'Tase protsentides'
+        name: 'Oskuse nimi'
+        new_option: 'Pole nimekirjas? Lisa enda oma…'
+        pick: 'Vali oskus'
+        skill: Oskus
+        verified_option: '{name} (kinnitatud)'
+      timeline:
+        add: 'Lisa oma ajateljele'
+        degree: 'Kraad või kursus'
+        description: Kirjeldus
+        edit: 'Muuda ajatelje sissekannet'
+        end: Lõpp
+        kind: Liik
+        location: 'Linn ja riik'
+        location_placeholder: 'Berliin, Saksamaa'
+        ongoing: 'Töötan seal praegu'
+        ongoing_education: 'Õpin seal praegu'
+        organization: 'Ettevõte või organisatsioon'
+        school: 'Kool või ülikool'
+        start: Algus
+        title_label: 'Töö pealkiri'
+      year: Aasta
+    page:
+      add: Lisa
+      delete_confirm: 'Kas kustutada see sissekanne?'
+      delete_entry: Kustuta
+      done: Tehtud
+      edit_entry: Muuda
+      edit_section: Muuda
+      move_down: 'Liiguta alla'
+      move_section_down: 'Liiguta see sekstioon alla'
+      move_section_up: 'Liiguta see sektsioon üles'
+      move_up: 'Liiguta üles'
+      section_empty: 'Siin pole veel midagi.'
+    projects:
+      all: 'Kõik projektid'
+    sections:
+      about: Info
+      fields: Profiil
+      languages: Keeled
+      links: Lingid
+      projects: Projektid
+      skills: Oskused
+      timeline: 'Kogemus ja haridus'
+    series:
+      complete: Valmis
+    skills:
+      other: Muu
+      verified: Kinnitatud
+    timeline:
+      kinds:
+        education: Haridus
+        work: Töö
+      months: '{count, plural, one {# kuu} other {# kuud}}'
+      present: Praegu
+      years: '{count, plural, one {# aasta} other {# aastat}}'
+    visibility:
+      everyone: Kõik
+      label: 'Kes seda näevad'
+      members: Liikmed
+      private: 'Ainult mina'
+  lib:
+    open_to:
+      collaboration: Kaastöö
+      freelance: 'Vabakutseline töö'
+      mentoring: Mentorlus

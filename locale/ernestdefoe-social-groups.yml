@@ -4,8 +4,28 @@
 
 ernestdefoe-social-groups:
   forum:
+    create_modal:
+      banner_label: 'Bänneri pilt'
+      description_label: Kirjeldus
+      image_label: 'Grupi pilt'
+      membership_type_label: Liikmelisus
+      name_label: 'Grupi nimi'
+      name_required: 'Grupi nimi on nõutud.'
+      submit: 'Loo grupp'
+      title: 'Loo grupp'
     groups:
+      create_button: 'Loo grupp'
       empty_search: 'Ükski grupp ei vasta sinu otsingule.'
       empty_title: 'Gruppe pole veel'
+      join: Liitu
+      leave: Lahku
+      pending: Ootel…
+      private: Privaatne
+      public: Avalik
       search_placeholder: 'Otsi gruppe…'
       title: Grupid
+      view: Vaata
+    transfer:
+      change: Muuda
+      moderator: Moderaator
+      search_label: Liige

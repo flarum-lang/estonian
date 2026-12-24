@@ -12,7 +12,51 @@ ernestdefoe-bouncer:
       robots_heading: 'robots.txt ja ai.txt'
       robots_only: 'ainult robots.txt'
     log:
+      clear_button: 'Tühjenda logi'
+      clear_confirm: 'Kas kustutada iga logi sissekanne?'
+      columns:
+        action: Tegevus
+        address: Aadress
+        agent: Kasutajaagent
+        hits: Klikke
+        reason: Miks
+        when: 'Viimati nähtud'
+      empty: 'Siin pole midagi.'
       filter_all: Kõik
+      more: 'Laadi rohkem'
+      reasons:
+        allowed_ip: 'lubatud aadress'
+        turnstile: Turnstile
+        wrong: 'vale vastus'
+    map:
+      ai_tag: AI
+      days_1: Täna
+      days_30: '30 päeva'
+      days_7: '7 päeva'
+      download_failed: 'Viimane allalaadimine ebaõnnestus: {error}'
+      download_now: 'Laadi kohe alla'
+      empty_ranking: 'Midagi pole veel hinnata.'
+      fig:
+        countries: Riigid
+        requests: Päringud
+        visits: 'Tegelikud külastused'
+        visits_sub: '{count} sisse loginud'
+      lenses:
+        blocked: Blokeeritud
+        people: Inimesed
+        people_hint: 'Tegelikud külastused'
+      no_traffic: 'Liiklust pole'
+      parts:
+        other: 'Muud botid'
+        people: Inimesed
+        search: Otsingumootorid
+      period: Periood
+      routes: Teekonnad
+      views:
+        asia: Aasia
+        europe: Euroopa
+        world: Maailm
+      your_server: 'Sinu server'
     overview:
       actions:
         allowed: Lubatud

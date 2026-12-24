@@ -3,11 +3,218 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-corkboard:
+  admin:
+    settings:
+      hours_24: 'Päev enne'
+      hours_72: 'Kolm päeva enne'
+    visibility:
+      members: Liikmed
+      private: Privaatne
+      public: Avalik
+      team: Meeskond
+  email:
+    someone: Keegi
+  forum:
+    activity:
+      a_card: kaart
+      a_column: veerg
+      card_renamed: '{who} nimetas kaardi {card} ümber'
+      changed: '{who} muutis {card}'
+      no_date: 'kuupeäva pole'
+      older: Vanemad
+      someone: Keegi
+      this_card: 'see kaart'
+    add:
+      card_title: 'Kaardi pealkiri'
+      column: Veerg
+      submit: 'Lisa kaart'
+    board:
+      activity: Tegevus
+      columns: Veerud
+      due_late: 'Üle tähtaja'
+      due_none: 'Tähtaega pole'
+      due_week: 'See nädal'
+      filter_due: Tähtaeg
+      filter_hide_done: 'Peida tehtud'
+      filter_labels: Sildid
+      filter_mine: Minu
+      filter_priority: Tähtsus
+      filters: Filtrid
+      settings: Seaded
+      team: Meeskond
+      unpin: 'Eemalda kinnitamine'
+    cancel: Loobu
+    card:
+      activity: Tegevus
+      add: Lisa
+      add_item: 'Lisa kirje'
+      all_day: 'Kogu päev'
+      archive: Arhiveeri
+      archived: Arhiveeritud
+      assign: 'Määra keegi'
+      checklist: Kontrollnimekiri
+      checklist_count: '{done} / {total}'
+      clear_due: Tühjenda
+      clone: Klooni
+      column: Veerud
+      comments: 'Kommentaarid · {count}'
+      complete: 'Märgi valmis olevaks'
+      delete: Kustuta
+      delete_comment_confirm: 'Kas kustutada see kommentaar?'
+      description: Kirjeldus
+      discussion: Vestlus
+      due: Tähtaeg
+      due_date: Tähtaeg
+      due_time: Tähtaeg
+      edit: Muuda
+      edited: muudetud
+      find_person: 'Leia isik'
+      labels: Sildid
+      link_discussion: 'Lingi vestlus'
+      loading: Laadimine
+      move: Liiguta…
+      no_comments: 'Kommentaare pole veel.'
+      no_description: 'Kirjeldust pole.'
+      no_due: 'Tähtaega pole'
+      nobody: 'Kedagi pole veel.'
+      older_comments: 'Vanemad kommentaarid'
+      priority: Tähtsus
+      remove_item: 'Eemalda "{text}"'
+      rename: 'Nimeta ümber'
+      reopen: 'Ava uuesti'
+      restore: Taasta
+      role: kaart
+      send: Kommentaar
+      start_discussion: 'Alusta vestlust'
+      title: Pealkiri
+    color:
+      1971c2: Sinine
+      2b8a3e: Roheline
+      5a6575: Hall
+      6741d9: Lilla
+      a61e4d: Roosa
+      c2410c: Oraanž
+      c92a2a: Punane
+      f2c94c: Kollane
+    column:
+      add: Lisa
+      add_card: 'Lisa kaardile'
+      card_placeholder: 'Mis vajab tegemist?'
+      delete: 'Kustuta veerg'
+      edit_title: Veerg
+      empty: 'Kaarte pole veel.'
+      empty_filtered: 'Ükski kaart ei vasta filtrile.'
+      move_left: 'Liiguta vasakule'
+      move_right: 'Liiguta paremale'
+      name: Nimi
+    create:
+      name: Nimi
+    deleted_user: 'Kustutatud kasutaja'
+    hidden_group: 'Peidetud grupp'
+    label:
+      unnamed: 'Nime pole'
+    list:
+      from_template: 'Alusta malliga'
+      none_templates: 'Malle pole veel.'
+      pinned: Kinnitatud
+      tab_all: 'Kõik mida ma näen'
+      tab_archived: Arhiveeritud
+      tab_completed: Lõpetatud
+      tab_mine: Minu
+      tab_templates: Mallid
+    mine:
+      calendar: 'Sinu kalender'
+      calendar_renew: 'Uus link'
+      title: 'Minu kaardid'
+    move:
+      bottom: 'Veeru lõppu'
+      column: Veerg
+      title: 'Liiguta kaarti'
+      top: 'Veeru algusesse'
+    priority:
+      high: Kõrge
+      low: Madal
+      none: 'Tähtsust pole'
+      normal: Tavaline
+      urgent: Pakiline
+    role:
+      commenter: Kommenteerija
+      editor: Muutja
+      manager: Haldur
+      viewer: Vaataja
+    save: Salvesta
+    settings:
+      add_label: 'Lisa silt'
+      add_member: 'Lisa liige või grupp…'
+      add_person: 'Lisa liige nimega…'
+      archive: Arhiiv
+      color: Värv
+      complete: 'Märgi tehtuks'
+      description: Kirjeldus
+      group: grupp
+      label_color: 'Sildi värv'
+      label_delete: 'Kustuta silt'
+      label_name: 'Sildi nimi'
+      leave: 'Lahku meeskonnast'
+      name: Nimi
+      no_owner: 'Omanikku pole'
+      no_project: 'Projekti pole'
+      no_tag: 'Silti pole'
+      owner: Omanik
+      project: Projekt
+      role: Roll
+      saved: Salvestatud.
+      tab_closing: 'Millal see on läbi'
+      tab_columns: Veerud
+      tab_general: Üldine
+      tab_labels: Sildid
+      tab_team: 'Meeskond ja nähtavus'
+      tag: 'Vestluse sildid'
+      team: Meeskond
+      title: 'Seaded · {board}'
+    time:
+      hours: '{count} h tagasi'
+      minutes: '{count} min tagasi'
+      now: 'just nüüd'
+    visibility:
+      members: Liikmed
+      private: Privaatne
+      public: Avalik
+      team: Meeskond
+    widget:
+      due_title: Tähtaeg
+      mine_title: 'Minu kaardid'
+      open_mine: 'Ava minu kaardid →'
   lib:
+    board:
+      copy_title: '{title} (koopia)'
+    error:
+      comment_empty: 'Kirjuta esmalt midagi.'
+      member: 'Vali liige või grupp.'
+      role: 'Vali roll.'
+      tag: 'Vali silt, mida sa saad näha.'
+      template: 'Mall pole saadaval.'
+      too_long: 'See on liiga pikk.'
     template:
       column:
+        booked: Broneeritud
+        doing: Tegemisel
         done: Valmis
+        editing: Muutmine
         ideas: Ideed
+        published: Avaldatud
+        ready: Valmis
+        scheduled: Ajastatud
+        strategy: Strateegia
+        todo: Ülesanne
+        volunteer: 'Vajab vabatahtlikku'
+        writing: Kirjutamine
       content: 'Sisu kalender'
       event: 'Sündmuse planeerimine'
       simple: Lihtne
+    widget:
+      count: 'Kui palju kaarte'
+      days_1: '1 päev'
+      days_3: '3 päeva'
+      days_7: '7 päeva'
+      mine_title: 'Minu kaardid'
