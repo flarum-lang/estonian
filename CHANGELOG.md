@@ -69,7 +69,7 @@ CHANGELOG
 * [`ernestdefoe/bouncer`](https://github.com/ernestdefoe/bouncer) (59 added, 24% complete)
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (117 added, 49% complete)
 * [`ernestdefoe/corkboard`](https://github.com/ernestdefoe/corkboard) (182 added, 43% complete)
-* [`ernestdefoe/curio`](https://github.com/ernestdefoe/curio) (1 added, 1% complete)
+* [`ernestdefoe/curio`](https://github.com/ernestdefoe/curio) (15 added, 4% complete)
 * [`ernestdefoe/dossier`](https://github.com/ernestdefoe/dossier) (228 added, 57% complete)
 * [`ernestdefoe/flarum-facebook-post`](https://github.com/ernestdefoe/flarum-facebook-post) (7 added, 39% complete)
 * [`ernestdefoe/federation`](https://github.com/ernestdefoe/federation) (7 added, 100% complete)
