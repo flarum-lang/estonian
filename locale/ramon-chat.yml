@@ -3,10 +3,58 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ramon-chat:
+  admin:
+    bot:
+      remove_upload: 'Eemalda pilt'
+      upload: 'Laadi pilt üles'
+      user_search: 'Otsi kasutajaid'
+    layout:
+      group_delivery: 'Kohaletoimetamine ja andmed'
+      group_general: Üldine
+      group_integrations: Integreerimised
+      group_messages: 'Sõnumid ja failid'
+      groups_aria: 'Seadete grupid'
+      preview_header: 'Päise nupp'
+      preview_label: Eelvaade
+      saved: 'Kõik muudatused on salvestatud'
+      search_clear: 'Tühjenda otsing'
+    permissions:
+      create_channel: 'Kanalite loomine'
+      edit_channel: 'Iga kanali muutmine'
+      react: 'Sõnumitele reageerimine'
+    sections:
+      channels_title: Kanalid
+      messages_title: Sõnumid
+      uploads_title: Üleslaadimised
+    settings:
+      channel_ownership_admin: 'Ainult administraatorid'
+      icon_label: 'Vestluse ikoon'
+      max_message_length: 'Maksimaalne sõnumi pikkus'
+      message_edit_window_minutes: 'Muutmise aken (minutites)'
+      min_message_length: 'Minimaalne sõnumi pikkus'
+      sound: Teavitusheli
+      sound_none: Väljas
+    webhooks:
+      active: Aktiivne
+      author: 'Postita kui'
+      delete: Kustuta
   api:
     direct_channel_self: 'Ainult sina'
     message_empty: 'Tühja sõnumit ei saa saata.'
   forum:
+    add_members:
+      direct_submit: Lisa
+      direct_submit_count: 'Lisa {count}'
+      direct_title: 'Lisa vestlusesse'
+      invited_badge: Kutsutud
+      member_badge: Liige
+      search_failed: 'Praegu ei saa kasutajaid otsida.'
+      search_placeholder: 'Otsi nime järgi'
+      searching: Otsimine…
+      submit: Kutsu
+      suggested: 'Hiljuti aktiivne'
+      title: 'Kutsu liikmeid'
+      you_badge: Sina
     bookmarks:
       remove: 'Eemalda järjehoidja'
     channel:
@@ -164,6 +212,8 @@ ramon-chat:
       mode_weekly: Nädalapäevadel
       mode_window: 'Kuupäeval ja kellaajal'
       timezone: Ajavöönd
+    settings:
+      sound_none: Pole
     sidebar:
       back_to_channels: 'Tagasi kanalitesse'
     stream:

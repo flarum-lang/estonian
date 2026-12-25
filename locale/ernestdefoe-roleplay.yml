@@ -3,5 +3,63 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-roleplay:
+  api:
+    bad_dice: 'See pole korrektne tärni väljend (nt. "2sd6+1").'
+    card_name_required: 'Kaardi nimi on nõutud.'
+    character_name_required: 'Karakteri nimi on nõutud.'
+    summary:
+      defeated: 'Kaotanud: {names}'
+      ended: '⚔️ {title} lõpetas.'
+      hp: '{name} ({hp}/{max} tervisepunkte)'
+      standing: 'Veel püsti: {names}'
+      untitled: Kohtumine
   forum:
+    accent: 'Aktsendi värv'
+    add_combatant: 'Lisa võistleja'
+    archive: Arhiveeri
+    as_yourself: Sinause
+    attack_label: Rünnak
+    cancel: Loobu
+    card_desc_placeholder: 'Mida see kaart teeb? (valikuline)'
+    card_name_placeholder: 'Kaardi nimi'
+    combatant_name: 'Võistleja nimi'
+    confirm_archive: 'Kas arhiveerida {name}? Selle karakteri poolt tehtud postitused säilitavad oma identiteedi.'
+    cost_label: Hind
+    create: 'Loo karakter'
+    create_card: 'Loo kaart'
+    damage_label: Kahju
+    defense_label: Kaitse
+    delete: Kustuta
+    edit: Muuda
+    edit_card: 'Muuda kaarti'
+    edit_character: 'Muuda karakterid'
+    encounter: Kohtumine
+    hp_label: Tervisepunkte
+    icon_label: 'Ikoon (Font Awesome klass)'
+    icon_preview: Eelvaade
+    join_as: 'Liitu kui…'
+    miss: mööda
+    my_characters: 'Minu karakterid'
+    my_deck: 'Minu kaardipakk'
+    name_placeholder: 'Karakteri nimi'
+    new_card: 'Uus kaart'
+    new_character: 'Uus karakter'
+    next_turn: 'Järgmine käik'
+    outcome_victory: Võit!
+    pick_card: 'Vali kaart…'
+    play_card: 'Mängi kaart'
+    posting_as: 'Postita kui karakter'
+    round_n: 'Raund {n}'
     save: Salvesta
+    scope_private: 'Minu kaardipakk'
+    scope_shared: Jagatud
+    shared: Jagatud
+    shared_cards: 'Jagatud kaardid'
+    start_encounter: 'Alusta kohtumist'
+    status_active: Aktiivne
+    status_ended: Lõppenud
+    team_foe: Vaenlane
+    type_ability: Võime
+    type_enemy: Vaenlane
+    type_item: Kirje
+    type_spell: Loits

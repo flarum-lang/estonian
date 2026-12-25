@@ -5,4 +5,52 @@
 ernestdefoe-ladder:
   admin:
     ladder:
+      edit: Muuda
+      existing_group: 'Olemasolevad grupid'
       heading: Redel
+      members: '{count, plural, one {# liige} other {# liiget}}'
+      preview: 'Bänneri eelvaade'
+      range: '{min}–{max} postitust'
+      range_level: 'Tase {min}–{max}'
+      range_open: '{min}+ postitust'
+      range_open_level: 'Tase {min}+'
+      range_open_points: '{min}+ punkti'
+      range_points: '{min}–{max} punkti'
+    metric:
+      money: Raha
+      points: 'Edetabeli punkte'
+      posts: Postitusi
+      votes: 'Mängu punkte'
+    modal:
+      color_label: Värv
+      description_label: Kirjeldus
+      existing_label: 'Olemasolev grupp'
+      existing_placeholder: 'Vali grupp…'
+      icon_label: Ikoon
+      image_choose: 'Vali pilt'
+      image_label: 'Bänneri pilt'
+      image_remove: 'Eemalda pilt'
+      image_replace: 'Asenda pilt'
+      min_posts_label: 'Vajalik postituste arv'
+      min_posts_label_money: 'Vajalik raha'
+      plural_label: 'Mitmuse nimi'
+      preview_label: Eelvaade
+      source_existing: 'Kasuta gruppe, mis mul juba on'
+      source_label: Grupp
+    settings:
+      banner_title_label: 'Bänneri nimi'
+  forum:
+    profile:
+      score_level: 'Tase {count}'
+    ranks:
+      range: '{min}–{max} postitust'
+      range_level: 'Tase {min}–{max}'
+      range_open: '{min}+ postitust'
+      range_open_level: 'Tase {min}+'
+      range_open_points: '{min}+ punkti'
+      range_points: '{min}–{max} punkti'
+      you_are_here: 'Oled siin'
+  lib:
+    banner:
+      range: '{min}–{max}'
+      range_open: '{min}+'
