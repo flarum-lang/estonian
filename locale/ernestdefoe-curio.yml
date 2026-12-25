@@ -7,11 +7,31 @@ ernestdefoe-curio:
     settings:
       ebay_help: 'Vöötkoodide puhul, mida UPCitemdb ja Open Icecat ei tunne, võimaldab tasuta eBay arendajakonto Curio''l küsida eBayst, kus on kirjas peaaegu iga karbitoode. Logi sisse (või liitu programmiga eBay Developers Program), ava Application Keys ja loo Production-võtmekomplekt (nimi pole oluline). Võtmekomplekti kõrval ava Notifications ning jaotises Marketplace Account Deletion lülita sisse erand „Not persisting eBay data“: Curio säilitab ainult loetud tootenime ja vöötkoodi, mitte kunagi kuulutusi, müüjaid ega ostjaid. Kopeeri App ID ja Cert ID siia. eBaylt küsitakse viimasena, kõige rohkem 1000 korda päevas; selle fotosid ei kasutata.'
   forum:
+    condition:
+      good: Hea
+      poor: Vilets
+      sealed: Pitseeritud
+      very_good: 'Väga hea'
+    filter:
+      wishlist: 'Soovide nimekiri'
+    hours:
+      short: '{hours} h'
+    printing:
+      normal: Tavaline
+      unlimited: Piiramatu
     progress:
+      abandoned: Hüljatud
+      completed: Lõpetatud
       in_progress: Töös
       label: Edenemine
       none: 'Pole määratud'
       pending: Alustamata
+    sort:
+      title: Pealkiri
     status:
       trade: 'Avatud vahetamiseks'
       wishlist: 'Soovide nimekiri'
+    visibility:
+      members: Liikmed
+      private: 'Ainult mina'
+      public: Kõik
