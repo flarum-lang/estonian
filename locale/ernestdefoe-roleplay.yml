@@ -3,16 +3,26 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-roleplay:
+  admin:
+    tags_label: 'Rollimängu sildid'
+    tags_placeholder: 'rollimäng, karakteris'
   api:
     bad_dice: 'See pole korrektne tärni väljend (nt. "2sd6+1").'
     card_name_required: 'Kaardi nimi on nõutud.'
     character_name_required: 'Karakteri nimi on nõutud.'
+    combatant_name_required: 'Võitleja nimi on nõutud.'
+    downed: 'Maha löödud võitleja ei saa tegutseda.'
+    join_too_late: 'Saad liituda ainult enne kui kohtumine algab.'
+    no_combatants: 'Lisa enne alustamist vähemalt üks võitleja.'
+    not_active: 'Kohtumine pole aktiivne.'
+    not_rp_discussion: 'Rollimäng pole veste siltides sisse lülitatud.'
     summary:
       defeated: 'Kaotanud: {names}'
       ended: '⚔️ {title} lõpetas.'
       hp: '{name} ({hp}/{max} tervisepunkte)'
       standing: 'Veel püsti: {names}'
       untitled: Kohtumine
+    unknown_action: 'Tundmatu tegevus.'
   forum:
     accent: 'Aktsendi värv'
     add_combatant: 'Lisa võistleja'
@@ -24,17 +34,22 @@ ernestdefoe-roleplay:
     card_name_placeholder: 'Kaardi nimi'
     combatant_name: 'Võistleja nimi'
     confirm_archive: 'Kas arhiveerida {name}? Selle karakteri poolt tehtud postitused säilitavad oma identiteedi.'
+    confirm_end_encounter: 'Kas lõpetada see kohtumine kõigi jaoks?'
     cost_label: Hind
     create: 'Loo karakter'
     create_card: 'Loo kaart'
+    crit_toast: 'Kriitiline löök kaardiga {card}!'
     damage_label: Kahju
     defense_label: Kaitse
     delete: Kustuta
+    down: Maas
     edit: Muuda
     edit_card: 'Muuda kaarti'
     edit_character: 'Muuda karakterid'
     encounter: Kohtumine
+    end_encounter: 'Lõpeta kohtumine'
     hp_label: Tervisepunkte
+    hp_value: '{hp}/{max} tervisepunkt'
     icon_label: 'Ikoon (Font Awesome klass)'
     icon_preview: Eelvaade
     join_as: 'Liitu kui…'
@@ -45,21 +60,27 @@ ernestdefoe-roleplay:
     new_card: 'Uus kaart'
     new_character: 'Uus karakter'
     next_turn: 'Järgmine käik'
+    no_target: 'Sihtmärki pole'
+    outcome_defeat: Kaotus…
     outcome_victory: Võit!
     pick_card: 'Vali kaart…'
     play_card: 'Mängi kaart'
     posting_as: 'Postita kui karakter'
+    request_failed: 'Nõue ebaõnnestus ({status})'
     round_n: 'Raund {n}'
     save: Salvesta
     scope_private: 'Minu kaardipakk'
     scope_shared: Jagatud
     shared: Jagatud
     shared_cards: 'Jagatud kaardid'
+    start_combat: 'Veereta ja alusta'
     start_encounter: 'Alusta kohtumist'
     status_active: Aktiivne
     status_ended: Lõppenud
     team_foe: Vaenlane
+    team_party: Osapool
     type_ability: Võime
     type_enemy: Vaenlane
     type_item: Kirje
     type_spell: Loits
+    your_move: 'Sinu liigutus — {name}'

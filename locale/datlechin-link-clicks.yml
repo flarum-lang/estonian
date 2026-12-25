@@ -3,7 +3,80 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 datlechin-link-clicks:
+  admin:
+    analytics:
+      attachment_label: 'Lisatud fail'
+      column_first: 'Esimene klikk'
+      column_last: 'Viimane klikk'
+      column_total: Klikid
+      column_unique: 'Erinevaid inimesi'
+      column_url: Link
+      export_csv: 'Ekspordi CSV'
+      external_label: Välimine
+      internal_label: Sisemine
+      scope: Ulatus
+      scope_all: 'Kõik lingid'
+      scope_attachments: 'Ainult lisatud failid'
+      scope_external: 'Ainult välised'
+      scope_internal: 'Ainult sisemised'
+      since: Alates
+      tag: Silt
+      title: 'Klikkide analüüs'
+      until: Kuni
+    click_trail:
+      column_link: Link
+      column_when: Millal
+    clickers:
+      anonymized: Anonümiseeritud
+      column_clicks: Klikke
+      column_first: 'Esimene klikk'
+      column_last: 'Viimane klikk'
+      column_who: Kes
+      empty: 'Selle linki peal pole ühtegi klikki tehtud.'
+      guest: Külaline
+      title: 'Kes klikkis seda linki'
+    devices:
+      browsers:
+        chrome: Chrome
+        edge: Edge
+        firefox: Firefox
+        opera: Opera
+        other: Muu
+        safari: Safari
+        samsung: 'Samsung Internet'
+      browsers_label: 'Veebibrauseri järgi'
+      devices:
+        desktop: Töölaud
+        mobile: Mobiil
+        tablet: Tahvelarvuti
+      devices_label: 'Seadme järgi'
+    domains:
+      column_domain: Domeen
+      column_urls: URL-id
+    settings:
+      bot_ua_placeholder: "Googlebot\nMJ12bot\nAhrefsBot"
+      track_post_mentions_label: 'Loe klikke postituste mainimises'
+      tracking_params_placeholder: "ref_url\nyclid\ncustom_param"
+    tabs:
+      analytics: Analüüs
+      settings: Seaded
+    timeseries:
+      avg_per_day: 'keskm / päev'
+      peak_day: 'aktiivseim päev'
+      total_clicks: kokku
   forum:
+    discussion_controls:
+      click_stats: 'Klikkide statistika'
+    discussion_stats:
+      column_last: 'Viimane klikk'
+      column_total: Klikke
+      column_unique: Inimesi
+      column_url: Link
+      title: 'Klikkide statistika: {title}'
     popular_links_title: 'Populaarsed lingid'
+    post_controls:
+      disable_tracking: 'Ära arvesta klikke selles postitused'
+      enable_tracking: 'Arvesta klikke selles postitused'
     settings:
       opt_out_label: 'Ära arvesta minu klikke linkidel'
+    user_popular_links_title: 'Enim klikitud lingid'

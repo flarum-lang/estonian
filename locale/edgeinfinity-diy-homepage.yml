@@ -3,8 +3,209 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 edgeinfinity-diy-homepage:
+  admin:
+    actions_align: 'Tegevuse joondus'
+    add_config_only: 'Lisa ainult seadistusele'
+    add_link: 'Lisa link või tegevus'
+    add_stat: 'Lisa statistika'
+    add_text: 'Lisa tekstiplokk'
+    add_widget: 'Lisa vidin'
+    advanced: 'JSON import / eksport'
+    align:
+      center: Keskel
+      left: Vasakul
+      right: Paremal
+    animate_numbers: 'Numbri animatsioon'
+    audience: Sihtgrupp
+    audiences:
+      all: Kõik
+      guests: Külalised
+      members: Liikmed
+    automatic: 'Automaatne silt'
+    background:
+      imageFit: 'Pildi mahutamine'
+      imageOpacity: 'Pildi läbipaistmatus (0-1)'
+    background_mode: Taustarežiim
+    background_modes:
+      gradient: 'Värviüleminek / Kaks pilti'
+      solid: 'Üks värv / üks pilt'
+      theme: 'Teema vaikeväärtus'
+    button_style: 'Nupu värv'
+    button_styles:
+      primary: Peamine
+      secondary: Teisejärguline
+    custom_font_color: 'Kohandatud teksti värv'
+    custom_font_default_family: 'Päri teksti suurus'
+    custom_font_default_size: 'Vaikeväärtus on 24px'
+    custom_font_size: 'Kohandatud teksti suurus (pikslites)'
+    decoration:
+      opacity: 'Läbipaistmatus (0-1)'
+      size: 'Suurus (px)'
+    default_margin_bottom: 'Vaikeväärtus on 14 px'
+    duplicate: 'Tee koopia'
+    emphasized_titles: 'Rõhuta vidina pealkirju'
+    empty_region: 'Selles piirkonnas pole vidinaid.'
+    enabled: 'Sisse lülitatud'
+    fields:
+      action: Tegevus
+      actions: 'Tegevuse nupud'
+      alt: 'Alternatiivne tekst'
+      caption: 'Peldi pealkidi'
+      dividerStyle: 'Jagaja stiil'
+      html: 'HTML lähtekood'
+      imageUrl: 'Pildi URL'
+      limit: 'Kirjete arv'
+      links: 'Lingid ja tegevused'
+      query: Otsingupäring
+      sort: 'Sorteerimise järjekord'
+      stats: Statistika
+      text: Tekst
+      texts: Tekstiplokid
+      tone: Välimus
+      url: 'Pildi lingi URL'
+      widgetId: 'FoF vidin'
+    font_bold: Rasvane
+    font_normal: Tavaline
+    font_size: 'Teksti suurus (pikslit)'
+    font_weight: 'Teksti paksus'
+    groups:
+      actions: 'Lingid ja tegevused'
+      appearance: 'Lehe välimus'
+      background: Taust
+      content: Sisu
+      decoration: 'Bänneri kaunistused'
+      hero: 'Lehe vänner'
+      loading: 'Laadimine ja kohahoidjad'
+      placement: 'Paigutus ja sihtgrupp'
+    home_modes:
+      disabled: 'Välja lülitatud'
+      enabled: 'Sisse lülitatud (kõigi jaoks)'
+      guests: 'Ainult külalised'
+    icon: 'Ikooni klassid'
+    image_fit_manual: 'käsitsi (kohandatus skaleerimine)'
+    link_label: 'Lingi silt'
+    link_url: 'Lingi URL'
+    metrics:
+      discussions: Vestlused
+      online: 'Kasutajaid lehel'
+      recentDiscussions: 'Uued vestlused'
+      recentUsers: 'Uued liikmed'
+      users: Liikmed
+    move_down: 'Liiguta alla'
+    move_up: 'Liiguta üles'
+    new_text: 'Uus tekstiplokk'
+    number_animations:
+      mechanical: 'Mehhaaniline kell'
+      none: 'Ei animeerita'
+      traditional: Tavaline
+    open_home: 'Ava avaleht'
+    options:
+      blank: 'Tühi ruum'
+      discussions: 'Enim vestlusi'
+      latest: 'Viimased tegevused'
+      members: 'Uusimad liikmed'
+      newest: 'Uuemad eespool'
+      posts: 'Enim postitusi'
+      replies: 'Enim vastuseid'
+      soft: 'Pehme taust'
+    override_heading: 'Luba ülekirjutused'
+    positions:
+      afterActions: 'Pärast tegevusi'
+      beforeActions: 'Enne tegevusi'
+    region: Piirkond
+    regions:
+      configOnly: 'Ainult seadistus'
+      fullWidth: 'Üleval (täislaiuses)'
+      main: Peamine
+      sidebar: 'Parem veerg'
+      top: Üleval
+    remove: Eemalda
+    show_icon: 'Näita juhtikooni'
+    stat_label: 'Kohandatud silt'
+    stats_font_label: 'Staatistika sildid'
+    stats_font_number: 'Statistika numbrid'
+    subtitle: 'Alam pealkiri'
+    text_align: 'Teksti joondus'
+    text_kind: 'Teksti stiil'
+    text_kinds:
+      body: Sisu
+      caption: Pealkiri
+      custom: Kohandatud
+      eyebrow: 'Väike silt'
+      title: 'Suur pealkiri'
+    theme_default: 'Jälgi teemat'
+    title: Pealkiri
+    title_styles:
+      emphasized: Rõhutatud
+      fof: Standard
+      inherit: 'Kasuta lehe välimust'
+    variables: Tekstimuutujad
+    widget_settings: 'Vidina seaded'
+    widget_type: 'Vidina liik'
   forum:
     community: 'MEIE KOGUKOND'
+    deleted_user: 'Kustutatud kasutaja'
+    empty: 'Pole veel midagi näidata.'
+    empty_home: 'Sellel avalehel pole veel vidinaid.'
     guest: Külaline
     home: Avaleht
+    load_error: 'Selle sektsiooni laadimine ebaõnnestus.'
+    loading: Laadimine…
+    no_image: 'Pilti pole seadistatud.'
+    read_more: 'Loe lisa'
+    refresh_retry: 'Uuendamine ebaõnnestus. Uuesti proovimiseks kliki.'
+    reply_count: '{count} vastust'
+    retry: 'Proovi uuesti'
     search: Otsi
+    search_placeholder: 'Otsi vestlusi, ideesid ja vastuseid…'
+    sidebar: 'Kogukonna vidinad'
+    stats:
+      discussions: Vestlust
+      postType: '{type} postitust'
+      posts: Postitust
+      tagDiscussions: '{tag} vestlust'
+      users: Liikmeid
+    user_posts: '{count} postitust'
+    view_all: 'Vaata kõiki'
+  lib:
+    actions:
+      all: 'Sirvi vestluseid'
+      compose: 'Alusta vestlust'
+      login: 'Logi sisse'
+      signup: 'Liitu kogukonnaga'
+      url: 'Kohandatud link'
+    home: Avaleht
+    widgets:
+      banner:
+        name: Bänner
+        title: Teretulemast
+      discussions:
+        name: 'Vestluse kogu'
+        title: 'Viimased vestlused'
+      divider:
+        name: Eraldaja
+        title: Sektsioon
+      fof:
+        name: 'FOF vidin'
+        title: 'Kogukonna vidin'
+      html:
+        name: 'Kohandatud HTML'
+        title: 'Kohandatud sisu'
+      image:
+        name: Pilt
+        title: Fookuses
+      links:
+        name: 'Lingid ja tegevused'
+        title: Sirvi
+      notice:
+        name: Teavitus
+        title: 'Hea teada'
+      search:
+        name: Otsi
+        title: 'Leia oma järgmine vestlus'
+      stats:
+        name: 'Foorumi statistika'
+        title: 'Kogukond ühe pilguga'
+      users:
+        name: 'Kasutaja kogu'
+        title: 'Kogukonna liikmed'

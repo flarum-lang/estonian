@@ -4,5 +4,57 @@
 
 flarum-classifieds:
   admin:
+    permissions:
+      edit_listing_label: 'Oma kuulutuse väljade muutmine'
     settings:
       allow_price_range_label: 'Luba hinna vahemikud'
+      auto_prune_sold_label: 'Kustuta automaatselt müüdud kuulutused'
+      require_location_label: 'Nõua asukohta'
+  forum:
+    actions:
+      contact_seller: 'Saada müüjale sõnum'
+      copy_failed: 'Lingi kopeerimine ebaõnnestus.'
+      copy_link: 'Kopeeri link'
+      link_copied: 'Link on lõikelauale kopeeritud.'
+      share: Jaga
+    breadcrumb:
+      classifieds: Kuulutused
+    classifieds_composer:
+      location_required: 'Palun sisesta asukoht.'
+      title_placeholder: 'Kuulutuse pealkiri (nt. Google Pixel 10 512GB)'
+    composer:
+      configure_listing_button: 'Seadista kuulutuse üksikasju'
+      currency_label: Valuuta
+      label_label: 'Kuulutuse liik'
+      label_placeholder: 'Vali silt…'
+      location_label: Asukoht
+      location_placeholder: 'Linn, maakond, riik…'
+      price_label: Hind
+      price_max_label: 'Maks. hind (vahemik)'
+    create_listing:
+      description_label: Kirjeldus
+      description_required: 'Palun sisesta kirjeldus.'
+      submit_button: 'Avalda kuulutus'
+      title: 'Uus kuulutus'
+      title_label: Pealkiri
+      title_required: 'Palun sisesta pealkiri.'
+    discussion_controls:
+      edit_listing_button: 'Muuda kuulutust'
+      mark_active_button: 'Märgi aktiivseks'
+      mark_sold_button: 'Märgi müüduks'
+    edit_listing:
+      save_button: 'Salvesta kuulutus'
+      title: 'Muuda kuulutust'
+    landing:
+      greeting: 'Tere, {username}!'
+      greeting_guest: Teretulemast!
+      select_category: 'Vali kategooria {name}'
+      title: Kuulutused
+    seller:
+      title: Müüja
+    start_listing:
+      continue_button: Jätka
+      title: 'Uus kuulutus'
+    uploader:
+      add: Lisa
+      remove: Eemalda

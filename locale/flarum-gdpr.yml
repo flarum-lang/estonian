@@ -6,7 +6,11 @@ flarum-audit:
   lib:
     browser:
       user:
+        gdpr_anonymized: 'Kasutaja {username} anonümiseeritud andmed'
         gdpr_deleted: 'Kustutati {username} andmed'
+        gdpr_erasure_cancelled: 'Kasutaja {username} andmete kustutamise soov tühistati'
+        gdpr_erasure_confirmed: 'Kasutaja {username} andmete kustutamise soov on kinnitatud'
+        gdpr_erasure_requested: 'Küsiti kasutaja {username} andmete kustutamist'
         gdpr_exported: 'Eksporditi {username} andmed'
 flarum-gdpr:
   admin:
@@ -30,6 +34,7 @@ flarum-gdpr:
         extension: Lisaprogramm
         help_text: "Enamasti tabeli <code>kasutaja</code> lisatud veerge hallatakse automaatselt ning andmete eksportimisel kui ka kustutamisel.\nAga on ka erandeid, mis on loetletud all.\n"
         'no': Ei
+        nullable: Nullitav
         pii: PII
         redacted_on_export: 'Eemaldatakse eksportimisel'
         title: 'Kasutaja tabeli andmed'
@@ -46,6 +51,8 @@ flarum-gdpr:
       anonymization:
         description: 'Kuidas anonümiseeritud kasutajaid nimetatakse pärast nende andmete kustutamist.'
         label: Anonümiseerimine
+      erasure:
+        label: 'Kustutamise päringud'
       overview:
         label: 'Andmete ülevaade'
     settings:
@@ -76,6 +83,7 @@ flarum-gdpr:
       subject: 'Konto tühistamise päring on tühistatud'
     erasure_completed:
       anonymization:
+        body: "See on automaatne ja viimane teade selle kohta, et sinu konto anonümiseeritakse.\n"
         subject: 'Konto anonümiseerimine on lõpetatud'
       deletion:
         subject: 'Konto kustutamine on lõpetatud'
@@ -87,6 +95,7 @@ flarum-gdpr:
     delete_user:
       delete_button: Kustuta
       modal_delete_button: 'Kustuta kasutades vaikimisi tegevust'
+      no_method_enabled: 'Kustutamise meetodit pole sisse lülitatud.'
       text: "Oled sa kindel, et soovid kustutada kasutaja {username} konto?\n\nSee tegevus on pöördumatu.\n"
       title: 'Kustuta kasutajakonto {username}'
     erasure_request_confirmed: 'Oled kinnitanud oma konto kustutamise soovi. See toiming tehakse ära 30 päeva jooksul vastavalt GDPR nõuetele.'
@@ -144,7 +153,7 @@ flarum-gdpr:
         delete_description: 'Kustutab kõik kontrollkoodid, mida kasutaja on loonud.'
         export_description: 'Ekspordib kõik kasutajakoodid, mida kasutaja on loonud. Andmed on piiratud loomise kuupäeva ja kontrollkoodi liigiga.'
       user:
-        anonymize_description: 'Nullib kõik veerud kasutaja tabelis. Mitte-nullitavad veerud asendatakse vaike- või eriväärtustega. Parool muudetakse, eelistused määratakse vaikimisi seadetele ja kõik grupid eemaldatakse.'
+        anonymize_description: 'Nullib kõik veerud kasutaja tabelis. Kasutajad ja e-posti aadressid asendatakse, eelistused pannakse vaikeväärtuste peale, liitumise kuupäev ja avatari sildid nullitakse ja kõik grupid eemaldatakse. Kõik muud mitte nullitavad veerud, nagu näiteks postituste arv, lisa lisaprogrammide poolt lisatud veerud säilitavad oma väärtuse.'
         delete_description: 'Kustutab kasutaja andmebaasist.'
         export_description: 'Ekspordib andmed kasutaja tabelist. Kõik veerud välja arvatud ID ja parool.'
     request_data:
