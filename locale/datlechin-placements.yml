@@ -4,7 +4,206 @@
 
 datlechin-placements:
   admin:
+    advertisers:
+      campaigns_label: Kampaaniad
+      contact_email: 'Kontakt e-post'
+      contact_label: Kontakt
+      copy_link: Kopeeri
+      create: 'Uus reklaamija'
+      create_link: 'Loo link'
+      edit: 'Muuda reklaamijat'
+      name: Nimi
+      name_label: Nimi
+      no_contact: —
+      no_link: —
+      none: 'Reklaamijaid pole veel.'
+      notes: Märkmed
+      replace_link: 'Asenda link'
+      title: Reklaamijad
+      user: 'Foorumi konto'
+      view_campaigns: 'Vaata kampaaniad'
+    campaigns:
+      advertiser: Reklaamija
+      advertiser_label: Reklaamija
+      always: 'Ilma lõpu kuupäevata'
+      back: 'Kõik kampaaniad'
+      clicks_label: Klikke
+      create: 'Uus kampaania'
+      delete: 'Kustuta kampaania'
+      edit: 'Muuda kampaaniat'
+      ends_at: Lõpeb
+      frequency_windows:
+        hour: 'tunni kohta'
+        session: 'külastuse kohta'
+      impressions_label: Vaatamisi
+      member_submitted: Liige
+      name: Nimi
+      name_label: Nimi
+      no_advertiser: —
+      none: 'Kampaaniaid pole veel.'
+      pause: Paus
+      rate_amount: Summa
+      rate_types:
+        cpc: 'Hind kliki kohta'
+      resume: Taasta
+      search: 'Otsi kampaaniaid'
+      show_all: 'Näita kõiki kampaaniaid'
+      source_label: Allikas
+      sources:
+        direct: 'Müüakse otse'
+      starts_at: Algab
+      status: Staatus
+      status_label: Staatus
+      statuses:
+        active: Aktiivne
+        archived: Arhiveeritud
+        draft: Mustand
+        paused: Peatatud
+      tab_identity: Identiteet
+      tab_schedule: Ajakava
+      tier: Tähtsus
+      tier_label: Tähtsus
+      tiers:
+        guaranteed: Garanteeritud
+        sponsorship: Sponsorlus
+      title: Kampaaniad
+    creatives:
+      add_logo: 'Lisa logo'
+      alt: 'Alternatiivne tekst'
+      asset: 'Pildi URL'
+      body: Sisu
+      columns: Veerud
+      delete: Kustuta
+      destination_url: Sihtkoht
+      frame_height: 'Raami kõrgus'
+      height: Kõrgus
+      html: HTML
+      label_override_placeholder: Reklaam
+      logos: Logod
+      name: Nimi
+      name_label: Nimi
+      none: 'Pole midagi veel näidata.'
+      preview: Eelvaade
+      remove_logo: 'Eemalda see logo'
+      source: Kopeeri
+      status: Staatus
+      status_label: Staatus
+      statuses:
+        draft: Mustand
+      tab_content: Sisu
+      tab_details: Üksikasjad
+      tab_preview: Eelvaade
+      type: Liik
+      type_label: Liik
+      weight: Jaga
+      width: Laius
+    daypart:
+      days:
+        fri: R
+        mon: E
+        sat: L
+        sun: P
+        thu: 'N'
+        tue: T
+        wed: K
+    dimensions:
+      discussion:
+        label: Vestlus
+      group:
+        label: Grupp
+      locale:
+        label: Keel
+      route:
+        label: Lehekülg
+        names:
+          confirmEmail: 'E-posti seadistamine'
+          discussion: Vestlus
+          index: 'Vestluste nimekiri'
+          logoutPage: 'Logi välja'
+          notifications: Teavitused
+          posts: 'Kõik postitused'
+          resetPassword: 'Parooli taastamine'
+          settings: Seaded
+          user: Profiil
+      tag:
+        label: Silt
+    lists:
+      actions: Tegevused
+      any: Mõni
+      no_matches: 'Sellele ei vasta midagi.'
+    permissions:
+      manage: 'Reklaamide haldamine'
+      view_without_ads: 'Sirvi ilma reklaamideta'
+    placement_groups:
+      discussion: Vestlused
+      global: Igalpool
+      index: 'Vestluste nimekiri'
+      page: 'Iga leht'
+      tags: Sildid
+      user: Profiilid
+    reports:
+      campaign: Kampaania
+      clicks: Klikke
+      device: Seade
+      devices:
+        desktop: Töölaud
+        phone: Telefon
+        tablet: Tahvel
+      download: 'Laadi CSV alla'
+      none: 'Midagi pole veel kohale toimetatud.'
+      range_label: Periood
+      retry: 'Proovi uuesti'
+      viewable: Nähtav
+    review:
+      approve: 'Kiida heaks'
     save: Salvesta
+    settings:
+      title: Seaded
+    slots:
+      configure: Seadista
+      done: Valmis
+      group_repeat: Kordamine
+      reserve_desktop: Töölaud
+      reserve_tablet: Tahvelarvuti
+      summary_max_fill: 'Kuni {count}'
     tabs:
+      advertisers: Reklaamijad
       campaigns: Kampaaniad
       settings: Seaded
+  forum:
+    notifications:
+      campaign_stopped:
+        unnamed: Kampaania
+    submissions:
+      confirm_delete: 'Kas kustutada see reklaam?'
+      create: 'Lisa reklaam'
+      delete: Kustuta
+      edit: Muuda
+      name: Nimi
+      none: 'Sa pole veel ühtegi reklaami lisanud.'
+      source: Kopeeri
+      statuses:
+        approved: 'Heaks kiidetud'
+        draft: Mustand
+        pending: 'Ootab ülevaatamist'
+        rejected: Aktsepteerimata
+      submit: 'Saada ülevaatamiseks'
+      tab: 'Minu reklaamid'
+      type: 'Reklaami liik'
+      unavailable: 'See lehekülg pole saadaval.'
+  lib:
+    clear: Tühjenda
+    creatives:
+      types:
+        image: Pilt
+        raw_html: HTML
+        rich_text: 'Vormindatud tekst'
+        text: Tekst
+    placements:
+      footer:
+        label: Jalus
+      header:
+        label: Päis
+      page_bottom:
+        label: 'Lehe all'
+    upload: 'Laadi üles'

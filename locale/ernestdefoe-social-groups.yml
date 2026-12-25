@@ -3,7 +3,76 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-social-groups:
+  email:
+    owner:
+      button: 'Ava {name}'
   forum:
+    analytics:
+      error: 'Statistika laadimine ebaõnnestus.'
+      stat_members: Liikmeid
+      stat_posts: Postitusi
+      stat_reactions: Reaktsioone
+      title: Statistika
+    blogs:
+      about_title: 'Selle blogi kohta'
+      address_label: Aadress
+      allow_comments: 'Luba kommenteerimine'
+      article: Artikkel
+      articles: Artiklid
+      back_to_blog: 'Tagasi blogisse'
+      body_label: Artikkel
+      breadcrumb: Blogi
+      comments: Kommentaarid
+      cover_add: 'Lisa kaanepilt'
+      cover_change: 'Muuda kaanepilti'
+      delete: 'Kustuta artikkel'
+      edit: Muuda
+      edit_title: 'Muuda artiklit'
+      empty: 'Artikleid pole veel.'
+      empty_view: 'Siin pole midagi.'
+      filter_all: Kõik
+      filter_blog: Blogid
+      filter_group: Grupid
+      filter_label: Näita
+      kind_blog: Blogi
+      kind_group: Grupp
+      load_more: 'Laadi rohkem'
+      mode_draft: Mustand
+      no_blogs: 'Blogisid pole veel.'
+      pinned: Kinnitatud
+      private: Privaatne
+      publish_editors: 'Omanik ja toimetajad'
+      publish_members: 'Kõik jälgijad'
+      rss: 'RSS uudisvoog'
+      save_draft: 'Salvesta mustand'
+      saved_draft: 'Mustand on salvestatud.'
+      saved_published: Avaldatud.
+      saved_scheduled: Ajastatud.
+      seo: Otsingumootorid
+      status_draft: Mustand
+      status_new: 'Uus artikkel'
+      status_pending: 'Ootab ülevaadet'
+      status_published: Avaldatud
+      status_scheduled: Ajastatud
+      submit: 'Saada ülevaatamisele'
+      title: Blogid
+      title_label: Pealkiri
+      title_placeholder: Pealkiri
+      title_required: 'Artiklil peab olema pealkiri.'
+      unsaved: 'Salvestamata muudatused'
+      view_article: 'Vaata artiklit'
+      view_drafts: Mustand
+      view_live: Artiklid
+      view_pending: 'Ootab ülevaadet'
+      view_scheduled: Ajastatud
+      words:
+        join: Jälgi
+        leave: 'Lõpeta jälgimine'
+        members_empty: 'Jälgijaid pole veel'
+        members_section: Jälgijad
+      write: 'Kirjuta artikkel'
+    composer:
+      loading_preview: 'Laadi eelvaade…'
     create_modal:
       banner_label: 'Bänneri pilt'
       description_label: Kirjeldus
@@ -13,6 +82,59 @@ ernestdefoe-social-groups:
       name_required: 'Grupi nimi on nõutud.'
       submit: 'Loo grupp'
       title: 'Loo grupp'
+    discussions:
+      back: 'Tagasi gruppi'
+      cancel_edit: Loobu
+      comments_empty: 'Kommentaare pole veel. Ole esimene!'
+      delete: 'Kustuta vestlus'
+      delete_post: Kustuta
+      delete_post_confirm: 'Kas kustutada se epostitus?'
+      edit: Muuda
+      edit_failed: 'Muudatuse salvestamine ebaõnnestus.'
+      edited: (mmudetud)
+      feed_placeholder: 'Mis sul mõttes mõlgub?'
+      heading_placeholder: 'Pealkiri (valikuline)'
+      hide_comments: 'Peida kommentaarid'
+      join_to_reply: 'Vastamiseks liitu selle grupiga.'
+      load_more_short: 'Laadi rohkem'
+      locked: Lukustatud
+      more_options: 'Veel valikuid'
+      next_page: 'Järgmin elehekülg'
+      pin_reply: 'Kinnita see vastus'
+      pinned: Kinnitatud
+      poll_add: 'Lisa küsitlus'
+      poll_add_option: 'Lisa valik'
+      poll_allow_multiple: 'Luba mitu valikut'
+      poll_option_placeholder: 'Valik {number}'
+      poll_question_placeholder: 'Küsi küsimus…'
+      poll_remove: 'Eemalda küsitlus'
+      post_button: Postita
+      post_reply: Vasta
+      prev_page: 'Eelmine lehekülg'
+      react: Reageeri
+      reply_button: Vasta
+      reply_placeholder: 'Kirjuta vastus…'
+      save_edit: Salvesta
+      search_placeholder: 'Otsi postitusi…'
+      sort_newest: Uusimad
+      title: Vestlused
+      view_comments: Kommentaarid
+    edit_modal:
+      exclusive_set_placeholder: 'nt. Majad'
+      submit: 'Salvesta muudatysed'
+      title: 'Muuda gruppi'
+    group:
+      about_title: 'Selle grupi info'
+      delete: 'Kustuta grupp'
+      description_placeholder: 'Kirjeldus pole veel.'
+      edit: 'Muuda gruppi'
+      members_load_error: 'Liikmete laadimine ebaõnnestus.'
+      members_section: Liikmed
+      not_found: 'Gruppi ei leitud.'
+      options: 'Grupi valikud'
+      remove_member: Eemalda
+      role_admin: Moderaator
+      tab_media: Meedia
     groups:
       create_button: 'Loo grupp'
       empty_search: 'Ükski grupp ei vasta sinu otsingule.'
@@ -25,7 +147,49 @@ ernestdefoe-social-groups:
       search_placeholder: 'Otsi gruppe…'
       title: Grupid
       view: Vaata
+    home:
+      empty: 'Siia pole veel midagi postitatud.'
+      load_more: 'Laadi rohkem'
+      retry: 'Proovi uuesti'
+    invite:
+      button: Kutsu
+      submit: 'Saada kutse'
+      title: 'Kutsu liige'
+      username_label: Kasutajanimi
+      username_placeholder: 'Sisesta täpne kasutajanimi…'
+    media:
+      close: Sulge
+      delete: 'Kustuta pilt'
+      next: Järgmine
+      previous: Eelmine
+      upload_button: 'Laadi pilte üles'
+      uploading: Üleslaadimine…
+      view_post: 'Vaata postitust'
+    primary_group:
+      none: Pole
+      save_failed: 'Salvestamine ebaõnnestus.'
+      saving: Salvestamine…
+    profile_groups:
+      nav: Grupid
+    reactions:
+      angry: Vihane
+      haha: 'Ha Haa'
+      like: Meeldib
+      love: Armastan
+      sad: Kurb
+      wow: Vau
+    search:
+      groups_heading: Grupid
+    share_modal:
+      cancel: Loobu
+      shared: Jagatud.
+      submit: Jaga
+    thread:
+      typing_one: '{name} kirjutab…'
     transfer:
       change: Muuda
       moderator: Moderaator
       search_label: Liige
+    upload:
+      change: Muuda
+      failed: 'Üleslaadimine ebaõnnestus.'

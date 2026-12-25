@@ -5,8 +5,31 @@
 ernestdefoe-panels:
   forum:
     all: Kõik
+    continue: Jätka
+    continue_reading: 'Jätka lugemist'
+    early_access: 'Varane ligipääs'
+    empty: 'Siin pole veel midagi.'
+    follow: Jälgi
+    following: Jälgimisel
+    format:
+      comic: Koomiks
+      manga: Manga
+      other: Muu
+    format_label: Vorming
+    genre_label: Žanr
+    long:
+      chapter: 'Peatükk {number}'
+    mark_all_read: 'Märgi kõik loetuks'
+    mark_read: 'Märgi loetuks'
+    mark_unread: 'Märgi kui lugemata'
     nav: Koomiks
     nav_singular: Koomiks
     new: UUS
     paid: Makstud
+    read: Loe
+    sort_label: Sorteeri
+    status:
+      cancelled: Tühistatud
+      completed: Lõpetatud
+    status_label: Staatus
     unread: Lugemata
