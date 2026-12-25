@@ -43,7 +43,7 @@ CHANGELOG
 * [`kbexit/shoutbox`](https://linkrobins.com/KBExit/flarum-shoutbox.git) (4% complete)
 * [`kbexit/support`](https://linkrobins.com/KBExit/flarum-support.git) (42% complete)
 * [`kbexit/toc`](https://linkrobins.com/KBExit/flarum-toc.git) (100% complete)
-* [`kbexit/warble`](https://linkrobins.com/KBExit/flarum-warble.git) (10% complete)
+* [`kbexit/warble`](https://linkrobins.com/KBExit/flarum-warble.git) (8% complete)
 * [`kbexit/wiki`](https://linkrobins.com/KBExit/flarum-wiki.git) (53% complete)
 * [`nuovacaptur/flarum-themoneytizer`](https://github.com/Dom-9494/flarum-themoneytizer) (17% complete)
 * [`ramon/marketplace`](https://github.com/ram0ng1/marketplace) (23% complete)
