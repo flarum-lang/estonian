@@ -4,10 +4,248 @@
 
 ernestdefoe-surveyor:
   admin:
+    ai:
+      again: 'Soovita teist'
+      current: 'Nüüd: {text}'
+      error_off: 'AI kirjeldused on välja lülitatud.'
+      key_heading: 'Anthropic API võti'
+      key_remove: 'Eemalda võti'
+      key_save: 'Salvesta võti'
+      no_description: (pole)
+      preview: 'Soovita kirjeldust'
+      settings: Seaded
+      status_applied: Rakendatud
+      status_suggested: Soovitatud
+      undo: Tühista
+    audit:
+      all_classes: 'Iga tulemus'
+      all_issues: 'Iga probleem'
+      col_page: Lehekülg
+      col_score: Skoor
+      col_status: Tulemus
+      continue_here: 'Jätka sellel vahekaardil'
+      phase_done: Valmis
+      search: 'Otsi aadresse'
+      sort_score: 'Madalaim skoor esmalt'
+      sort_slow: 'Madalaim esmalt'
+      stop: Lõpeta
+      view_pages: Leheküljed
+    classes:
+      broken: Katki
+      challenge: Turvakontroll
+      failed: Ebaõnnestus
+      ok: OK
+      pending: 'Pole veel kontrollitud'
+      redirect: 'Suuna ümber'
+      restricted: 'Ainult liikmed'
+    common:
+      more: 'Näita rohkem (veel {count})'
+      never: 'mitte kunagi'
+      'no': Ei
+      'yes': Jah
+    dashboard:
+      average: 'Keskmine skoor'
+      indexnow_off: Väljas
+      issues_heading: 'Mida esmalt parandada'
+    diagnostics:
+      extension:
+        pass: '{name}{version} on sisse lülitatud'
+        warning: '{name} pole sisse lülitatud'
+      https:
+        pass: 'Foorum kasutab https-i'
+        pass_help: '{url}'
+      indexnow:
+        pass_help: '{url}'
+      pagespeed:
+        warning_help: 'See vastas: {error}'
+      queue:
+        info: 'Järjekord: {driver}'
+      robots:
+        pass_help: '{url}'
+      run: 'Kontrolli uuesti'
+      secrets_key:
+        pass_help: '{file}'
+      sitemap:
+        pass_help: '{url}'
+      tables:
+        warning: 'Puuduvad tabelid: {tables}'
+    duplicates:
+      description: 'Sama kirjeldus'
+      empty: 'Duplikaate ei leitud.'
+      title: 'Sama pealkiri'
+    guide:
+      ai_title: 'AI kirjeldused'
+      audit_title: 'Saidi audit'
+      diagnostics_title: Diagnostika
+      internal_title: 'Sisemised lingid'
+      links_title: 'Lingi taastamine'
+      opportunities_title: Võimalused
+      rules_title: Reeglid
+      score_title: 'Kuidas skoor töötab'
+      search_title: 'Otsingu konsool'
+      settings_title: Seaded
+      speed_title: Kiirus
+    indexnow:
+      col_count: Aadress
+      col_detail: Üksikasjad
+      col_status: Vastus
+      col_when: Millal
+      key: 'Sinu võti'
+      key_file: 'Võtme fail'
+      manual: 'Saada aadress kohe'
+      new_key: 'Loo uus võti'
+      origin_schedule: automaatne
+      send: Saafa
+      status_400: 'Vigane päring.'
+      turn_off: 'Lülita välja'
+    internal:
+      none: Pole.
+      orphans: Orvud
+      related_find: Otsi
+      related_heading: 'Seotud vestlused'
+    issues:
+      canonical_missing: 'Kanoonilist aadressi pole'
+      description_long: 'Kirjeldus on liiga pikk'
+      h1_multiple: 'Mitu peamist pealkirja'
+      images_no_alt: 'Ilma alt tekstita pildid'
+      noindex: 'Otsingust peidetud'
+      title_long: 'Pealkiri on liiga pikk'
+      title_missing: 'Pealkirja pole'
+      title_short: 'Pealkiri on liiga lühike'
+    links:
+      all: 'Iga liik'
+      empty: 'Siin pole midagi parandada.'
+      ignore: Ignoreeri
+      missing_hits: Klikke
+      missing_last: 'Viimati nähtud'
+      missing_url: Aadress
+      restore: Taasta
+      show_active: 'Näita aktiivseid'
+      show_ignored: 'Näita ignoreerituid'
+    opportunities:
+      all_priorities: 'Iga tähtsus'
+      all_types: 'Iga liik'
+      audit_says: 'Audit:'
+      high: Kõrge
+      low: Madal
+      medium: Keskmine
+    page:
+      canonical: Kanooniline
+      canonical_other: '(teine lehekülg)'
+      canonical_self: '(see lehekülg)'
+      description: Kirjeldus
+      error: Viga
+      error_off_host: 'Mitte selles foorumis'
+      ms: '{ms} ms'
+      no_issues: 'Siin lehel pole midagi parandada.'
+      sd_none: Pole
+      structured_data: 'Struktureeritud andmed'
+      title: Pealkiri
+      url: Aadress
+      via_sitemap: Sisukaart
+    redirect:
+      mode: Millal
+      mode_always: Alati
+      save: 'Loo ümbersuunamine'
+      source: 'Vana aadress'
+      status: Liik
+      target: 'Uus aadress'
+    regressions:
+      col_before: Enne
+      col_kind: Mis
+      col_now: Nüüd
+      col_page: Lehekülg
+      empty: 'Midagi on läinud nihu.'
+      kind_broken: 'Lõpetas töötamise'
+      kind_score: 'Auditi skoor kukkus'
+      kind_visibility_clicks: 'Otsingu klikid kukkusid'
+    rules:
+      action_exclude: 'Jäta välja'
+      action_include: 'Kaasa ainult'
+      add_heading: 'Lisa reegel'
+      cancel: Loobu
+      col_pattern: Muster
+      delete: Kustuta
+      disable: 'Lülita välja'
+      edit: Muuda
+      edit_heading: 'Muuda reeglit'
+      enable: 'Lülita sisse'
+      enabled: 'Sisse lülitatud'
+      error: 'Seda reeglit ei saa salvestada.'
+      note: Märkus
+      pattern: Muster
+      save: 'Salvesta reegel'
+      scope_audit: Audit
+      test: Kontrolli
+      test_audit: 'Audit: {result}'
+      test_heading: 'Proovi aadressi'
+      test_indexnow: 'IndexNow: {result}'
+      type: Liik
+      type_exact: 'Täpne aadress'
+      type_regex: Regulaarväljend
+    search:
+      clicks_28: Klikke
+      col_clicks: 'Klikke (enne)'
+      col_impressions: Vaatamisi
+      col_page: Lehekülg
+      col_position: Asukoht
+      connect_heading: Ühenda
+      disconnect: 'Katkesta ühendus'
+      how_to_key: 'Kuidas ma saan võtme?'
+      impressions_28: Vaatamisi
+      inspect: Uuri
+      pages: Leheküljed
+      pages_seen: 'Otsinguandmetega lehed'
+      queries: Päringud
+      refresh: 'Värskenda kohe'
+      sitemaps: Sisukaart
+      sort_change: 'Suurim kukkumine'
+      sort_clicks: 'Enim klikke'
+      sort_impressions: 'Enim vaatamisi'
+      sort_position: 'Parim asukoht'
     sections:
+      ai: 'AI kirjeldused'
+      audit: 'Saidi audit'
       dashboard: Töölaud
+      diagnostics: Diagnostika
+      guide: Juhend
+      internal: 'Sisemised lingid'
       links: 'Lingi taastamine'
       opportunities: Võimalused
       rules: Reeglid
       search: Otsingukonsool
+      settings: Seaded
       speed: Kiirus
+    settings:
+      ai_daily_label: 'AI kirjeldused päeva kohta'
+      ai_enabled_label: 'AI kirjeldused'
+      ai_model_label: 'AI mudel'
+      audit_frequency_label: 'Alusta uut auditit'
+      frequency_daily: 'Iga päev'
+      frequency_manual: 'Ainult siis, kui ma käivitan'
+      frequency_monthly: 'Iga kuu'
+      frequency_weekly: 'Iga nädal'
+      max_pages_label: 'Lehekülgi auditi kohta'
+      pages_per_minute_label: 'Lehekülgi minutis'
+      related_count_help: 'Kuni 10.'
+      speed_schedule_off: 'Ainult siis, kui ma küsin'
+    speed:
+      again: Uuesti
+      col_page: Lehekülg
+      col_score: Skoor
+      cwv_average: 'Vajab parandamist'
+      cwv_fast: Hea
+      cwv_slow: Vilets
+      desktop: Töölaud
+      key_remove: 'Eemalda võti'
+      key_save: 'Salvesta võti'
+      mobile: Telefon
+      queued: 'Ootamas: {count}.'
+      whole_site: '(kogu sait)'
+  api:
+    rule_action_invalid: 'Vali mida reegel teeb.'
+    rule_pattern_required: 'Sisesta muster.'
+    rule_type_invalid: 'Vali reegli liik.'
+  forum:
+    related:
+      title: 'Seotud vestlused'

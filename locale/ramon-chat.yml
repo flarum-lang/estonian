@@ -4,4 +4,178 @@
 
 ramon-chat:
   api:
+    direct_channel_self: 'Ainult sina'
     message_empty: 'Tühja sõnumit ei saa saata.'
+  forum:
+    bookmarks:
+      remove: 'Eemalda järjehoidja'
+    channel:
+      accept_invite: 'Võta kutse vastu'
+      archived: 'See kanal on arhiveeritud.'
+      closed: 'See kanal on suletud. Uusi sõnumeid ei saa saata.'
+      decline_invite: 'Lükka tagasi'
+      edit: 'Muuda kanalit'
+      everyone: 'Kõigile avatud'
+      gone: 'Seda kanalit pole enam olemas'
+      invite_accepted: 'Liitusid kanaliga.'
+      invite_declined: 'Lükkasid kutse tagasi.'
+      invite_failed: 'Sellele kutsele ei saanud vastata.'
+      join: 'Liitu kanaliga'
+      join_failed: 'Ei saanud selle kanaliga liituda.'
+      join_hidden: 'Uuri kanalit'
+      join_to_post: 'Liitu kanaliga, et sõnumeid saata.'
+      leave: 'Lahku kanalist'
+      muted: Vaigistatud
+      new_message_announcement: '{username}: {message}'
+      pinned_messages: 'Kinnitatud sõnumid'
+      scroll_to_latest: 'Mine viimaste sõnumite juurde'
+      search_in_channel: 'Otsi sellest kanalist'
+      view_info: 'Kanali üksikasjad'
+    composer:
+      attach: 'Lisa fail'
+      cancel_edit: Loobu
+      editing: 'Sõnumi muutmine'
+      emoji: 'Sisesta emotikon'
+      insert_date: 'Sisesta kuupäev'
+      mention_all: 'Teavita iga liiget'
+      mention_here: 'Teavita kõiki siin'
+      placeholder: 'Sõnum kanalis {channel}'
+      remove_upload: 'Eemalda fail'
+      send: Saada
+      send_ctrl_enter: 'Saada (Ctrl+Enter)'
+      send_enter: 'Saada (Sisestusklahv)'
+      send_failed: 'Sinu sõnumi saatmine ebaõnnestus.'
+      sticker: 'Sisesta kleepekas'
+      sticker_none: 'Kleepekaid ei leitud.'
+      sticker_search: 'Otsi kleepekaid'
+      too_large: 'Fail on liiga suur.'
+      too_long_dismiss: OK
+      too_long_title: 'Sinu sõnum on liiga pikk.'
+      upload_failed: 'Üleslaadimine ebaõnnestus.'
+      uploading: 'Üles laadimine…'
+    duration:
+      hours: '{count}h'
+      minutes: '{count}m'
+      seconds: '{count}s'
+    edit_channel:
+      lifecycle: 'Kanali staatus'
+      saved: 'Kanalit on uuendatud.'
+      submit: 'Salvesta muudatused'
+      title: 'Kanali seaded'
+    error:
+      retry: 'Proovi uuesti'
+    flag:
+      detail: 'Mis iganes muu info moderaatoritele (valikuline)'
+      detail_placeholder: 'Seda näevad ainult moderaatorid.'
+      detail_required: 'Kirjuta moderaatoritele, mis on valesti'
+      failed: 'Teavituse saatmine ebaõnnestus.'
+      reason: 'Miks sa märgid selle sobimatuks?'
+      reasons:
+        harassment: Ahistamine
+        inappropriate: Kohatu
+        off_topic: Teemaväline
+        other: 'Midagi muud'
+        spam: Rämpspostitus
+      sent: 'Teavitus on saadetud. Moderaator heidab sellele pilgu peale.'
+      submit: 'Saada teada'
+      title: 'Sobimatu sõnum'
+    flags:
+      delete_message: 'Kustuta sõnum'
+      go_to: 'Mine sõnumite juurde'
+      resolved_by: '{moderator} lahendas selle'
+    lightbox:
+      close: Sulge
+      next: 'Järgmine pilt'
+      open_original: 'Ava algne'
+      previous: 'Eelmine pilt'
+    message:
+      bookmark: Järjehoidja
+      copy_link: 'Kopeeri link'
+      copy_text: Kopeeri
+      delete: Kustuta
+      delete_confirm: 'Kasutada see sõnum?'
+      deleted: 'See sõnum on kustutatud.'
+      deleted_by_moderator: 'Moderaator eemaldas selle sõnumi.'
+      deleted_by_named: '{username} eemaldas selle sõnumi.'
+      edit: Muuda
+      edited: muudetud
+      edited_at: 'muudetud {ago}'
+      flag: 'Sobimatu sõnum'
+      flagged: 'Teatasid sobimatust sõnumist'
+      like: Meeldib
+      pin: 'Kinnita sõnum'
+      pin_failed: 'Kinnituse muutmine ebaõnnestus.'
+      pinned: Kinnitatud
+      purge: 'Kustuta jäädavalt'
+      purge_failed: 'Selle sõnumi eemaldamine ebaõnnestus.'
+      quote_in_discussion: 'Tsiteeri vestluses'
+      react: Reageeri
+      remove_bookmark: 'Eemalda järjehoidja'
+      reply: Vasta
+      reply_jump: 'Mine algse sõnumi juurde'
+      replying_to: 'Vastamine kasutajale {username}'
+      restore: Taasta
+      restore_failed: 'Sõnumi taastamine ebaõnnestus.'
+      select: Vali
+      show_ignored: Näita
+      system:
+        channel_archived: 'Kanal arhiveeriti.'
+        channel_closed: 'Kanal suleti.'
+        channel_reopened: 'Kanal avati uuesti.'
+        user_joined: '{username} liitus kanaliga.'
+        user_left: '{username} lahkus kanalist.'
+      unlike: 'Ei meeldi'
+      unpin: 'Eemalda sõnumi kinnitus'
+    new_channel:
+      cancel: Loobu
+      category: Kategooria
+      description: Kirjeldus
+      emoji: Motikon
+      failed: 'Kanali loomine ebaõnnestus.'
+      icon_kind: 'Emotikon või pilt'
+      icon_kind_to_emoji: 'Kasuta hoopis emotikoni'
+      icon_kind_to_image: 'Kasuta hoopis pilti'
+      image: Pilt
+      image_remove: 'Eemalda pilt'
+      image_upload: 'Laadi pilt üles'
+      message_length: 'Sõnumi pikkus'
+      message_length_custom: Kohandatud…
+      name: 'Kanali nimi'
+      name_placeholder: 'nt. üldine'
+      no_category: 'Kategooriat pole (kogu foorum)'
+      post_all: 'Kõik selles kanalis'
+      post_moderators: 'Ainult moderaatorid'
+      post_permission: 'Kes saavad sõnumeid saata'
+      private: Privaatne
+      public: Avalik
+      section_access: Ligipääs
+      section_behaviour: Käitumine
+      section_identity: Identiteet
+      slow_mode: 'Aeglane režiim'
+      slow_mode_off: Väljas
+      submit: 'Loo kanal'
+      visibility: 'Kes seda kanalit näevad'
+    new_direct:
+      submit: 'Alusta vestlust'
+      submit_group: 'Aluta grupivestlust'
+    schedule:
+      event_label: Sündmus
+      mode_always: 'Alati avatud'
+      mode_weekly: Nädalapäevadel
+      mode_window: 'Kuupäeval ja kellaajal'
+      timezone: Ajavöönd
+    sidebar:
+      back_to_channels: 'Tagasi kanalitesse'
+    stream:
+      jump_to_latest: 'Mine viimase juurde'
+      new_messages: 'Uued sõnumid'
+      today: Täna
+      yesterday: Eile
+    thread:
+      no_replies: 'Vastuseid pole veel. Ole esimene.'
+      tracking: Teavitused
+      tracking_always: Jälgimine
+      tracking_mentions: 'Ainult mainimised'
+      tracking_never: Vaigistatud
+    typing:
+      one: '{username} kirjutab…'

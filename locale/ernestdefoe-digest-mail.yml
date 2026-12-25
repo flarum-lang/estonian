@@ -3,8 +3,90 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-digest-mail:
+  admin:
+    frequency:
+      daily: Igapäevane
+      monthly: Igakuine
+      weekly: Iganädalane
+    integrations:
+      always_shown: 'Näidatakse alati'
+      extension_active: 'Lisaprogramm on aktiivne'
+      favorites_title: Lemmikvestlused
+      not_installed_or_disabled: 'Pole paigaldatud või välja lülitatud'
+      section_awards: Auhinnad
+      section_discussions: Vestlused
+      section_leaderboard: Edetabel
+      section_members: 'Uued liikmed'
+      section_stats: 'Kogukonna statistika'
+      status_active: Aktiivne
+      status_inactive: Mitteaktiivne
+    order:
+      move_down: 'Liiguta alla'
+      move_up: 'Liiguta üles'
+      order_saved: 'Järjekord on salvestatud'
+      saving: Salvestamine…
+    schedule:
+      midnight: (kesköö)
+      noon: '(lõuna ajal)'
+      timezones:
+        anchorage: Alaska
+        dubai: Dubai
+        helsinki: 'Helsingi / Kiiev'
+        honolulu: Hawaii
+        london: London
+        moscow: Moskva
+        sydney: Sydney
+    sections:
+      content_limits: 'Sisu limiidid'
+      email_style: 'E-posti stiil'
+      extension_integrations: 'Lisaprogrammi integratsioonid'
+      last_sent: 'Viimati saadetud'
+      queue_settings: 'Järjekorra seaded'
+      schedule: Ajakava
+      send_history: 'Saada ajalugu'
+    server:
+      copy_to_clipboard: 'Kopeeri lõikelauale'
+      crontab_li_unsure_1: ' Käivita '
+      crontab_li_unsure_label: 'Ebakindel?'
+      path_loading: laadimine…
+      queue_name_label: 'Järjekorra nimi'
+      sync_limit_200_label: '200+ tellijat'
+      sync_limit_500_label: '500+ tellijat'
+      sync_no_setup_1a: 'Flarumi vaikeväärtused '
+      worker_approach_label: 'Töötaja lähenemine:'
+    settings:
+      queue_delay_label: 'Töö viivitus (sekundites)'
+      queue_name_label: 'Päringu nimi'
+      saved: Salvestatud
+      timezone_label: 'Sinu ajavöönd'
+    stats:
+      col_datetime: 'Kuupäev ja kellaaeg'
+      col_frequency: Sagedus
+      col_sent: Saadetud
+      col_skipped: 'Vajele jäetud'
+      hide: Peida
+      last_sent_prefix: 'Viimati saadetud: '
+      loading: Laadimine…
+      loading_statistics: 'Statistika laadimine…'
+      never: 'Mitte kunagi'
+      next: Järgm
+      no_data_loaded: 'Andmeid pole laaditud.'
+      prev: Eelm
+      view: Vaata
+    tabs:
+      server: 'Serveri seaded'
+      settings: Seaded
+      stats: Statistika
+    token_checker:
+      checking_button: Kontrollimine…
+      created_label: 'Loodud: '
+      expires_label: 'Aegub: '
+      user_label: 'Kasutaja: '
   forum:
+    onboarding:
+      modal_dismiss: 'Ei aitäh'
     settings:
       frequency_daily: Igapäevane
       frequency_monthly: Igakuine
+      frequency_weekly: Iganädalane
       saved: Salvestatud
