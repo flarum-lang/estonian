@@ -23,7 +23,7 @@ fof-horizon:
       trim_monitored: 'Kärbi jälgitavaid töid'
       trim_monitored_help: "Seda tabelit kasutatakse Horizon töölaual jälgitud tööde näitamiseks.\n"
       trim_pending: 'Kärbi ootel olevaid töid'
-      trim_pending_help: "Seda tabelit kasutatakse Horizon töölaual ootel olevate tööde näitamiseks.\n"
+      trim_pending_help: 'Tööd, mis ootavad kauem, kui see veel käib, aga see töö pole enam nimekirjas.'
       trim_recent: 'Kärbi viimaseid teid'
       trim_recent_failed: 'Kärbi hiljutised ebaõnnestunud tööd'
       trim_recent_failed_help: "Seda tabelit kasutatakse Horizon töölaual viimaste ebaõnnestunud tööde näitamiseks.\n"

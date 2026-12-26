@@ -5,3 +5,19 @@
 ernestdefoe-backdrop:
   admin:
     overlay_none: Pole
+  api:
+    no_cover: 'Pole kaanepilti, mille paigutust muuta.'
+    unknown_preset: 'See taustapilt pole enam galeriis.'
+  forum:
+    edit_cover: 'Muuda taustapilti'
+  lib:
+    editor:
+      choose: 'Vali pilt'
+      empty: 'Vali pilt'
+      formats: 'JPGE, PNG, WebP või GIF.'
+      gallery: Galerii
+      gallery_label: 'Vali pilt galeriist'
+      remove: 'Eemalda taustapilt'
+      save: Salvesta
+      upload_own: 'Laadi üles enda oma'
+      zoom: Suurendus

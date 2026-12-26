@@ -5,7 +5,7 @@
 huseyinfiliz-stickiest:
   admin:
     settings:
-      stickiest_icon_help: 'Font Awesome ikooni klass (nt., fas fa-star)'
+      stickiest_icon_help: 'Vali ikoon või sisesta Font Awesome ikooni klass (nt., fas fa-star).'
   forum:
     sticky_modal:
       select_tags: 'Vali sildid'

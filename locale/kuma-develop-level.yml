@@ -4,4 +4,35 @@
 
 kuma-develop-level:
   admin:
+    add_level: 'Lisa tase'
+    col_color: Värv
+    col_fx: Eksklusiivne
+    col_icon: Ikoon
+    col_level: Tase
+    col_name: Nimi
+    delete_title: 'Kustuta see tase'
+    icons_enabled: 'Näita tasemete ees ikoone'
     levels_title: Tasemed
+    name_placeholder: 'Taesme nimi'
+    new_level: 'Uus tase'
+    reset: 'Taasta vaikeväärtused'
+  forum:
+    card_level: 'Tase {level}'
+    control_edit: 'Muuda taset'
+    modal_by_level: 'Määrab tase'
+    modal_save: Salvesta
+    modal_title: 'Muuta taset: {name}'
+    tip_max: MAKS
+  lib:
+    default_names:
+      active: Aktiivne
+      apprentice: Õpilane
+      elite: Eliit
+      expert: Ekspert
+      grandmaster: Suurmeister
+      legend: Legend
+      master: Meister
+      member: Liige
+      newbie: Uus
+      sovereign: Suverään
+    level_short: 'T.{level}'

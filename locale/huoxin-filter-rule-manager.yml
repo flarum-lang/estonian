@@ -4,11 +4,126 @@
 
 huoxin-filter-rule-manager:
   admin:
+    active: Aktiivne
     add_ruleset: 'Lisa reeglite komplekt'
+    cancel: Loobu
+    config_groups_label: 'Otsi gruppe'
+    config_words_label: 'Sõnu / Fraase'
+    delete: Kustuta
+    delete_success: 'Reeglite komplekt on kustutatud.'
+    discard_changes: 'Loobu muudatustest'
+    duplicate: 'Tee koopia'
+    edit: Muuda
+    edit_ruleset: 'Muuda reeglite komplekti'
+    export: Ekspordi
+    export_all: 'Ekspordi kõik'
+    headers:
+      active: Aktiivne
+      component: 'Komponendi klass'
+      display: Vaade
+      identifier: Identifikaator
+      label: Silt
+      name: Nimi
+      order: Järjekord
+      rules: Reeglid
+      runs: Käivitab
+      scope: Ulatus
+      status: Staatus
+      template: Mall
+      type: Liik
+    import: Impordi
+    import_override_mode: 'Kirjuta olemasolevad reeglite komplektid üle'
+    import_rulesets: 'Impordi reeglite komplekt'
+    inactive: Mitteaktiivne
+    interventions:
+      block: Blokeeri
+      info: Info
+      silent: Vaikne
+      warning: Hoiatus
+    keep_editing: 'Jätka muutmist'
+    modifiers:
+      multiple_selected: '{count} muutujat'
+      strip_mentions: 'Eemalda mainimised'
+    more_actions: 'Veel tegevusi'
+    move_down: 'Liiguta alla'
+    move_to_bottom: 'Liiguta alla'
+    move_to_top: 'Liiguta üles'
+    move_up: 'Liiguta üles'
+    post_contexts:
+      all: 'Kõik postitused'
+      discussion_start: 'Ainult uued vestlused (esimene postitus)'
+      reply: 'Ainult vastused'
+    preview: Eelvaade
+    preview_placeholder: 'Sinu sõnumit näidatakse siin.'
     registry_headers:
       global_tokens: Üldine
     registry_tabs:
+      modes: 'Näitamise režiimid'
       providers: 'Tingimuste pakkujad'
+      templates: 'Näita malle'
+    rule_builder:
+      add_rule: 'Lisa reegel'
+      and: JA
+      delete_rule: 'Kustuta reegel'
+      not: MITTE
+      or: VÕI
+      value_placeholder: Väärtus...
+    rule_scan_all: 'Leia kõik kattuvused'
+    ruleset_custom_bg_color: Taustavärv
+    ruleset_custom_color_clear: 'Taasta vaikeväärtused'
+    ruleset_custom_color_transparent: 'Tee läbipaistvaks'
+    ruleset_custom_icon: Ikoon
+    ruleset_custom_icon_color: 'Ikooni värv'
+    ruleset_custom_text_color: 'Teksti värv'
+    ruleset_custom_title: 'Kohandatud pealkiri'
+    ruleset_custom_title_placeholder: 'nt. Hoiatus!'
+    ruleset_display_mode: 'Näitamise režiim'
+    ruleset_display_template: 'Näitamise mall'
+    ruleset_intervention_type: Sekkumine
+    ruleset_is_active: 'Sisse lülitatud'
+    ruleset_message: Sõnum
+    ruleset_name: Nimi
+    ruleset_no_icon: Pole
+    ruleset_primary_tags: '=> flarum-tags.admin.tags.primary_heading'
+    ruleset_scope_tags: 'Sildi ID-d'
+    ruleset_scope_type: Rakendatakse
+    ruleset_secondary_tags: '=> flarum-tags.admin.tags.secondary_heading'
+    runs:
+      backend: Admin
+      both: 'Sait + Admin'
+      frontend: Sait
+      global: Üldine
+    save: Salvesta
+    save_error: 'Reeglite komplekti salvestamine ebaõnnestus. Vaata vigasid vormil'
+    save_success: 'Reeglite komplekt on salvestatud.'
+    scope_filters:
+      all: Kõik
+      global: Üldine
+      normal_post: 'Tavalised postitused'
+      private_post: 'Privaatne postitus'
+      tag: Sildiga
+    scopes:
+      global: 'Kõik postitused'
+      normal_post: 'Tavalised vestlused'
+      private_post: 'Privaatsed vestlused'
+      tag: 'Konkreetsed sildid'
+    section_general: Üldine
+    section_moderation: 'Modereerimise toimingud'
+    section_rules: Reeglid
+    section_scope: Ulatus
+    settings:
+      global_require_approval: 'Nõua heakskiitu'
+    settings_header: 'Üldised seaded'
     tabs:
       registry: Register
+      rulesets: Reeglitekomplekt
       settings: Seaded
+    unsaved_changes_title: 'Salvestamata muudatused'
+    upload_json: 'Laadi üles .json fail'
+  forum:
+    modal_ok: OK
+    modal_title_block: 'Postitus on blokeeritud'
+    modal_title_info: Infoks
+    modal_title_warning: Hoiatus
+    warning_modal_cancel: 'Mine tagasi ja muuda'
+    warning_modal_continue: 'Jätka sellegipoolest'

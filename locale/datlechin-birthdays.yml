@@ -11,7 +11,7 @@ datlechin-birthdays:
       date_format_help: 'Kasuta <a>dayjs</a> kuupäeva vormingut. Vaikimisi vormingu kasutamiseks jäta lahter tühjaks.'
       date_format_label: 'Kuupäeva vorming'
       date_none_year_label: 'Kuupäeva vorming ilma aastata'
-      min_age_help: 'Minimaalne vanus registreerimiseks'
+      min_age_help: 'Liikmed peavad olema vähemalt nii vanad. Rakendatakse alati, kui sünnipäev salvestatakse. Sisesta 0, et jätta välja ainult tulevikus olevad kuupäevad.'
       min_age_label: 'Minimaalne vanus'
       required_help: 'Selle valiku töötamiseks peab valik ''Luba liitumisel sünnipäeva määramine'' olema sisse lülitatud'
       required_label: 'Nõua sünnipäeva sisestamine'
