@@ -3,16 +3,35 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ekumanov-post-search:
+  admin:
+    settings:
+      authorQuickFilter: 'Kiire postituse autori filter'
+      authorQuickFilterHelp: 'Lisa iga postituse juhtnuppudele valik selle autori järgi filtreerida.'
+      dropdownAccess: 'Ligipääs vestluse rippmenüü kaudu'
+      dropdownAccessHelp: 'Näita vestluse juhtnuppude juures nuppu "Otsi vestlust".'
+      originalPosterBadge: 'Vestluse alustaja otsetee'
+      originalPosterBadgeHelp: 'Näita vestluse alustaja postituse kõrval silti "Vestluse alustaja". Sellel klikkimine käivitab selle kasutaja järgi filtreerimise.'
+      sideNavAccess: 'Ligipääs vestlusele külgmenüü kaudu'
+      sideNavAccessHelp: 'Näita vestluse külgribal nuppu "Otsi vestlusest".'
   forum:
     cannotGoToPost:
       action: 'Proovi filtrite tühjendamist'
+      message: 'Ei saa minna postitusele'
     discussionControls:
       searchInDiscussion: 'Otsi vestlust'
     post:
       opBadge: 'Vestluse alustaja'
+      opBadgeTooltip: 'Kliki, et näidata vastuseid ainult sellelt kasutajalt'
     postControls:
       authorFilter: 'Näita ainult vastuseid sellelt kasutajalt'
+    stream:
+      noResults: 'Ükski postitus selles vestluses ei vasta sellele päringule'
+      otherAuthorsGap: '{count, plural, one {Üks teise kasutaja postitus on peidetud} other {{count} teiste autorite postitust on peidetud}}'
+      unmatchedGap: '{count, plural, one {Üks filtrile mitte vastav postitus on peidetud} other {{count} filtrile mitte vastavat postitust on peidetud}}'
     toolbar:
       authorPlaceholder: 'Filtreeri autori järgi...'
       clear: 'Tühjenda filtrid'
+      close: 'Tühjenda filtrid ja sulge tööriistariba'
+      pin: 'Ava vestluses alati filtri tööriistariba'
       searchPlaceholder: 'Leia vestlusest...'
+      summary: 'Vastab {matching} / {total}'

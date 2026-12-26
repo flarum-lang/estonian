@@ -6,7 +6,15 @@ linkrobins-mobile-logo:
   admin:
     settings:
       custom_url_label: 'Kohandatud pildi aadress'
+      height_help: 'Kui kõrge on menüüribal olev logo. Vahemikus 16 kuni 64. Vaikeväärtus on 32.'
+      height_label: 'Kõrgus pikslites'
+      link_home_help: 'Lülita see välja, et näidata logo ilma, et see oleks link.'
+      link_home_label: 'Logole vajutamine viib avalehele'
+      position_label: 'Kus logo näidatakse'
+      position_left: 'Nuppudest vasakul'
+      position_right: 'Nuppudest paremal'
       source_custom: 'Kohandatud pilt'
+      source_favicon: 'Favicon (soovitatud)'
       source_label: 'Millist pilti näidata'
       source_logo: 'Foorumi logo'
       title: 'Mobiili logo'

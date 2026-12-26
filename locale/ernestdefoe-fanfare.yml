@@ -3,6 +3,65 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-fanfare:
+  admin:
+    looks:
+      art_emoji: Emoji
+      art_image: Pilt
+      choose_image: 'Vali pilt'
+      choose_sound: 'Vali helifail'
+      current_image: 'Praegune pilt'
+      current_sound: 'Praegune heli'
+      customize: Kohanda
+      customized: Kohandatud
+      effect: Efekt
+      effect_fireworks: Ilutulestik
+      effect_lanterns: Laternad
+      effect_snow: Lumi
+      emoji: Emoji
+      no_effect: 'Efekte pole'
+      preview: Eelvaade
+      save: Salvesta
+      saved: 'Välimus on salvestatud.'
+      scenes:
+        anniversary: 'Liitu aastapäevaga'
+        birthday: Sünnipäev
+        christmas: Jõulud
+        halloween: Halloween
+        newyear: Uusaasta
+        trophy: Eesmärk
+      sound: Heli
+      sound_upload: Helifail
+      subtitle: Alampealkiri
+      title: 'Kohanda: {name}'
+      title_label: Pealkiri
+      tune_birthday: 'Palju õnne sünnipäevaks'
+      tune_christmas: Jõulumeloodia
+      uploading: Üleslaadimine…
+    milestones:
+      at: Number
+      discussions: Vestluseid
+      heading: Eesmärgid
+      members: Liiget
+      pick_tag: 'Vali silt'
+      posts: Postitust
+      title: Pealkiri
+    occasions:
+      christmas: Jõulud
+      forum: 'Foorumi sünnipäev'
+      halloween: Halloween
+    settings:
+      courses_heading: 'Kursuste lõpetamine'
+      effects_heading: 'Efektid ja helid'
+      intensity: Intensiivsus
+      intensity_full: Täielik
+      intensity_subtle: Tagasihoidlik
+      next: Järgmine
+      people_heading: Inimesed
+      preview: Eelvaade
+      shift_0: Kuupäeval
+      shift_minus: '1 päev enne'
+      shift_plus: '1 päev hiljem'
+      timezone: Ajavöönd
   api:
     upload_missing: 'Vali fail, mida üles laadida.'
   forum:
@@ -19,24 +78,49 @@ ernestdefoe-fanfare:
       visibility_1: 'Liikmed näevad päeva'
       year: 'Aasta (valikuline)'
     stage:
+      anniversary_title: 'Head aastapäeva, {name}!'
+      anniversary_year: 'aasta foorumis {forum}'
+      anniversary_years: 'aastat foorumis {forum}'
       birthday_name: '{name}!'
       birthday_small: 'Palju õnne sünnipäevaks,'
+      christmas_from: 'Saatja: {forum}'
+      christmas_title: 'Häid jõule!'
+      christmas_to: 'Saaja: {name}'
       close: Sulge
+      contest_best: 'Parim {name}'
+      contest_place_1: '1. koht võistluses {contest}'
+      contest_place_2: '2. koht võistluses {contest}'
+      contest_place_3: '3. koht võistluses {contest}'
       contest_title: 'Hea töö, {name}!'
+      course_sample: 'Flarumi tutvustus'
+      course_sub: 'Lõpetasid kursuse {course}'
+      course_title: 'Õnnitlused, {name}!'
       lunar_animals:
         dog: Koer
         dragon: Draakon
+        goat: Kitse
         horse: Hobune
         monkey: Ahv
         pig: Siga
         rabbit: Jänes
+        rat: Roti
         rooster: Kukk
         snake: Madu
         tiger: Tiiger
+      lunar_year: '{animal} aasta · {year}'
       make_a_wish: 'Tee soov'
+      milestone_posts: '{count} postitust!'
+      nye_title: 'Head uut aastat!'
+      nye_year: 'Teretulemast aastasse {year}'
       open_it: 'Ava see'
       open_present: 'Ava kingitus'
+      opened: 'Häid jõule, {name}!'
+      sound_off: 'Heli on välja lülitatud'
+      turn_sound_off: 'Lülita heli välja'
+      turn_sound_on: 'Lülita heli sisse'
       view_certificate: 'Vaata sertifikaati'
+      view_results: 'Vaata tulemusi'
+      wished_by_only: '{names} soovib sulle'
     widget:
       anniversaries: Aastapäevad
       congratulate_label: 'Õnnitle kasutajat {name}'

@@ -63,6 +63,7 @@ fof-reactions:
         react_own_posts_help: 'Kui see on sisse lülitatud, siis võib kasutaja (sõltuvalt õigustest) reageerida omaenda postitustele. Kui sa ei soovi, et kasutajad saaksid omaenda postitustele reageerida, siis lülita see valik välja.'
         react_own_posts_label: 'Kasutajad võivad reageerida omaenda postitustele,'
         save_settings: 'Salvesta seaded'
+        show-reaction-times: 'Näita kui inimesed reageerisid'
     permissions:
       delete_post_reactions_label: 'Kustuta reageeringud postitustele'
       react_messages_label: 'Sõnumitele reageerimine'

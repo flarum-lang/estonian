@@ -33,5 +33,12 @@ forumaker-magicslider:
       section_desktop: Töölaud
       section_mobile: Mobiil
       section_slides: Slaidid
+      theme_clear: 'Eemalda see versioon'
+      theme_dark: 'Tume teema'
+      theme_dark_placeholder: 'Tumeda teema pildi URL'
+      theme_help: 'Valikuline. Need pildid asendavad peamise pildi vastavas teemas'
+      theme_light: 'Hele teema'
+      theme_light_placeholder: 'Heleda teema pildi URL'
+      theme_versions: 'Heleda ja tumeda teema versioonid'
       upload: Fail
       upload_error: 'Pildi üleslaadimine ebaõnnestus'
