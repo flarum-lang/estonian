@@ -80,7 +80,7 @@ CHANGELOG
 * [`ernestdefoe/backdrop`](https://github.com/ernestdefoe/backdrop) (32 added, 70% complete)
 * [`ernestdefoe/bingo`](https://github.com/ernestdefoe/bingo) (72 added, 40% complete)
 * [`ernestdefoe/bouncer`](https://github.com/ernestdefoe/bouncer) (59 added, 24% complete)
-* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (117 added, 49% complete)
+* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (117 added, 43% complete)
 * [`ernestdefoe/corkboard`](https://github.com/ernestdefoe/corkboard) (182 added, 43% complete)
 * [`ernestdefoe/curio`](https://github.com/ernestdefoe/curio) (15 added, 4% complete)
 * [`ernestdefoe/digest-mail`](https://github.com/ernestdefoe/digest-mail) (69 added, 12% complete)
@@ -180,7 +180,7 @@ CHANGELOG
 * [`tryhackx/flarum-cover-studio`](https://github.com/TryHackX/flarum-cover-studio) (7 added, 2% complete)
 * [`tryhackx/flarum-homepage-blocks`](https://github.com/TryHackX/flarum-homepage-blocks) (12 added, 1% complete)
 * [`tryhackx/flarum-magnet-link`](https://github.com/TryHackX/flarum-magnet-link) (23 added, 1 changed, 10% complete)
-* [`tryhackx/flarum-thumb-sliders`](https://github.com/TryHackX/flarum-thumb-sliders) (30 added, 8 changed, 54% complete)
+* [`tryhackx/flarum-thumb-sliders`](https://github.com/TryHackX/flarum-thumb-sliders) (34 added, 13 changed, 57% complete)
 * [`tryhackx/flarum-topic-rating`](https://github.com/TryHackX/flarum-topic-rating) (59 added, 1 changed, 29% complete)
 * [`yippy/flarum-ext-auth-ldap`](https://github.com/Yippy/flarum-ext-auth-ldap) (7 added, 80% complete)
 
