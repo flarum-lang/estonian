@@ -51,6 +51,9 @@ flarum-classifieds:
       select_category: 'Vali kategooria {name}'
       title: Kuulutused
     seller:
+      last_seen: 'Viimati nähtud {time}'
+      listings: '{count, plural, =0{No listings} one {1 kuulutus} other {# kuulutust}}'
+      member_since: 'Liige alates {time}'
       title: Müüja
     start_listing:
       continue_button: Jätka
@@ -58,3 +61,11 @@ flarum-classifieds:
     uploader:
       add: Lisa
       remove: Eemalda
+  lib:
+    labels:
+      iso: ISO
+      trade: VAHETUS
+    statuses:
+      active: Aktiivne
+      completed: Lõpetatud
+      sold: Müüdud

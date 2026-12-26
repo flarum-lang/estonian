@@ -4,7 +4,104 @@
 
 ernestdefoe-moments:
   admin:
+    permissions:
+      post: 'Hetkede postitamine'
+      reply: 'Hetkedele vastamine'
+      upload: 'Lisa hetkedele fotosid ja videosid'
+      view: 'Hetkede vaatamine'
     settings:
       default_privacy: 'Kes uut momenti vaikimisi näeb'
+      giphy_key: 'GIPHY API võti'
       privacy_private: 'Ainult mina'
       privacy_public: Kõik
+    widgets:
+      latest: 'Viimaed hetked'
+  api:
+    bad_reaction: 'See reaktsioon pole saadaval.'
+    too_large: 'See fail on liiga suur.'
+  forum:
+    card:
+      bookmark: Järjehoidja
+      bookmarked: 'Järjehoidja on lisatud.'
+      delete: Kustuta
+      deleted: Kustutatud.
+      deleted_user: '[kustutatud]'
+      edit: Muuda
+      edited: Muudetud
+      hidden: Peidetud
+      hide: Peida
+      link_copied: 'Link on kopeeritud.'
+      lock: 'Lukusta vastused'
+      more: Veel
+      quote: Tsiteeri
+      react: Reageeri
+      reply: Vasta
+      repost: 'Postita uuesti'
+      repost_now: 'Postita uuesti'
+      reposted: 'Uuesti postitatud'
+      share: 'Kopeeri link'
+      unbookmark: 'Eemalda järjehoidja'
+      unhide: Näita
+    composer:
+      add_media: 'Lisa fotod ja videod'
+      cancel: Loobu
+      post: Üpstita
+      privacy: 'Kes saavad seda näha'
+      quote_placeholder: 'Lisa kommentaar…'
+      record_voice: 'Salvesta helimärge'
+      remove_attachment: Eemalda
+      reply: Vasta
+      reply_placeholder: 'Kirjuta vastus…'
+      reply_to: 'Vasta kasutajale {name}…'
+      repost: 'Postita uuesti'
+      save: Salvesta
+    embed:
+      by: 'kasutajalt {name}'
+      discussion: Vestlus
+      post: Postitus
+      user: Liige
+    feed:
+      more: 'Laadi rohkem'
+    gifs:
+      close: Sulge
+      gif: GIF
+      none: 'GIF-i ei leitud.'
+    media:
+      close: Sulge
+      next: Järgmine
+      open: 'Vaata täis suuruses'
+      previous: Eelmine
+      video: Video
+      voice_note: Helimärge
+    privacy:
+      followers: 'Ainult jälgijad'
+      private: 'Ainult mina'
+      public: Kõik
+    replies:
+      label: Vastuseid
+      more: 'Rohkem vastuseid'
+      recent: Viimased
+      sort: 'Sorteeri vastuseid'
+    report:
+      inappropriate: Kohatu
+      off_topic: Teemaväline
+      off_topic_help: 'Ei kuulu siia.'
+      other: 'Midagi muud'
+      spam: Rämpspostitus
+      spam_help: 'Reklaam, kordamine või soovimatu postitus.'
+    tabs:
+      bookmarks: Järjehoidjad
+      everyone: Kõik
+      following: Jälgimine
+      mine: Minu
+      topic: Teema
+    voice:
+      close: Sulge
+      recording: Salvestamine…
+      stop: Peata
+    widgets:
+      limit: 'Kui palju näidata'
+      media: 'Jagatud foto või video'
+      no_topics: 'Teemasid pole.'
+      posted: Postitatud.
+      topics: 'Populaarsed teemad'

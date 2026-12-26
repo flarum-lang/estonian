@@ -3,8 +3,105 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-predictions:
+  admin:
+    permissions:
+      create: 'Ennustuste avamine'
+      pick: 'Ennustuste valimine'
+      view: 'Ennustuste vaatamine'
+    season:
+      end: 'Lõpeta see hooaeg'
+      heading: Hooaeg
+      next_default: 'Hooaeg {number}'
+      next_name: 'Järgmise hooaja nimi'
+      past: '{name}: {from} kuni {to}'
+    settings:
+      nav: 'Näita ennustusi külgribal'
+      oracle_group_none: 'Gruppi pole'
   forum:
+    board:
+      current: '{name} (nüüd)'
+      how: 'Kuidas punktide andmine töötab'
+      season: Hooaeg
+    card:
+      answer: Vastus
+      answer_was: 'Vastus:'
+      change_guess: 'Muuda minu pakkumist'
+      closest: 'Lähimad pakkumised'
+      copy_link: 'Kopeeri link'
+      correct: 'Paranda tulemust'
+      delete: Kustuta
+      deleted: 'Ennustus on kustutatud.'
+      edit: Muuda
+      guess_placeholder: 'Sinu pakkumine'
+      kind:
+        choice: 'Mitu valikut'
+        number: 'Lähim number'
+        yesno: 'Jah või ei'
+      lock_in: 'Lukusta minu pakkumine'
+      'no': Ei
+      settle: 'Lahenda see'
+      status:
+        settled: Lahendatud
+      withdraw: 'Võta minu valik tagasi'
+      'yes': Jah
+      you: 'Sinu pakkumine'
+      your_guess: 'Sinu pakkumine'
+      your_guess_is: 'Sinu pakkumine: {value}'
+    composer:
+      add: Ennustus
+    discussion:
+      add: 'Lisa ennustus'
+    errors:
+      predictions_bad_option: 'Tee üks valikutest.'
+      predictions_bad_type: 'Vali ennustuse liik.'
+      predictions_bad_value: 'Sisesta number.'
+      predictions_gone: 'See ennustus kustutati.'
+    form:
+      add_choice: 'Lisa valik'
+      choice_label: 'Valik {number}'
+      choices: Valikud
+      created: 'Sinu ennustus on avatud.'
+      details: 'Üksikasjad (valikuline)'
+      edit_title: 'Muuda ennustust'
+      kind: Liik
+      kind_help:
+        choice: 'Vali üks või mitu vastust'
+        number: 'Lähim pakkumine võidab'
+        yesno: 'Kas see juhtub või mitte='
+      question: Küsimus
+      question_placeholder: 'Kes võidab tänase jalgpalli mängu?'
+      remove_choice: 'Eemalda see valik'
+      save: 'Salvesta muudatused'
+      saved: Salvestatud.
+      title: 'Uus ennustus'
+      unit: 'Ühik (valikuline)'
     nav: Ennustused
     page:
+      all: 'Kõik ennustused'
+      filter:
+        picked: 'Need, kes valisid'
+      filter_label: Näita
+      load_more: 'Laadi rohkem'
       new: 'Uus ennustus'
+      tabs:
+        leaderboard: Edetabel
+        locked: 'Ootab tulemust'
+        open: Avatud
       title: Ennustused
+    settle:
+      answer: 'Vastus ({unit})'
+      title: 'Lahenda see'
+      voided: Tühistatud.
+      which: 'Mis juhtus?'
+    single:
+      more: 'Näita rohkem'
+      nobody: 'Keegi ei valinud seda.'
+      none: 'Keegi pole veel midagi valinud.'
+      who: 'Kes valis mida'
+    time:
+      days_hours: '{days}d {hours}h'
+      hours_minutes: '{hours}h {minutes}m'
+      minutes: '{minutes}m'
+      soon: 'alla minuti'
+  lib:
+    oracle: Oraakel

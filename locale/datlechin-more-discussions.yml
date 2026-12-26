@@ -5,20 +5,20 @@
 datlechin-more-discussions:
   admin:
     settings:
-      block_name_help: 'Bloki nimi (vaikimisi <code>Viimased vestlused</code>)'
-      block_name_label: 'Blokeeri nimi'
+      block_name_help: 'Jäta tühjaks, kui soovid kasutada "Viimased vestlused".'
+      block_name_label: Päis
       discussion_limit_help: 'Näidatavate vestluste arv (vaikimisi <code>5</code>)'
-      discussion_limit_label: 'Vestluse limiit'
-      discussion_related_help: 'Otsi seotud tulemusi vestluse pealkirjade järgi. <b>Hoiatus:</b> see võib mõjutada sinu saidi kiirust, eriti, kui sul on suur foorum. Selle lahendamiseks võid kasutada seda valikut koos lisaprogrammiga <b>clarkwinkelmann/flarum-ext-scout</b>.'
-      discussion_related_label: 'Seotud tulemused'
-      filter_by_help: 'Filtreeri vestlusi (vaikimisi <code>viimased</code>)'
-      filter_by_label: Filtreeri
+      discussion_limit_label: 'Vestluste arv'
+      discussion_related_help: 'Näita ainult vestlusi, mille pealkiri vastab otsingule. See võib suurtes foorumites aeglane olla.'
+      discussion_related_label: 'Seotud vestlused'
+      filter_by_help: 'Trendikad ja enim vastuseid nõuab lisaprogrammi FoF Gamification.'
+      filter_by_label: Sorteeri
       filter_dropdown:
-        hot: 'Trendikas (nõutud lisaprogramm fof/gamification)'
+        hot: Trendikas
         latest: Viimased
         newest: Uusimad
         oldest: Vanimad
         top: Üles
-        votes: 'Ülespoole hääletamised (nõutud lisaprogramm fof/gamification)'
+        votes: 'Enim hääli'
   forum:
     block_default_name: 'Viimased vestlused'

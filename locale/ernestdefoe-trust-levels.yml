@@ -3,6 +3,67 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-trust-levels:
+  admin:
+    dashboard:
+      cleared_status:
+        cleared: Tühjendatud
+        clearing: Tühjendamine
+        failed: Ebaõnnestus
+      cleared_title: 'Tühjendatud automaatselt'
+      event:
+        edit_held: 'Muuda ooteseisundit'
+        locked: Lukustatud
+        silenced: Ootel
+        unlocked: 'Lukustus eemaldatud'
+      reason:
+        quiet: 'vähem aktiivne'
+        staff: 'personali poolt'
+      recent_empty: 'Muudatusi pole veel.'
+      run_now: 'Käivita kohe'
+      waiting_title: 'Ootab heakskiitu'
+    levels:
+      create_groups: 'Loe taseme grupid'
+      group: Grupp
+      name: Nimi
+      no_group: 'Gruppi pole'
+      window: '(viimased 100 päeva)'
+    limits:
+      limit: Limiit
+      messages_day: 'Privaatsed sõnumid päevas'
+      none: 'limiiti pole'
+    req:
+      likes_given: 'Meeldimisi antud'
+      likes_received: 'Meeldimisi saadud'
+      posts_read: 'Loetud postitusi'
+      read_minutes: 'Minuteid lugemas'
+    tabs:
+      dashboard: Töölaud
+      integrations: 'Muud lisaprogrammid'
+      levels: Tasemed
+      spam: Rämpspostitus
+  forum:
+    history:
+      locked: 'Tase on lukustatud'
+      reason_ham: ' (tegelik inimene)'
+      reason_quiet: ' (viimasel ajal vähem aktiivne)'
+      reason_review: ' (konto on ülevaatamisel)'
+      reason_staff: ' (määratud personali poolt)'
+      reason_unsure: ' (pole selget hinnangut)'
+      unlocked: 'Tase on avatud'
+    modal:
+      level: Tase
+      lock: 'Lukusta sellel tasemel'
+      now: 'Praegu {level}'
+      save: Salvesta
+    page:
+      change: 'Muuda taset'
+      confirm_spam: 'Kinnita rämpspostitus'
+      history_title: Ajalugu
+      ladder_label: 'Usalduse tasemed'
+      level_number: 'Tase {level}'
+      locked: Lukustatud
+      since: 'alates {date}'
+      title: 'Usalduse tase'
   lib:
     levels:
       0: Uus

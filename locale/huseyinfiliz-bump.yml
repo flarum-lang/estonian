@@ -4,5 +4,41 @@
 
 huseyinfiliz-bump:
   admin:
+    absorber_tags_label: 'Rakenda siltidele'
+    group_override_modal:
+      add_title: 'Lisa grupi ülekirjutus'
+      cancel: Loobu
+      custom_value: 'Kohandatud väärtus:'
+      edit_title: 'Muuda grupi ülekirjutust'
+      save: 'Salvesta ülekirjutus'
+      select_group: 'Vali grupp'
+    group_overrides:
+      edit: Muuda
+      remove: Eemalda
+      unlimited: Piiramatu
+      using_global: '(kasutatakse vaikeväärtust)'
+    manual_bump_tags_label: 'Saadaval siltides'
+    recent_bumps:
+      loading: Laadimine...
+      showing: 'Näitatakse {count} tegevust'
+      system: Süsteem
+      type_auto: Automaatne
+      type_manual: Käsitsi
+      untitled: 'Pealkirjata vestulused'
+      view_discussion: 'Vaata vestlust'
+    select_groups_modal:
+      cancel: Loobu
+      no_groups: 'Ühtegi gruppi pole saadaval'
+      no_groups_selected: 'Ühtegi gruppi pole valitud'
+      save: Salvesta
+      select_button: 'Vali grupid'
+      title: 'Vali grupid'
     stats:
+      active: Aktiivne
+      inactive: Mitteaktiivne
       week_bumps: 'See nädal'
+    tabs:
+      group_overrides: 'Grupi ülekirjutused'
+      recent_bumps: 'Viimane tegevus'
+  forum:
+    bump_disabled: 'Välja lülitatud'
