@@ -62,6 +62,8 @@ datitisev-backup:
         host:
           description: 'FTP hostinimi, nt: <em>ftp.sinudomeen.ee</em>.'
           label: 'Kaugarvuti nimi'
+        passive:
+          toggle: 'Passiivne režiim'
         password:
           description: 'FTP serveri parool.'
           label: Parool
@@ -101,6 +103,16 @@ datitisev-backup:
           description: 'Määra kohalik kaust, kuhu varukoopiad salvestada.'
           label: Sihtkoht
       name_label: 'Asukoha nimi'
+      sftp:
+        host: '=> datitisev-backup.admin.adapter-settings-modal.ftp.host'
+        password: '=> datitisev-backup.admin.adapter-settings-modal.ftp.password'
+        port:
+          label: Port
+        root: '=> datitisev-backup.admin.adapter-settings-modal.ftp.root'
+        timeout: '=> datitisev-backup.admin.adapter-settings-modal.ftp.timeout'
+        use-agent:
+          toggle: 'Kasutaja agent'
+        username: '=> datitisev-backup.admin.adapter-settings-modal.ftp.username'
       title: 'Seadista {adapter}'
     adapters:
       aliyun: 'Alibaba Cloud (Aliyun)'

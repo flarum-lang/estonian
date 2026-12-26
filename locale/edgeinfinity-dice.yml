@@ -3,5 +3,29 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 edgeinfinity-dice:
-  forum:
+  admin:
+    background: Taust
+    dark: 'Tume teema'
+    effect_negative: Negatiivne
     effect_normal: Tavaline
+    effect_positive: Positiivne
+    effect_repeat: 'Korratud numbrid'
+    effect_zero: 'Null'
+    icon: Ikoon
+    icon_font: 'Font Awesome'
+    icon_font_value: 'Font Awesome klassid'
+    icon_image: 'Tavaline pilt'
+    icon_image_value: 'Pildi URL (/kaust või https://…)'
+    icon_type: 'Ikooni liik'
+    inherit: Päri
+    light: 'Hele teema'
+    rules: 'Reeglid ja efektid'
+    specialNumbers: Erinumbrid
+    text: Tekst
+  forum:
+    edited: Muudetud
+    effect_negative: Negatiivne
+    effect_normal: Tavaline
+    effect_positive: Positiivne
+    effect_special: Erinumbrid
+    effect_zero: 'Null'

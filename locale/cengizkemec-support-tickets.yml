@@ -4,7 +4,157 @@
 
 cengizkemec-support:
   admin:
+    categories:
+      add: 'Lisa kategooria'
+      cancel: Loobu
+      confirm_delete: 'Oled sa kindel, et soovid {name} kustutada?'
+      create: 'Loo kategooria'
+      created: 'Kategooria on loodud.'
+      delete: Kustuta
+      delete_error: 'Kategooria kustutamine ebaõnnestus.'
+      deleted: 'Kategooria on kustutatud.'
+      department_none: '— Osakonda pole —'
+      field_active: Aktiivne
+      field_department: Osakond
+      field_description: Kirjeldus
+      field_name: Nimi
+      position: Asukoht
+      save_error: 'Kategooria salvestamine ebaõnnestus.'
+      title: 'Piletite kategooriad'
+    departments:
+      add: 'Lisa osakond'
+      cancel: Loobu
+      create: 'Loo osakond'
+      created: 'Osakond on suletud.'
+      delete: Kustuta
+      delete_error: 'Osakonna kustutamine ebaõnnestus.'
+      field_active: Aktiivne
+      field_description: Kirjeldus
+      field_name: Nimi
+      member_add: Lisa
+      member_added: Lisatud
+      member_remove: Eemalda
+      members: Liige
+      members_cancel: Loobu
+      members_count: '{count} liiget'
+      members_label: 'Valitud liikmed'
+      members_none: 'Liikmeid pole'
+      members_save: 'Salvesta liikmed'
+      members_save_error: 'Liikmete salvestamine ebaõnnestus.'
+      members_saved: 'Osakonna liikmed on salvestatud.'
+      members_search_empty: 'Kasutajaid ei leitud.'
+      members_title: 'Liikmed — {name}'
+      option_inactive: '{name} (mitteaktiivne)'
     email_notifications: 'E-posti teavitused'
+    forms:
+      add: 'Lisa väli'
+      cancel: Loobu
+      category_all: 'Iga kategooria'
+      create: 'Loo väli'
+      created: 'Väli on loodud.'
+      delete: Kustuta
+      deleted: 'Väli on kustutatud.'
+      edit: Muuda
+      field_active: Aktiivne
+      field_label: Sildid
+      field_name: Võti
+      field_options: Valikud
+      field_required: Nõutud
+      field_type: Liik
+      position: Järjekord
+      save: 'Salvesta väli'
+      title: 'Pileti vormi väljad'
+      type:
+        checkbox: Märkekastid
+        date: Kuupäev
+        email: E-post
+        number: Arv
+        radio: Raadionupud
+        text: 'Lühike tekst'
+        textarea: 'Pikk tekst'
+        url: URL
+      updated: 'Välja on uuendatud.'
     settings: Seaded
     staff_group: 'Klienditoe grupp'
     title: 'Kasutajatoe piletid'
+    webhooks:
+      format_discord: Discord
+      format_generic: 'Üldine JSON'
+      format_teams: 'Microsoft Teams'
+      include_content: 'Kaasa sõnumi sisu'
+      new_ticket: 'Uued piletid'
+      test: 'Saada testisõnum'
+      ticket_reply: 'Uued vastused'
+  forum:
+    assigned_to: 'Määratud kasutajale'
+    attachment: 'Lisatud fail'
+    back_to_support: 'Tagasi toe juurde'
+    category: Kategooria
+    category_none: 'Vali kategooria'
+    close_ticket: Sulge
+    create: 'Loo pilet'
+    delete_ticket: 'Kustuta pilet'
+    deleted: 'Pilet on kustutatud.'
+    department: Osakond
+    details: Üksikasjad
+    empty_title: 'Pileteid pole veel'
+    error_reply: 'Vastuse saatmine ebaõnnestus.'
+    field_required: 'See väli on nõutud.'
+    guest_login: 'Logi sisse'
+    guest_register: Liitu
+    mark_resolved: 'Märgi lahendatuks'
+    message: Sõnum
+    meta_title_text: Kasutajatugi
+    my_tickets: 'Minu piletid'
+    nav_item: Kasutajatugi
+    new_ticket: 'Uus pilet'
+    priority:
+      critical: Kriitiline
+      high: Kõrge
+      low: Madal
+      medium: Keskmine
+    priority_label: Tähtsus
+    remove_attachment: 'Eemalda lisatud fail'
+    reopen: 'Ava uuesti'
+    reply: Vasta
+    reply_placeholder: 'Kirjuta vastus...'
+    send_reply: 'Saada vastus'
+    staff: Personal
+    staff_panel: 'Personali toimingud'
+    stat_closed: Suletud
+    stat_open: Avatud
+    stat_total: Kokku
+    status:
+      answered: Vastatud
+      closed: Suletud
+      new: Uus
+      pending: Ootel
+      resolved: Lahendatud
+    status_label: Staatus
+    subject: Pealkiri
+    subject_placeholder: 'Kirjelda lühidalt oma probleemi'
+    tab_all: Kõik
+    tab_closed: Suletud
+    tab_open: Avatud
+    unassigned: Määramata
+    unknown_user: 'Tundmatu kasutaja'
+    upload: 'Laadi üles'
+    upload_done: 'Üles laetud'
+    upload_failed: 'Üleslaadimine ebaõnnestus. Palun proovi uuesti.'
+    upload_too_large: 'See fail on liiga suur. Maksimaalne suurus on 5 MB.'
+    uploading: Üleslaadimine...
+  webhook:
+    fields:
+      category: Kategooria
+      department: Osakond
+      'no': Ei
+      none: —
+      priority: Tähtsus
+      status: Staatus
+      'yes': Jah
+    view_ticket: 'Vaata piletit'
+core:
+  email:
+    notification:
+      types:
+        newTicket: 'Uus kasutajatoe pilet'

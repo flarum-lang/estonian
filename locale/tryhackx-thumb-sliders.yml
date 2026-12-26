@@ -34,30 +34,55 @@ tryhackx-thumb-sliders:
       title: 'Varupiltide kogu'
       upload_button: 'Laadi pilt üles'
       uploading: Üleslaadimine…
+    sections:
+      elsewhere: 'Muud kohad'
+      motion: 'Piltide muutmine'
+      own: 'Väiksed koopiad selles serveris'
+      tags: Kategooriad
+      which: 'Millist pilti nädiatakse'
     settings:
-      autoplay_speed_help: 'Aeg slaideri slaidide üleminekute vahel millisekundites.'
+      autoplay_speed_help: '1000 kuni 10000.'
       autoplay_speed_label: 'Automaatse esitamise kiirus (ms)'
       enabled_help: 'Näita pisipiltide slaidereid vestluste nimekirjas.'
-      enabled_label: 'Lülita pisipildi slaiderid sisse'
+      enabled_label: 'Näita pisipilte'
       fallback_mode_custom: 'Kohandatud üleslaaditud pilt'
       fallback_mode_default: 'Sisseehitatud kohahoidja'
       fallback_mode_help: 'Vali, mida näidatakse, kui vestlusel pole kasutatavat pilti või kui pildi laadimine ebaõnnestub.'
       fallback_mode_label: 'Varuvariant kui pilti pole saadaval'
       fallback_mode_none: 'Pisipilti pole (sisu liigub vasakule)'
+      image_domains_label: 'Lubatud serverid'
+      image_sources_all: 'Igal pool'
+      image_sources_local: 'Ainult selles foorumis'
       max_images_help: 'Maksimaalne piltide arv, mida slaideris näidatakse (maks. 20).'
-      max_images_label: 'Maksimaalne piltide arv vestluse kohta'
+      max_images_label: 'Pilte vestluse kohta'
       max_img_size_help: 'Jäta välja pildid, mille laius või kõrgus on suurem kui see väärtus.'
-      max_img_size_label: 'Maks. pildi mõõdud (pikslites)'
-      min_img_size_help: 'Jäta välja pildid, mille laius või kõrgus on väiksem kui see väärtus.'
-      min_img_size_label: 'Min. pildi mõõt (pikslites)'
-      slider_width_help: 'Pisipildi slaideri laius. Kõrgus on automaatne (küljesuhe on 2:3).'
-      slider_width_label: 'Slaideri laius (pikslites)'
+      max_img_size_label: 'Jäta vahele pildid, mis on suuremad kui (pikslit)'
+      min_img_size_help: 'Peidab ikoonid ja nupud.'
+      min_img_size_label: 'Jäta vahele pildid, mis on väiksemad kui (pikslit)'
+      motion_always: 'Muuda kogu aeg'
+      motion_desktop_label: Arvutis
+      motion_mobile_label: Telefonil
+      motion_never: 'Ära muuda kunagi'
+      phone_width_help: '40 kuni 129.'
+      poster_view_off: Väljas
+      ratio_16x9: 'Laiu (16:9)'
+      ratio_1x1: 'Ruut (1:1)'
+      ratio_2x3: 'Poster (2:3)'
+      ratio_label: Kuju
+      search_thumb_label: 'Pilt otsingu aknas'
+      slider_width_help: '50 kuni 400.'
+      slider_width_label: 'Laius arvutis (pikslites)'
+      tags_enabled_label: 'Näita ainult pisipilte'
     support:
       button: 'Toeta arendamist'
       copy: 'Kopeeri aadress'
       description: 'Kui see laiendus on sulle kasulik, kaalu palun selle arendamise toetamist väikese annetusega. Iga panus aitab projekti elus ja hooldatuna hoida.'
       thanks: 'Täname sind toetuse eest!'
       title: 'Toeta seda lisaprogrammi'
+    tabs:
+      avatars: Avatarid
+      fallback: 'Teemad ilma pildita'
+      sources: Pildid
   api:
     delete_failed: 'Faili kustutamine ebaõnnestus. Vaata üksikasju serveri logist.'
     empty_file: 'Üleslaaditud fail on tühi.'
@@ -71,3 +96,13 @@ tryhackx-thumb-sliders:
     unsupported_extension: 'Toetamata faililaiend. Lubatud on: webp, jpg, jpeg, png, gif, bmp, avif.'
     unsupported_type: 'Toetamata failitüüp ({mime}). Toetatud on ainult rasterpildid.'
     upload_error: 'Üleslaadimine ebaõnnestus (PHP üleslaadimise veakood {code}).'
+  forum:
+    choose:
+      automatic: Automaatne
+      button: 'Vali pisipilt'
+      image: 'Pilt {number}'
+      none: 'Pisipilti pole'
+      save: Salvesta
+      title: 'Selle teema pisipilt'
+    view:
+      list: 'Näita nimekirjana'

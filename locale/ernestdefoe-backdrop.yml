@@ -4,9 +4,29 @@
 
 ernestdefoe-backdrop:
   admin:
+    default: 'Vaikimisi taustapilt'
+    default_change: 'Muuda vaikimisi taustapilti'
+    default_set: 'Määra vaikimisi taustapilt'
+    gallery: 'Taustapiltide galerii'
+    gallery_add: 'Lisa kaanepilte'
+    gallery_delete: Taustapilt
+    gallery_delete_confirm: 'Kas kustutada see taustapilt? Seda kasutavad liikmete taustapildid lülitatakse vaikimisi taustapildile.'
+    gallery_frame: Raam
+    height: 'Taustapildi kõrgus profiilidel (pikslites)'
+    height_mobile: 'Taustapildi kõrgus mobiilil (pikslites)'
+    max_size: 'Suurim üleslaadimine (KB)'
+    overlay: 'Loetavuse vari'
+    overlay_darken: 'Isegi tumedam'
+    overlay_gradient: 'Värviüleminek, tumedam on allpool'
+    overlay_help: 'Tume kiht taustapiltide peal, mis teeb nimed ja numbrid heledal taustal loetavaks.'
     overlay_none: Pole
+    permission_choose: 'Vali profiili taustapilt galeriist'
+    permission_upload: 'Laadi üles omaenda profiili taustapilt'
   api:
+    invalid_focus: 'Fookuspunkt peab olema number vahemikus 0 kuni 100.'
+    invalid_zoom: 'Suurendus peab olema vahemikus 0,5 ja 4.'
     no_cover: 'Pole kaanepilti, mille paigutust muuta.'
+    no_file: 'Vali pilt, mida üles laadida.'
     unknown_preset: 'See taustapilt pole enam galeriis.'
   forum:
     edit_cover: 'Muuda taustapilti'

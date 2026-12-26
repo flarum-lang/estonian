@@ -4,7 +4,35 @@
 
 tryhackx-magnet-link:
   admin:
+    sections:
+      clicks: Klikke
     settings:
       activated_only_label: 'Ainult aktiveeritud kasutajad'
-      guest_visible_label: 'Nähtav külalistele'
+      guest_visible_label: 'Külalised näevad linke'
       scrape_max_concurrent_help: 'Mitu vahemälust mööda minevat tracker''i päringut võib kogu serveris korraga töötada (vaikimisi 4). Igaüks neist hoiab PHP töötajat kinni kuni oma ajaeelarve lõpuni – ning kui külastaja liigutab kursori vihjelt kiiresti ära, jätkub päring serveris ikkagi –, seega võiks piiranguta loendi kiire sirvimine või paljude vahemäluta teemade korraga avamine kogu töötajate kogumi kinni jooksutada. Piirangu ületamisel vastatakse päringule kohe teatega „busy” (seda ei panda kunagi vahemällu): postituses olev kaart proovib ise uuesti, loendi vihje küsib uuesti järgmisel hõljutamisel. Tõsta seda väärtust ainult siis, kui serveris on vabu PHP töötajaid.'
+    tabs:
+      access: Ligipääs
+      magnets: Magnetid
+      stats: Statistika
+  forum:
+    clicks: Klikke
+    completed: 'Allalaadimisi:'
+    copied: Kopeeritud
+    copy_link: 'Kopeeri link'
+    details: 'Torrenti üksikasjad'
+    editor:
+      tooltip: 'Sisesta magnet'
+    hint:
+      copy: 'Kopeeri link'
+      'off': 'Ära näita uuesti'
+    loading: Laadimine...
+    login: 'Logi sisse'
+    or: või
+    register: Liitu
+    rename:
+      label: 'Nimi selles postituses'
+      restore: 'Taasta algne nimi'
+      save: Salvesta
+      tooltip: 'Muuda nime'
+    size: Suurus
+    try_again: 'Proovi uuesti'

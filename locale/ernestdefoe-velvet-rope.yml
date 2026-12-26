@@ -3,7 +3,23 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-velvet-rope:
+  admin:
+    preview:
+      author: 'Liige {number}'
+      title_guest: 'Mida külaline näeb'
+    rules:
+      add: 'Lisa reegel'
+      delete: 'Kustuta see reegel'
+      drag: 'Järjekorra muutmiseks lohista'
+      freePosts: 'Tasuta postitused'
+      lock_file: 'Lisatud failid'
+      lock_image: Pildid
+      tags: Sildid
+      title: 'Reegel {number}'
   lib:
     prompt:
       confirm_title: 'Ülejäänud teksti lugemiseks kinnita oma e-post'
       guest_title_short: 'Vastamiseks liitu'
+      log_in: 'Logi sisse'
+      resend: 'Saada kiri uuesti'
+      sign_up: 'Liitu tasuta'
