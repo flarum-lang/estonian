@@ -176,7 +176,7 @@ CHANGELOG
 * [`stezkoy/flarum-pagify`](https://github.com/Stezkoy/flarum-pagify) (6 added, 8% complete)
 * [`stezkoy/flarum-telegram-notify`](https://github.com/Stezkoy/flarum-telegram-notify) (1 added, 4% complete)
 * [`stezkoy/flarum-time-of-magic`](https://github.com/Stezkoy/flarum-time-of-magic) (12 added, 10% complete)
-* [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (20 added, 9% complete)
+* [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (20 added, 8% complete)
 * [`tryhackx/flarum-cover-studio`](https://github.com/TryHackX/flarum-cover-studio) (7 added, 2% complete)
 * [`tryhackx/flarum-homepage-blocks`](https://github.com/TryHackX/flarum-homepage-blocks) (12 added, 1% complete)
 * [`tryhackx/flarum-magnet-link`](https://github.com/TryHackX/flarum-magnet-link) (23 added, 1 changed, 10% complete)
