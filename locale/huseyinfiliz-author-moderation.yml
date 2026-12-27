@@ -4,5 +4,11 @@
 
 huseyinfiliz-author-moderation:
   admin:
+    available: 'Sisse lülitatud'
+    settings:
+      warning_threshold: 'Hoiatuspunkti lävi'
     tabs:
+      integrations: Integreerimised
       moderation: Modereerimine
+      permissions: Õigused
+    unavailable: 'Pole sisse lülitatud'

@@ -4,8 +4,45 @@
 
 ernestdefoe-insert-coin:
   forum:
+    board:
+      month: 'See kuu'
+      more: 'Näita rohkem'
+      week: 'See nädal'
+      your_best: 'Sinu parim'
+    cabinet:
+      exit_fullscreen: 'Välju täisekraanist'
+      fullscreen: Täisekraan
+      game_over: 'MÄNG LÄBI'
+      hi_score: 'KÕRGEIM PUNKT'
+      insert_coin: 'SISESTA MÜNT'
+      mute: 'Heli väljas'
+      new_champion: 'UUS TŠEMPION'
+      play_again: 'Mängi uuesti'
+      press_start: 'Valuta Alusta'
+      quit: 'Lõpeta mäng'
+      theatre: Teater
+      unmute: 'Heli sees'
+    card:
+      disabled: Väljas
+      play: Mängi
     home:
+      all: 'Kõik mängud'
       categories: Kategooriad
+      empty: 'Mänge pole veel.'
       recent: 'Viimati esitatud'
+      recent_crowns: 'Viimased kroonid'
+      search: 'Otsi mänge'
+      sort: 'Sorteeri mänge'
+      sort_featured: 'Esile tõstetud'
+      sort_newest: Uusimad
+      sort_popular: 'Enim mängitud'
+      sort_title: A-Ü
       title: Arkaad
+    moderate:
+      actions: Modereeri
+      approve: 'Kiida heaks'
+      reject: Kustuta
     nav: Arkaad
+    user:
+      bests_title: 'Parimad tulemused'
+      empty: 'Tulemusi pole veel.'

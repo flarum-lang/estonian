@@ -4,7 +4,43 @@
 
 ernestdefoe-importer:
   admin:
+    count:
+      attachments: 'lisatud faili'
+      attachments_missing: 'lisatud faili ei leitud'
+      signatures: allkirja
+      signatures_skipped: 'allkirja vahele jäetud'
+    database: 'Andmebaasi nimi'
+    database_redis: 'Redis andmebaasi number'
+    import_another: 'Impordi teine'
     mode_connect: 'Ühenda andmebaasiga'
+    mode_upload: 'Laadi andmebaasi fail üles'
+    password: 'Andmebaasi parool'
+    port: Port
+    prefix: 'Tabeli eesliide'
+    resume: Taasta
     source: 'Allika platform'
+    start: 'Alusta importimist'
+    sync:
+      cancel: Loobu
+      complete: 'Sünkroonimine on lõpetatud'
+      last: 'Viimane käivitamine: {date}'
+      open: 'Sünkrooni uut sisu'
+      running: 'Sünkroonimine on käimas'
+      start: 'Sünkrooni kohe'
+    test: 'Testi ühendust'
+    test_failed: 'Ühendus ebaõnnestus.'
     title: 'Impordi foorum'
     upload: 'Laadi üles ja kontrolli'
+    username: 'Andmebaasi kasutajanimi'
+  api:
+    attachment: 'Lisatud fail: {name}'
+    complete: 'Importimine on tehtud.'
+    extras:
+      birthdays: '{birthdays} sünnipäeva.'
+      signatures: '{signatures} allkirja.'
+    failed: 'Importimine ebaõnnestus: {error}'
+    spoiler: Spoiler
+    starting: Alustamine…
+    sync:
+      complete: 'Sünkroonimine on lõpetatud.'
+    working: Töötamine…

@@ -4,6 +4,58 @@
 
 ernestdefoe-salvage:
   admin:
+    actions:
+      ignore: Ignoreeri
+      recheck: 'Kontrolli uuesti'
+      replace: Asenda…
+      unlink: 'Eemalda link'
+    errors:
+      connect: 'Ei saanud ühendada'
+      host: 'Pole korrektne aadress'
+      http: 'HTTP {code}'
+      http_404: 'Ei leitud (404)'
+      http_410: 'Läinud (410)'
+      own_site: 'Lingid sellesse foorumisse'
+      port: 'Ebatavaline port'
+      redirects: 'Liiga palju ümbersuunamisi'
+      scheme: 'Pole veebiaadress'
+      timeout: Aegunud
+      tls: 'Turvaline ühendus ebaõnnestus'
+    links:
+      applying: 'Postituste uuendamine…'
+      archive_copy: 'archive.org koopia'
+      empty: 'Siin pole midagi.'
+      empty_broken: 'Hea uudis. Katkiseid pilte pole.'
+      hidden_post: 'peidetud või privaatne'
+      image: Pilt
+      kind_all: 'Lingid ja pildid'
+      kind_image: 'Ainult pildid'
+      kind_link: 'Ainult lingid'
+      load_more: 'Laadi rohkem'
+      never_checked: 'Pole veel kontrollitud'
+      next: Järgmine
+      no_archive: 'archive.org koopiat pole'
+      previous: Eelmine
+      search_placeholder: 'Filtreeri saidi järgi, nt. minusait.ee'
+      show_posts: 'Näita kõiki postitusi'
+    replace_modal:
+      label: 'Uud aadress'
+      submit: 'Asenda kõik postitused'
+      title: 'Asenda link'
     status:
       scan_start: 'Skänni olemasolevaid postitusi'
+      scan_stop: Peata
+      scan_title: 'Eksisteerivad postitused'
       title: 'Lingi tervis'
+    status_labels:
+      broken: Katki
+      ok: Töötamine
+      pending: Ootamas
+    views:
+      all: Kõik
+      broken: Katki
+      decided: Parandatud
+      failing: Ebaõnnestuv
+      ignored: Ignoreeritud
+      mirrored: 'Peegeldatud pildid'
+      skipped: Kontrollimata
