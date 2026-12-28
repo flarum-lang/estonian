@@ -7,6 +7,7 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
+* [`cengizkemec/flarum-social`](https://github.com/cengizkemec/flarum-social) (120 added, 15% complete)
 * [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (88 added, 51% complete)
 
 
