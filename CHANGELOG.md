@@ -7,7 +7,7 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (2 added, 4 changed).
+* Updated Flarum core translations (26 added, 22 changed).
 
 
 **Added support for new extensions**:
@@ -137,6 +137,7 @@ CHANGELOG
 * [`fof/mason`](https://github.com/FriendsOfFlarum/mason) (1 added, 69% complete)
 * [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (1 added, 100% complete)
 * [`fof/open-collective`](https://github.com/FriendsOfFlarum/open-collective) (3 added, 22% complete)
+* [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (3 added, 100% complete)
 * [`fof/prevent-necrobumping`](https://github.com/FriendsOfFlarum/prevent-necrobumping) (14 added, 100% complete)
 * [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (1 added, 24% complete)
 * [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (4 added, 1 changed, 98% complete)
