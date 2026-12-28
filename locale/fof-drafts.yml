@@ -25,6 +25,7 @@ fof-drafts:
       title: 'FoF Mustandid'
   api:
     empty_draft_message: 'Sellesse mustandisse pole veel midagi salvestada.'
+    scheduled_in_past_error: 'Mustandit ei saa ajastada minevikku.'
   console:
     no_title_error: 'Mustand jäeti vahele: vestluse pealkiri puudub.'
     scheduled_drafts_disabled: 'Ajastatud mustandite kasutamine on seadetest välja lülitatud.'
@@ -32,6 +33,7 @@ fof-drafts:
     composer:
       discard_empty_draft_alert: 'Hüljata tühi mustand?'
       exit_alert: 'Loobu muudatustest mustandis?'
+      keep_empty_draft_button: 'Säilita mustand'
       saved: Salvestatud!
       saving: Salvestamine...
       title: 'Salvesta mustand'
@@ -46,14 +48,18 @@ fof-drafts:
       scheduled_icon_tooltip_formatter: 'L [at] LT'
       title: Mustandid
       tooltip: '=> fof-drafts.forum.dropdown.title'
+    reply_draft_preview:
+      content_label: 'Mustandi tekst'
+      title: 'Salvesta vastus'
     schedule_draft_modal:
       no_title_error: 'Enne ajastamist on vaja lisada vestluse pealkiri.'
       reschedule_button: 'Muuda aega'
+      reschedule_hint: 'Uue katse jaoks ajasta see uuesti.'
       schedule_button: Ajasta
       schedule_time_preview: 'See mustand avaldatakse automaatselt <b>{datetime}</b>.'
       schedule_time_preview_formatter: LLLL
       schedule_time_preview_invalid: 'Vigane kuupäev ja/või kellaaeg'
-      scheduled_error: 'Mustandi ajastamine ebaõnnestus: {error}.'
+      scheduled_error: 'Mustandi ajastamine ebaõnnestus: {error}'
       scheduled_text: 'Praegu on ajastatud postitama ajal {datetime}.'
       text: 'Ajasta oma postitus automaatselt postitama hilisemal ajal!'
       title: '=> fof-drafts.ref.schedule_draft'

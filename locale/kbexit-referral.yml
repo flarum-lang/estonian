@@ -3,10 +3,61 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 linkrobins-referral:
+  admin:
+    campaign:
+      col_code: Kood
+      col_expiry: Aegub
+      col_label: Silt
+      col_uses: Kasutajad
+      create: 'Loo kood'
+      delete: Kustuta
+      expired: aegunud
+      expiry_label: 'Aegbu (valikuline)'
+      label_label: Silt
+      no_expiry: 'Mitte kunagi'
+      none: 'Kampaania koode pole veel.'
+      qr: 'Näita QR koodi'
+      title: 'Kampaania koodud'
+    eligibility:
+      groups_label: 'Lubatud grupid'
+      min_posts_label: 'Minimaalselt postitusi'
+      whitelist_label: 'Valge nimekiri'
+    settings:
+      disabled: 'Välja lülitatud'
+      enabled: 'Sisse lülitatud'
+      require_label: 'Nõua liitumiseks kutse koodi'
+      title: Üldine
+  api:
+    invalid_expiry: 'Vigane aegumise kuupäev.'
+    label_too_long: 'Silt on liiga pikk.'
+  email:
+    registered_subject: '{name} liitus sinu kutse koodiga'
+    someone: Keegi
+    view_profile: 'Vaata nende profiili'
   forum:
+    notifications:
+      group_label: Viitamised
+      someone: Keegi
     profile:
       copy: Kopeeri
+      copy_link: 'Kopeeri viitav link'
       invite_code_title: 'Sinu kutse kood'
       qr_button: 'QR kood'
       tab: Viitajad
       total_referrals: 'Viitamisi kokku'
+    settings:
+      notify_registered_label: 'Keegi liitub sinu kutse koodiga'
+    sign_up:
+      invite_code_label: 'Kutse kood'
+      invite_code_label_required: 'Kutse kood *'
+      invite_code_placeholder: 'Kutse kood'
+    user_card:
+      referrals_plural: '{count} viitamist'
+      referrals_singular: '{count} viitamine'
+  lib:
+    qr:
+      download: 'Laadi alla PNG'
+      title: 'Kutse QR kood: {code}'
+  validation:
+    invalid: 'Vigane kutse kood.'
+    required: 'Registreerumiseks on vajalik kutse kood.'

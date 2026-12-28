@@ -26,7 +26,19 @@ tryhackx-advanced-pages:
       type_column: Liik
     permissions:
       create_bbcode_label: 'Loo lehekülgi: BB-kood'
+      create_redirect_label: 'Loo lehekülgesid: Ümbersuunamine'
       view_spoilers_label: 'Vaata spoileri sisu'
+    sections:
+      authors: 'Autorid ja PHP'
+      bbcode: 'BB-koodi sildid'
+      readers: Lugejatele
+    settings:
+      toc: Sisukord
+    support:
+      button: 'Toeta projekti'
+    tabs:
+      pages: Leheküljed
+      settings: Seaded
   forum:
     code:
       copied: Kopeeritud!

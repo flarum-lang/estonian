@@ -4,8 +4,38 @@
 
 ernestdefoe-menu-control:
   admin:
+    add_link: 'Lisa kohandatud link'
+    badge_groups: '{count, plural, one {# grupp} other {# gruppi}}'
+    badge_link: 'Kohandatud link'
+    delete_link: 'Kustuta link'
+    edit: Muuda
+    groups_label: Nähtav
     hide: 'Peida see kirje'
+    highlight: 'Tõsta see esile'
+    highlight_color_label: 'Esiletõstmise värv'
+    icon_label: Ikoon
     items_label: 'Külgriba kirjed'
+    link_label: Silt
+    new_link: 'Uus link'
+    new_tab_label: 'Ava uuel vahekaardil'
+    picker_brands: Brändid
+    picker_count: '{count, plural, one {# ikoon} other {# ikooni}}'
+    picker_label: 'Ikooni valija'
+    picker_open: 'Vali ikoon'
+    picker_regular: Tavaline
+    picker_search: 'Otsi ikoone…'
+    picker_solid: Täidetud
+    preview_empty: 'Selle grupi kohta pole midagi.'
+    preview_guests: Külalised
+    preview_loading: 'Külgriba lugemine kui {group}…'
+    preview_members: Liikmed
     preview_start: '=> core.ref.start_a_discussion'
+    preview_title: Eelvaade
+    preview_view_as: 'Vaata kui'
+    rename_label: Silt
     scanning: 'Sinu foorumi külgriba lugemine…'
+    show: 'Näita seda kirjet'
+    sticky_long_scroll: 'Keri külgriba sees'
     unhighlight: 'Eemalda esiletõstmine'
+    url_label: Aadress
+    url_normalized: 'Avab lingi {url}'

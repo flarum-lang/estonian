@@ -64,6 +64,7 @@ fof-reactions:
         react_own_posts_label: 'Kasutajad võivad reageerida omaenda postitustele,'
         save_settings: 'Salvesta seaded'
         show-reaction-times: 'Näita kui inimesed reageerisid'
+        show-reaction-times-help: 'Näitab iga reageerija nime kõrval aega. Aega näevad kõik, kes näevad seda nimekirja. Varasemad reageeringud, mille puhul aega ei salvestatud jäävad ilma ajata.'
     permissions:
       delete_post_reactions_label: 'Kustuta reageeringud postitustele'
       react_messages_label: 'Sõnumitele reageerimine'

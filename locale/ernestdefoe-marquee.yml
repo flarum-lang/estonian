@@ -4,6 +4,78 @@
 
 ernestdefoe-marquee:
   admin:
+    dock_icon_label: 'Menüünupu ikoon'
+    game_backdrop_options:
+      none: 'Taustapilti pole'
     igdb_client_id: 'Kliendi ID'
     igdb_client_secret: 'Kliendi salasõna'
     language_help: 'Keel, milles näidatakse filmide ja telesarjade pealkirju, sisukokkuvõtteid ja žanre – koodina, näiteks `fr`, `fr-FR` või `pt-BR`. Jäta väli tühjaks, et kasutada foorumi vaikekeelt. IGDB mänguandmed on ingliskeelsed (lisaks on olemas vaid jaapani- ja koreakeelsed nimed), mistõttu võetakse mängude kirjeldused selles keeles Wikipediast, kui mäng on seal olemas, ning ülejäänu tõlgitakse, kui lisad DeepL-i API-võtme; albumite andmed on artistide enda määratud keeles ning raamatute pealkirjad, kaanepildid ja kirjastajad järgivad seda keelt juhul, kui Open Librarys leidub selles keeles väljaanne (raamatute kirjeldused on enamasti ingliskeelsed). Juba lingitud teosed vahetavad keelt järgmisel värskendamisel.'
+    language_label: 'Andmete keel'
+    language_placeholder: 'Foorumi keel'
+    source_game: 'Mängud (IGDB)'
+    source_tv: 'Seriaalid (TMDB)'
+  forum:
+    composer:
+      remove_link: 'Eemalda link'
+    credits:
+      artist: Artist
+      author: Autor
+      developer: Arendaja
+      isbn: ISBN
+      network: Võrk
+      original_title: 'Algne pealkiri'
+      publisher: Avaldaja
+      series: Seriaal
+      status: Staatus
+      written_by: Kirjutas
+    dock:
+      details: 'Vaata üksikasju'
+    genre:
+      adventure: Seiklus
+      music: Muusika
+      platform: Platform
+      puzzle: Pusle
+      racing: Ralli
+      sport: Sport
+      strategy: Strateegia
+      tactical: Taktikaline
+    hero:
+      authors: Autorid
+      screenshots: Ekraanipildid
+      seasons: Hooajad
+      trailer: Treiler
+    kind:
+      book: Raamat
+      game: Mäng
+      movie: Film
+      music: Album
+      tv: Seriaal
+    link:
+      backdrop_default: Vaikeväärtus
+      backdrop_delete: 'Kustuta pilt'
+      backdrop_deleted: 'Pilt kustutati.'
+      backdrop_label: Taust
+      backdrop_none: Pole
+      backdrop_own: 'Sinu enda pilt'
+      backdrop_replace: 'Asenda pilt'
+      backdrop_upload: 'Laadi pilt üles'
+      backdrop_uploaded: 'Taust laaditi üles.'
+      edit_card: 'Muuda seda kaarti'
+      related_placeholder: 'Lisa seotud pealkiri…'
+      related_remove: 'Eemalda {title}'
+      remove: Eemalda
+      save: Salvesta
+    list:
+      season: 'Hooaeg {number}'
+    meta:
+      record_album: Album
+    modal:
+      next: Järgmine
+      previous: Eelmine
+    picker:
+      type:
+        port: Port
+    scope:
+      season_label: Hooaeg
+      whole_season: 'Kogu hooaeg'
+      whole_show: 'Kogu seriaal'

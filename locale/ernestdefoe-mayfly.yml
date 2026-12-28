@@ -3,8 +3,28 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-mayfly:
+  admin:
+    settings:
+      mode_read: Lugemine
+      mode_sent: Saatmine
+  forum:
+    banner:
+      change_button: Muuda
+    chip:
+      days: '{count}p'
+      hours: '{count}h'
+    dialog_list:
+      no_messages: 'Sõnumeid pole'
+    event:
+      someone: Keegi
+    timer_modal:
+      duration_label: 'Kustuta sõnumid'
+      mode_read: Lugemine
+      mode_sent: Saatmine
+      save_button: Salvesta
   lib:
     duration:
+      2419200: '4 nädalat'
       300: '5 minutit'
       3600: '1 tund'
       604800: '1 nädal'

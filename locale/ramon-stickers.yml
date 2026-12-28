@@ -5,16 +5,50 @@
 ramon-stickers:
   admin:
     sticker_section:
+      bulk_upload_button: 'Laadi üles mitu'
+      bulk_upload_default_category: Kleepekad
+      bulk_upload_progress: 'Üleslaadimine {current}/{total}...'
       cancel_select_button: Loobu
+      delete_selected_button: 'Kustuta ({count})'
       edit_sticker:
+        category_name_label: 'Kategooria nimi'
+        delete_sticker_button: 'Kustuta kleepekas'
+        deleted_message: 'Kleepekas on kustutatud.'
+        edit_button: 'Muuda kleepekat'
+        modal_title: 'Lisa kleepekas'
+        path_or_url_label: 'Asukoht või URL'
         preview_alt: Eelvaade
         saved_message: '=> core.admin.settings.saved_message'
+        sticker_category_label: 'Kategooria kood'
         submit_button: '=> core.ref.save_changes'
+        upload_button: 'Vali fail'
+        upload_label: 'Laadi fail üles'
+      export_button: 'Ekspordi ZIP'
+      export_error: 'Eksportimine ebaõnnestus. Palun proovi uuesti.'
       heading_title: Kleepekad
       import_button: Impordi
+      import_error_message: 'Importimine ebaõnnestus: {error}'
+      import_invalid_json: 'Vigane JSON fail: {error}'
+      importing_message: 'Importimine, palun oota...'
+      network_error: 'Võrgu viga'
       select_button: Vali
       sticker_list:
+        add_button: 'Lisa kleepekas'
         all_tab: Kõik
         load_more_button: '=> core.forum.post_stream.load_more_button'
+        move_down: 'Liiguta alla'
+        move_up: 'Liiguta üles'
+        rename_button: 'Nimeta kategooria ümber'
         rename_cancel_button: Loobu
+        rename_code_placeholder: kategooria_kood
+        rename_error: 'Ümbernimetamine ebaõnnestus.'
+        rename_name_placeholder: 'Näidatav nimi'
         rename_save_button: Salvesta
+    upload:
+      failed: 'Üleslaadimine ebaõnnestus'
+      failed_with_error: 'Üleslaadimine ebaõnnestus: {error}'
+  forum:
+    composer:
+      sticker_tooltip: 'Sisesta kleepekas'
+    picker:
+      no_stickers: 'Ühtegi kleepekat ei leitud'

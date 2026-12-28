@@ -4,11 +4,19 @@
 
 ffans-creator-declarations:
   forum:
+    display:
+      declaration_separator: '; '
+      reference_notice: 'See sisu viitab allikale {source}.'
+      reference_summary: 'Sisule viidati või seda tsiteeriti'
+      repost_notice: 'See sisu tuleb allikast {source}.'
     info_modal:
+      author_note: 'Autori märkus: '
+      heading: 'Miks ma seda teadet näen?'
       reference: 'Viide: '
       source: 'Allikas: '
     modal:
       link_title_placeholder: 'Lingi nimi (valikuline)'
+      selection_count: 'Valitud {selected} / {max}'
   lib:
     categories:
       authenticity: Autentsus
@@ -16,5 +24,17 @@ ffans-creator-declarations:
     declarations:
       ai_generated:
         label: 'AI-ga loodud sisu'
+      fictional:
+        label: 'Väljamõeldud või lavastatud sisu'
       original:
         label: Originaalsisu
+      personal_opinion:
+        label: 'Isiklikud arvamused või vaatenurgad'
+      professional:
+        label: 'Ohtlik käitumine. Ära jäljenda'
+      reference:
+        label: 'Viidatud või tsiteeritud sisu'
+      repost:
+        label: 'Uuesti postitatud sisu'
+      sensitive:
+        label: 'Otentsiaalselt häiriv'

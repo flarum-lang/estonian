@@ -4,6 +4,9 @@
 
 linkrobins-link-gate:
   admin:
+    settings:
+      fallback_label: 'Lihtne sõnastus'
+      html_label: 'Mida selle asemel näidata'
     translations:
       label: 'Muud keeles'
   forum:

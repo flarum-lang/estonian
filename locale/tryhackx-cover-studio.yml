@@ -5,14 +5,61 @@
 tryhackx-cover-studio:
   admin:
     default:
+      add_button: 'Lisa teine'
+      avatar_title: 'Vaikimisi avatar'
+      change_button: 'Muuda seda pilti'
       picker_back: Tagasi
       remove_button: Eemalda
       saved: Salvestatud.
-    max_size_label: 'Maksimaalne üleslaadimise suurus (KB)'
+      set_button: 'Määra pilt'
+    gallery:
+      add: Lisa
+      remove: 'Võta nimekirjast ära'
+    max_size_label: 'Suurim fail (KB)'
+    overlay_darken: 'Ühtlane tumendamine'
     overlay_gradient: 'Värviüleminek (sooviatud)'
+    overlay_label: 'Loetavuse ülepaigutus'
     overlay_none: Pole
+    picker:
+      back: Tagasi
+      more: 'Näita rohkem'
+    sections:
+      images: 'Foorumi pildid'
+      limits: 'Üleslaadimise piirangud'
+    storage:
+      choose_all: 'Vali kõik'
+      choose_none: 'Ära vali midagi'
+      delete: 'Kustuta valitud ({count})'
+      no_owner: 'kustutatud konto'
+      none: 'Kasutamata pilte pole.'
+      search: 'Otsi kasutamata pilte'
+    support: 'Toeta projekti'
+    tabs:
+      images: Pildid
+      look: 'Välimus ja muutmine'
+      storage: 'Piirangud ja kettaruum'
   forum:
+    avatar:
+      adjust_button: 'Kohanda paigutust'
+      title: 'Avatari asukoht'
     editor:
+      allow_forever: 'Mitte kunagi'
+      allow_week: '7 päeva jooksul'
+      cancel: Loobu
+      phone_separately: 'Määra eraldi'
       remove_button: Eemalda
       saved: Salvesta.
+      zoom_label: Suurendus
+    recent:
+      failed: 'Nimekirja laadimine ebaõnnestus.'
+      more: 'Näita rohkem'
+  lib:
+    editor:
+      desktop_label: Arvutis
+      image_failed: 'Pildi laadimine ebaõnnestus.'
+      remove_button: Eemalda
+      retry: 'Proovi uuesti'
+      save_position_button: 'Salvesta asukoht'
+      saved: Salvestatud.
+      upload_button: 'Laadi pilt üles'
       zoom_label: Suurendus

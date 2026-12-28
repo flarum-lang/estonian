@@ -8,7 +8,62 @@ ernestdefoe-cuecard:
       manage_global: 'Loo ja muuda üldiseid makrosid'
       save_personal: 'Salvesta isiklikud makrod'
       use: 'Sisesta üldised makrod'
+  api:
+    groups_required: 'Vali vähemalt üks grupp. Vali liikmed, kellele seda pakutakse. Need kõik saavad makrosid sisestada.'
+    too_many_macros: 'Võid salvestada kuni {count} makrot. Kustuta, et veel ühte salvestada.'
   forum:
     composer:
+      action_best_answer: 'Parim vastus'
       action_lock: Lukusta
+      action_tags: 'Silt: {tags}'
+      action_tags_replace: 'Muuda silte: {tags}'
       actions_label: 'Millal postitati:'
+      button: 'Sisesta makro'
+      failed: 'Sinu vastus postitati, aga seda me ei saanud teha: {actions}.'
+      failed_best_answer: 'parima vastuse märkimine'
+      failed_lock: 'vestluse lukustamine'
+      failed_separator: ', '
+      failed_tags: 'muuda selle silte'
+      remove_action: 'Ära tee seda'
+    editor:
+      actions_label: 'Kui seda kasutatakse vastuses'
+      best_answer_label: 'Märgi vastus parimaks vastuseks'
+      content_label: Tekst
+      edit_title: 'Muuda makrot'
+      groups_help: 'Liikmed tähendab, et kõik saavad sisestada makrosid.'
+      groups_label: 'Paku neid gruppe'
+      lock_label: 'Lukusta vestlus'
+      new_title: 'Uus makro'
+      placeholders_label: 'Kohatäitjad, mida võid kasutada'
+      replace_tags_label: 'Asenda silte selle asemel, et neid lisada'
+      save_button: 'Salvesta makro'
+      scope_global: 'Jagatud personaliga ja allolevate gruppidega'
+      scope_label: 'Kes saavad seda kasutada'
+      scope_personal: 'Ainult mina'
+      tags_label: 'Lisa vestlusele silt'
+      tags_search_placeholder: 'Filtreeri silte'
+      title_label: Pealkiri
+    picker:
+      delete_button: Kustuta
+      delete_confirm: 'Kas kustutada makro "{title}"? Seda ei saa tagasi võtta.'
+      edit_button: Muuda
+      empty: 'Makrosid pole veel.'
+      global_heading: Jagatud
+      insert_hint: '↑ ↓ et valida, Sisestusklahv sisestamiseks'
+      new_button: 'Uus makro'
+      no_results: 'Ükski makro ei vasta sinu otsingule.'
+      personal_heading: Sinu
+      save_reply_button: 'Salvesta see tekst makrona'
+      search_placeholder: 'Otsi makrosid'
+      title: Makrod
+    placeholders:
+      date: 'tänane kuupäev'
+      discussion_title: 'vestluse pealkiri'
+      discussion_url: 'vestluse link'
+      display_name: 'vestluse alustaja näidatav nimi'
+      forum_name: 'foorumi nimi'
+      forum_url: 'foorumi link'
+      mention: 'vestluse alustaja mainimine'
+      my_display_name: 'Sinu näidatav nimi'
+      my_username: 'sinu kasutajanimi'
+      username: 'vestluse alustaja kasutajanimi'

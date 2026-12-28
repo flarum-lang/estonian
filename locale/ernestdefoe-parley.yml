@@ -3,10 +3,181 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-parley:
+  api:
+    empty_message: 'Kirjuta esmalt sõnum.'
+    unknown_reaction: 'Tundmatu reageering.'
   forum:
     activity:
+      active_now: 'Aktiivne nüüd'
       all_discussions: 'Kõik vestlused'
       away: Eemal
       browsing: Sirvimine
+      busy: Hõivatud
+      dnd: 'Ära häiri'
+      last_seen: 'Viimati nähtud {ago}'
+      online: Võrgus
       reading: Lugemine
       replying: 'Vastuse kirjutamine'
+    controls:
+      block: Blokeeri
+      follow: Jälgi
+      message: Sõnum
+      unfollow: 'Lõpeta jälgimine'
+    details:
+      add_people: 'Lisa inimesi'
+      change_photo: 'Muuda grupi fotot'
+      close: 'Sulge üksikasjad'
+      group_name: 'Grupi nimi'
+      label: 'Vestluse üksikasjad'
+      leave: 'Lahku grupist'
+      members: Liikmed
+      more: 'Näita rohkem'
+      mute: Vaigista
+      none_links: 'Linke pole veel.'
+      none_media: 'Fotosid või videoid pole veel.'
+      none_pins: 'Midagi pole veel kinnitatud.'
+      owner: Omanik
+      pins: Kinnitatud
+      profile: Profiil
+      remove: 'Eemalda {name}'
+      remove_confirm: 'Kas eemaldada {name} grupist?'
+      remove_photo: 'Eemalda foto'
+      rename: 'Nimeta grupp ümber'
+      save: Salvesta
+      search: Otsi
+      tab_files: Failid
+      tab_links: Lingid
+      tab_media: Meedia
+      tab_pins: Kinnitatud
+      unmute: 'Eemalda vaigistus'
+    emoji:
+      food: 'Toit ja jook'
+      hearts: 'Südamed ja tähistamised'
+      label: Emoji
+      nature: 'Loomad ja loodus'
+      people: 'Inimesed ja žestid'
+      smileys: Emotikonid
+    forward:
+      search: 'Alusta vestlust'
+      title: 'Edasta sõnum'
+    group:
+      untitled: Grupp
+    inbox:
+      accept: Nõustu
+      archive: Arhiveeri
+      close_search: 'Tagasi vestlustesse'
+      delete: 'Kustuta mu nimekiri'
+      draft: 'Mustand:'
+      empty_archived: 'Midagi pole arhiveeritud.'
+      empty_muted: 'Vaigistatud vestlusi pole.'
+      filter_all: Kõik
+      filter_archived: Arhiveeritud
+      filter_groups: Grupid
+      filter_mentions: Mainimised
+      filter_muted: Vaigistatud
+      filter_pinned: 'Kinnitatud sõnumid'
+      filter_requests: Päringud
+      filter_unread: Lugemata
+      from_anyone: Kõigilt
+      from_me: Minult
+      label: 'Värvi silt'
+      label_blue: Sinine
+      label_green: Roheline
+      label_orange: Oraanž
+      label_purple: Lilla
+      label_red: Punane
+      label_yellow: Kollane
+      load_more: 'Laadi rohkem'
+      messages: Sõnumid
+      mute: Vaigista
+      new_message: 'Uus sõnum'
+      no_results: 'Midagi ei leitud.'
+      search_type: Liik
+      title: Sõnumid
+      type_file: Failid
+      type_link: Lingid
+      type_media: 'Fotod ja videod'
+      type_text: Sõnumid
+      unarchive: 'Liiguta saabunud sõnumitesse'
+      unmute: 'Eemalda vaigistus'
+      you: Sina
+    new:
+      add_title: 'Lisa inimesi'
+      create_group: 'Loo grupp'
+      group_name: 'Grupi nimi (valikuline)'
+      group_name_placeholder: 'Anna grupile nimi'
+      group_photo: 'Grupi foto (valikuline)'
+      remove: 'Eemalda {name}'
+      search: 'Kirjuta nimi'
+      start: 'Alusta vestlust'
+      title: 'Uus sõnum'
+    notifications:
+      message: '{username} saatis sulle sõnumi'
+    rail:
+      message: Sõnum
+      message_person: 'Sõnum {name}'
+      visible_as: 'Nähtav kui {status}'
+    rooms:
+      here: siin
+      open: 'Ava {name}'
+      title: Ruumid
+    settings:
+      following: 'INimesed, keda ma jälgin'
+      nobody: 'Mitte keegi'
+      who_can_message: 'Kes saavad mulle sõnumeid saata'
+    status:
+      away: Eemal
+      busy: Hõivatud
+    system:
+      added: '{actor} lisas {names}'
+      left: '{actor} lahkus grupist'
+      photo: '{actor} muutis grupi fotot'
+      photo_removed: '{actor} eemaldas grupi foto'
+      pinned: '{actor} kinnitas sõnumi'
+      removed: '{actor} eemaldas {names}'
+      you: Sina
+      you_lower: sina
+    window:
+      accept: Nõustu
+      add_photo: 'Lisa foto'
+      back: 'Tagasi sõnumite juurde'
+      block: Blokeeri
+      call_video: 'Video kõne'
+      close: Sulge
+      close_search: 'Sulge otsing'
+      copy: Kopeeri
+      delete: Kustuta
+      delete_for_everyone: 'Kustuta kõigi jaoks'
+      delete_request: Kustuta
+      deleted: 'Sõnum on kustutatud'
+      details: Üksikasjad
+      edit: Muuda
+      edited: (muudetud)
+      editing: 'Sinu sõnumi muutmine'
+      emoji: Emoji
+      expand: 'Ava täissuuruses'
+      file: Fail
+      forward: Edasta
+      forwarded: Edastatud
+      leave_room: 'Lahku toast'
+      minimise: Minimeeri
+      more: Veel
+      new_messages: 'Uued sõnumid'
+      not_sent: Saatmata
+      pause: Peata
+      photo: Foto
+      photo_or_video: 'Foto või video'
+      pin: Kinnita
+      pinned: 'Kinnitatud sõnum'
+      play: Esita
+      react: Reageeri
+      reply: Vasta
+      retry: 'Proovi uuesti'
+      seen: Nähtud
+      send: Saada
+      send_like: 'Saada meeldimine'
+      sending: Saatmine…
+      today: Täna
+      uploading: Üleslaadimine
+      video: Video
+      yesterday: Eile

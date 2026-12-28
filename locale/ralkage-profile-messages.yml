@@ -7,7 +7,34 @@ ralkage-profile-messages:
     permissions:
       delete_own_label: 'Oma profiilisõnumite kustutamine'
       edit_any_label: 'Kõigi profiilisõnumite muutmine'
+      post_label: 'Postita profiili sõnumeid'
   forum:
+    composer:
+      edit_heading: 'Muuda sõnumit'
+      posted_message: 'Sinu sõnum on postitatud.'
+      preview_heading: Eelvaade
+      save_button: 'Salvesta muudatused'
+      saved_message: 'Sinu sõnumit on uuendatud.'
+      submit_button: 'Postita sõnum'
+      validation_empty: 'Sõnum ei saa olla tühi.'
+      validation_too_long: 'Sõnum ei saa olla pikem kui 2000 märki.'
+    message:
+      delete_button: Kustuta
+      edit_button: Muuda
+      hide_replies: 'Peida vastused'
+      permalink_button: Püsilink
+      permalink_copied: 'Link kopeeriti lõpikelauale.'
+      reply_button: Vasta
+      reply_placeholder: 'Kirjuta vastus...'
+      reply_submit: Vasta
+    report:
+      reason_harassment: Kiusamine
+      reason_inappropriate: 'Sobimatu sisu'
+      reason_other: Muu
+      reason_spam: Rämpspostitus
+    settings:
+      notify_new_profile_message_label: 'Keegi postitab minu profiilile'
+      profile_heading: Profiil
     user:
       messages_link: Profiilisõnumid
       messages_load_more_button: 'Laadi lisa'
