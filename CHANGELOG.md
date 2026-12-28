@@ -12,6 +12,7 @@ CHANGELOG
 * [`ernestdefoe/hangout`](https://github.com/ernestdefoe/hangout) (12 added, 3% complete)
 * [`ernestdefoe/hype-market`](https://github.com/ernestdefoe/hype-market) (18 added, 13% complete)
 * [`ernestdefoe/member-desk`](https://github.com/ernestdefoe/member-desk) (106 added, 27% complete)
+* [`ernestdefoe/secret-santa`](https://github.com/ernestdefoe/secret-santa) (9 added, 3% complete)
 * [`ernestdefoe/slow-mail`](https://github.com/ernestdefoe/slow-mail) (62 added, 40% complete)
 * [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (88 added, 51% complete)
 
