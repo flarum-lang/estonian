@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.9 (XXXX-XX-XX)
+------------------
+
+**Updated translations for extensions**:
+
+* [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (88 added, 51% complete)
+
+
+All changes: [2.0.8...2.0.9](https://github.com/flarum-lang/estonian/compare/2.0.8...2.0.9).
+
+
 2.0.8 (2026-12-28)
 ------------------
 
