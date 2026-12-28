@@ -4,5 +4,21 @@
 
 ernestdefoe-hangout:
   forum:
+    bar:
+      log_in: 'Logi sisse'
+      say: Ütle
+    card:
+      afk: eemal
+      close: Sulge
+    emotes:
+      dance: Tantsimine
+      hug: Kallistus
+      label: 'Kiired tunded'
+      laugh: Naer
+      more: Veel…
+      wave: Lehvitamine
     stage:
       label: 'Ruum ja inimesed, kes selles on'
+    who:
+      friend: 'Sinu sõber'
+      full: 'Täielik nimekiri'

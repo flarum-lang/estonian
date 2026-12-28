@@ -6,3 +6,86 @@ ernestdefoe-slow-mail:
   admin:
     settings:
       km_per_day: 'Kiirus (kilomeetrit päevas)'
+      privacy: Privaatsus
+  email:
+    arrived:
+      open: 'Ava see'
+  forum:
+    controls:
+      write: 'Kirjuta kiri'
+    envelope:
+      arrived: 'Saabunud {date}'
+      from: Saatja
+      new: Uus
+      reply: Vasta
+      someone: 'Endine liige'
+      to: Saaja
+    errors:
+      generic: 'Midagi läks valesti. Palun proovi uuesti.'
+      not_found: 'See kiri pole siin.'
+    inbox:
+      empty: 'Sinu kirjakastu on tühi.'
+    letter:
+      all_letters: 'Kõik kirjad'
+      reply: Vasta
+      sent: 'Saadetud {date}'
+      sent_from: 'Saadetud {date} kohast {place}'
+      skip: 'Ava see kohe'
+    outbox:
+      arrives_in: 'Saabub {time}'
+      delivered: 'Kohale toimetatud {date}'
+      returned: 'Tagastatud saatjale'
+      sent: 'Saadetud {date}'
+    page:
+      write: 'Kirjuta kiri'
+    pal:
+      block: 'Peata kirjutamine'
+    pals:
+      write: 'Kirjuta kasutajale {name}'
+    report:
+      reason: 'Mis on valesti (valikuline)'
+    reports:
+      resolve: Valmis
+      sender_profile: 'Saatja profiil'
+    seek:
+      edit: Muuda
+      interests: 'Sinu huvid'
+      region:
+        continent: 'Minu kontinendil'
+        country: 'Minu riigis'
+        far: 'Teisel kontinendil'
+      save: Salvesta
+      write: Kirjuta
+    settings:
+      accept_everyone: Kõik
+      accept_nobody: 'Mitte keegi'
+    stamps:
+      aurora: Virmalised
+      balloon: Õhupall
+      blossom: Kirsiõis
+      cactus: 'Kõrbe õieke'
+      fox: Rebane
+      home: Kodu
+      lighthouse: Majakas
+      mountain: 'Mägine koidik'
+      owl: 'Öine öökull'
+      teapot: Teekann
+      wave: 'Suur laine'
+      whale: Vaal
+    tabs:
+      inbox: Saabunud
+      outbox: Väljuvad
+      pals: Kirjasõbrad
+    time:
+      within_hour: 'vähem kui tund'
+    write:
+      change: Muuda
+      count: '{count} / {max}'
+      done: Armas
+      letter: 'Sinu kiri'
+      no_results: 'Kedagi sellise nimega pole.'
+      placeholder: 'Tere {name},'
+      search: 'Kirjuta liikme nimi'
+      send: 'Saada see'
+      stamp: 'Vali mark'
+      title: 'Kirjuta kiri'

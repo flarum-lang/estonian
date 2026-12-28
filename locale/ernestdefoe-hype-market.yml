@@ -3,7 +3,34 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-hype-market:
+  admin:
+    season:
+      end: 'Lõpeta see hooaeg kohe'
+      ended: 'Uus hooaeg on alanud.'
+      leaders: 'Laadimine: {names}'
+      next_name: 'Järgmise hooaja nimi'
   forum:
+    bar:
+      brand: Promo
+    board:
+      current: '{name} (nüüd)'
+    card:
+      gone: 'Vestlus, mida sa enam ei näe'
+    errors:
+      generic: 'Midagi läks valesti. Palun proovi uuesti.'
     page:
+      retry: 'Proovi uuesti'
+      sorts:
+        closing: 'Suletakse varsti'
+        new: Uusimad
+        top: 'Kõrgeim hind'
       tabs:
         hot: Kuumimad
+        leaderboard: Edetabel
+        portfolio: 'Minu portfolio'
+    time:
+      dh: '{d}d {h}h'
+      hm: '{h}h {m}m'
+      m: '{m}m'
+    wallet:
+      log_in: 'Mängimiseks logi sisse'

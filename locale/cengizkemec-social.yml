@@ -125,8 +125,12 @@ cengizkemec-social:
       expires: 'Aegub {time}'
       invite: 'Kutsu liiget'
       invite_link: 'Kutse link'
+      invite_link_create: 'Loo link'
       invite_link_expires: 'Link aegub'
+      invite_link_expires_at: 'Aegub: {time}'
+      invite_never: 'Mitte kunagi'
       invite_title: 'Kutsi luuget'
+      invite_unlimited: Piiramatult
       invited: 'Kutse on saadetud.'
       locked: Lukustatud
       manage: 'Halda ruumi'

@@ -7,3 +7,124 @@ ernestdefoe-member-desk:
     page:
       member_title: Liige
       title: Kasutajad
+    permissions:
+      export: 'Ekspordi liikmed CSV-na'
+  lib:
+    bulk:
+      addGroup: 'Lisa gruppi'
+      clear: 'Tühjenda valik'
+      confirm: 'Kinnita e-post'
+      delete: Kustuta
+      export: Ekspordi
+      removeGroup: 'Eemalda grupist'
+      selected: '{count} valitud'
+    chips:
+      clear: 'Tühjenda kõik'
+      group: 'Grupp: {name}'
+      joined_P1D: 'Täna liitunud'
+    col:
+      discussions: Vestluseid
+      email: E-post
+      groups: Grupp
+      ip: 'Viimane IP'
+      joined: Liitunud
+      member: Liige
+      posts: Postitust
+      seen: 'Viimati nähtud'
+      status: Staatus
+    confirm:
+      cancel: Loobu
+      go:
+        addGroup: 'Lisa {count}'
+        confirm: 'Kinnita {count}'
+        delete: 'Kustuta {count}'
+        removeGroup: 'Eemalda {count}'
+        unspam: Taasta
+      group: Grupp
+      mode:
+        delete: Kustuta
+      names_label: 'Liikmed, kellele seda rakendatakse'
+    done:
+      confirm: 'E-post on kinnitatud.'
+    filters:
+      away_P1Y: '1+ aasta eemal'
+      away_P2Y: '2+ aastat eemal'
+      away_P30D: '30+ päeva eemal'
+      away_P6M: '6+ kuud eemal'
+      groups: Grupp
+      joined: Liitunud
+      label: Filtrid
+      max: Maksimaalselt
+      min: Vähemalt
+      mine: sinu
+      name: Nimi
+      reported_within_P30D: '30 päeva jooksul'
+      reported_within_P7D: '7 päeva jooksul'
+      reported_within_P90D: '90 päeva jooksul'
+      reported_within_ever: 'mitte kunagi'
+      save: 'Salvesta need filtrid'
+      save_button: Salvesta
+      save_title: 'Salvesta filtrid'
+      saved: 'Salvestatud filtrid'
+      seen: 'Viimati nähtud'
+      shared: jagatud
+      status: Staatus
+      status_anonymized: Anonümiseeritud
+      status_banned: 'Bännitud IP'
+      status_noposts: 'Pole kunagi postitanud'
+      status_unconfirmed: 'E-post on kinnitamata'
+      within_P1D: Täna
+      within_P1Y: Aasta
+      within_P30D: '30 päeva'
+      within_P7D: '7 päeva'
+    list:
+      card_joined: 'Liitunud {date}'
+      card_seen: 'Nähtud {ago}'
+      clear_selection: 'Tühjenda valik'
+      export: 'Ekspordi CSV'
+      filters: Filtrid
+      filters_n: 'Filtrid ({count})'
+      hidden: Peidetud
+      members_only: Liikmed
+      next: Järgmine
+      nothing_to_export: 'Pole midagi eksportida'
+      pages: Lehed
+      prev: Eelmine
+      search_label: 'Otsi liikmeid'
+      select_one: 'Vali {name}'
+      select_page: 'Vali see lehekülg'
+      sort: Sorteeri
+      tab_log: Logi
+    member:
+      back: 'Kõik liikmed'
+      confirm_email: 'Kinnita e-post'
+      copied: 'E-posti aadress on kopeeritud.'
+      copy_email: 'Kopeeri e-post'
+      delete: Kustuta…
+      id: 'ID {id}'
+      more: 'Veel tegevusi'
+      not_verified: 'E-post pole kinnitatud'
+      stat_seen: 'Viimati nähtud'
+      unspam: Taasta
+      view_profile: Profiil
+    never: 'mitte kunagi'
+    skip:
+      admin: admin
+      error: 'midagi läks valesti'
+      invalid: 'pole võimalik'
+      nothing: 'pole midagi taastada'
+      permission: 'pole lubatud'
+      self: 'sinu enda konto'
+    sort:
+      discussions_asc: 'Vähim vestluseid'
+      discussions_desc: 'Enim vestluseid'
+      joinedAt_asc: 'Vanimad liikmed'
+      joinedAt_desc: 'Uusimad liikmed'
+      posts_asc: 'Vähim postitusi'
+      posts_desc: 'Enim postitusi'
+    status:
+      active: Aktiivne
+      admin: Admin
+      anonymized: Anonümiseeritud
+      banned_ip: 'Bännitud IP'
+      unconfirmed: Kinnitamata

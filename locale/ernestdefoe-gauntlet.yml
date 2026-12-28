@@ -4,5 +4,87 @@
 
 ernestdefoe-gauntlet:
   api:
+    already_entered: 'Sa juba oled sellel turniiril.'
     badge: 'Seda märki pole olemas.'
     cannot_reset: 'Nullida saab ainult käimas olevat turnamenti.'
+    date: 'Sisesta korrektne kuupäev ja kellaaeg.'
+    full: 'See turniir on juba täis.'
+    predictions_closed: 'Ennustused on suletud.'
+    registration_closed: 'Registreerumised on suletud.'
+    team_full: 'Meeskond on täis.'
+    team_name: 'Sisesta kuni 100 märgi pikkune nimi.'
+  email:
+    open: 'Ava turniir'
+    promoted:
+      title: 'Oled ootenimekirjas'
+  forum:
+    bracket:
+      final: Finaal
+    editor:
+      play: Mängi
+      rewards: Auhinnad
+      save: Salvesta
+    entrants:
+      join_team: 'Liitu meeskonnaga'
+      place: Koht
+      rating: Hinnang
+      remove: Eemalda
+      remove_confirm: 'Kas eemaldada {name}?'
+      status: Staatus
+      statuses:
+        disqualified: Diskvalifitseeritud
+    manage:
+      edit: Muuda
+      publish_staff: Avalda
+    match:
+      correct_heading: 'Paranda tulemust'
+      my_score: 'Sinu punktid'
+      picks_link: 'Valib mängu'
+      picks_none: 'Pole lingitud'
+      save_correction: 'Salvesta parandus'
+      save_result: 'Salvesta tulemus'
+      save_time: 'Salvesta aeg'
+      status:
+        awaiting: 'Ootab personali'
+        completed: Mängitud
+        disputed: Vaidlustatud
+        open: 'Valmis mängimiseks'
+        pending: Ootamine
+        void: 'Pole mängitud'
+      their_score: '{name} punktid'
+      title: Matš
+    nav: Turniirid
+    predict:
+      member: Liige
+    standings:
+      diff: +/−
+      points: Punkte
+    status:
+      cancelled: Tühistatud
+      draft: Mustand
+      finished: Lõpetatud
+      running: Töös
+    tournament:
+      discussion: Vestlus
+      enter_team: 'Liitu meeskonnaga'
+      leave_team: 'Lahku meeskonnast'
+      tabs:
+        board: Edetabel
+        manage: Halda
+        matches: Matšid
+        predict: 'Minu valikud'
+      team_name: 'Meeskonna nimi'
+      team_new: 'Uus meeskond…'
+      withdraw: Lahku
+      withdraw_confirm: 'Kas lahkuda sellest turniirist?'
+    tournaments:
+      empty: 'Siin pole veel ühtegi turniiri.'
+      filters:
+        all: Kõik
+        finished: Lõpetatud
+        mine: Minu
+        open: 'Registreerumised on avatud'
+        running: Töös
+      more: 'Laadi rohkem'
+      new: 'Uus turniir'
+      title: Turniirid
