@@ -80,7 +80,7 @@ CHANGELOG
 * [`ernestdefoe/backdrop`](https://github.com/ernestdefoe/backdrop) (32 added, 70% complete)
 * [`ernestdefoe/bingo`](https://github.com/ernestdefoe/bingo) (72 added, 40% complete)
 * [`ernestdefoe/bouncer`](https://github.com/ernestdefoe/bouncer) (59 added, 24% complete)
-* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (117 added, 43% complete)
+* [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (117 added, 42% complete)
 * [`ernestdefoe/corkboard`](https://github.com/ernestdefoe/corkboard) (182 added, 43% complete)
 * [`ernestdefoe/curio`](https://github.com/ernestdefoe/curio) (15 added, 4% complete)
 * [`ernestdefoe/digest-mail`](https://github.com/ernestdefoe/digest-mail) (69 added, 12% complete)
