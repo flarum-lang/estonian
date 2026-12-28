@@ -4,11 +4,149 @@
 
 cengizkemec-social:
   forum:
+    aside:
+      comments: Kommentaarid
+      community: Kogukond
+      duration_hours: '{hours} h {minutes} min'
+      duration_minutes: '{minutes} min'
+      media: Meedia
+      members: Liikmed
+      most_liked: 'Enim meeldinud'
+      most_posts: 'Enim postitusi'
+      open_flarum_profile: 'Näita profiili'
+    auth:
+      back_to_forum: 'Tagasi foorumisse'
+      community: kogukond
+      email: E-post
+      forgot: 'Unustasid parooli?'
+      identification: 'Kasutajanimi või e-post'
+      login: 'Logi sisse'
+      logout: 'Logi välja'
+      no_account: 'Sul pole veel kontot?'
+      password: Parool
+      register: Liitu
+      register_title: 'Liitu kogukonnaga'
+      remember: 'Pea mind meeles'
+      username: Kasutajanimi
+    comments:
+      confirm_delete: 'Kas kustutada see kommentaar?'
+      placeholder: 'Kirjuta kommentaar…'
+      reply: Vasta
+      send: Saada
+      title: Kommentaarid
+    errors:
+      back_to_forum: 'Tagasi foorumisse'
+      retry: 'Proovi uuesti'
+      upload_failed: 'Üleslaadimine ebaõnnestus.'
+    feed:
+      count: '{count} postitust'
+      empty: 'Siin pole veel mdiagi'
+      filters:
+        announcements: Teadaanded
+        latest: Viimased
+        media: Meedia
+        mine: 'Minu postitused'
+        popular: Populaarsed
+      title: 'Kogukonna voog'
+    forum_widget:
+      all: Kõik
+    guest:
+      title: 'Liitu vestlusega'
+    media:
+      all: Kõik
+      delete: 'Kustuta meedia'
+      library: Kogukond
+      mine: 'Minu üleslaadimised'
+      next: 'Järgmine meedia'
+      open: 'Ava fail'
+      previous: 'Eelmine meedia'
+      remove: 'Eemalda fail'
+      types:
+        document: Dokumendid
+        image: Pildid
+        video: Video
+      upload: 'Laadi üles'
+      uploaded: 'Üleslaadimine on tehtud.'
     nav:
       bookmarks: Järjehoidjad
+      channels: Kanalid
+      community: Kogukond
       explore: Sirvi
       feed: Uudisvoog
+      forum: Foorum
+      language: Keel
       media: Meedia
+      members: liikmeid
+      messages: Sõnumid
       notifications: Teavitused
+      other_rooms: 'Muud ruumid'
+      profile: Profiil
       rooms: Ruumid
       social: Sotsiaalmeedia
+    post:
+      announcement: Teadaanne
+      back: 'Tagasi voogu'
+      bookmark: Järjehoidja
+      compose: 'Jaga midagi'
+      confirm_delete: 'Kas kustutada see postitus jäädavalt?'
+      copied: Kopeeritud
+      copy: Kopeeri
+      copy_link: 'Kopeeri see link'
+      delete: 'Kustuta postitus'
+      deleted: 'Postitus on kustutatud.'
+      edit: 'Muuda postitust'
+      edited: muudetud
+      more: 'Rohkem tegevusi'
+      publish: Avalda
+      published: 'Postitus on avaldatud.'
+      react: Reageeri
+      save: 'Salvesta muudatused'
+      share: Jaga
+      share_on_facebook: Facebook
+      share_title: 'Jaga postitust'
+      share_url: 'Postita link'
+      title: Postitus
+      visibility:
+        followers: Jälgijad
+        invite: Kutsutud
+        members: Liikmed
+        private: 'Ainult mina'
+        public: Avalik
+    reactions:
+      like: Meeldib
+    rooms:
+      capacity: Maht
+      category: Kategooria
+      create: 'Loo ruum'
+      create_user_room: 'Loom omaenda ruum'
+      description: Kirjeldus
+      edit: 'Muuda ruumi'
+      edit_title: 'Muuda ruumi'
+      expires: 'Aegub {time}'
+      invite: 'Kutsu liiget'
+      invite_link: 'Kutse link'
+      invite_link_expires: 'Link aegub'
+      invite_title: 'Kutsi luuget'
+      invited: 'Kutse on saadetud.'
+      locked: Lukustatud
+      manage: 'Halda ruumi'
+      password: Parool
+      password_title: 'Kaitstud ruum'
+      roles:
+        member: Liige
+        moderator: Moderaator
+        owner: Omanik
+      title: Ruumid
+      type: Liik
+      types:
+        permanent: Püsiv
+        temporary: Ajutine
+      unlimited: Piiramatu
+      visibility: Nähtavus
+      visibility_options:
+        private: Privaatne
+        public: Avalik
+    time:
+      days: '{count} p tagasi'
+      hours: '{count} h tagasi'
+      minutes: '{count} min. tagasi'
