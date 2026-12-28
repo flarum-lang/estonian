@@ -114,7 +114,10 @@ fof-polls:
       poll_option_image:
         help: 'Laadi üles pilt, mida näidatakse küsitluse vastusevariantide juures (valikuline).'
         label: 'Küsitluse vastuse pilt'
+      public_poll_error: 'Inimesed on juba vastanud ning seega ei saa vastajaid enam nähtavaks teha.'
+      public_poll_has_votes: 'Seda ei saa sisse lülitada pärast seda, kui inimesed on küsitlusele juba vastanud.'
       public_poll_label: 'Luba inimestel näha, kes vastasid'
+      public_poll_turning_off: 'Kui inimesed on küsitlusele juba vastanud, siis seda ei saa uuesti sisse lülitada.'
       question_placeholder: Küsimus
       settings_label: Vastamine
       submit: Saada

@@ -91,7 +91,7 @@ core:
         min_length_help: 'Tähemärkide arv, mida on vaja otsingutulemuste laadimiseks. Vaikeväärtus on 3. Väiksemad väärtused sobivad lühikeste sõnadega keeltele, nagu hiina, jaapani või korea keel, kuid annavad ebatäpsemaid vasteid. MySQL-i ja MariaDB vaikimisi sõnapõhise otsingu puhul ei leia vestluste ja postituste otsing sõnu, mis on lühemad kui andmebaasi minimaalne sõnapikkus (vaikimisi 3), välja arvatud juhul, kui CJK-otsing on sisse lülitatud.'
         min_length_label: 'Minimaalne otsingu pikkus'
         no_other_drivers: 'Otsingu draivereid pole veel saadaval. Paigalda otsingu draiveri lisaprogramm, et seda seavistada.'
-        section_label: 'Otsi draivereid'
+        section_label: Otsi
       sessions:
         config_override:
           help: 'Sessiooni pikkused on määratud failis config.php ja neid ei saa siin muuta.'
@@ -146,9 +146,9 @@ core:
       app_start_page_label: 'Rakenduse avaleht'
       app_start_page_options:
         home_page: 'Sama kui avaleht'
-      color_scheme_label: 'Värviskeem (vaikeväärtus)'
+      color_scheme_label: 'Vaikimisi värviskeem'
       color_schemes:
-        auto_mode_label: 'Kasutaja süsteem või seadistatud eelistus'
+        auto_mode_label: 'Süsteemi eelistus'
         dark_hc_mode_label: '=> core.ref.dark_hc_mode_label'
         dark_mode_label: '=> core.ref.dark_mode_label'
         light_hc_mode_label: '=> core.ref.light_hc_mode_label'
@@ -170,6 +170,7 @@ core:
       edit_footer_button: '=> core.ref.custom_footer_title'
       edit_header_button: '=> core.ref.custom_header_title'
       email_logo_heading: 'E-posti logo'
+      email_logo_height_label: 'Logo kõrgus e-kirjas'
       email_logo_text: 'Laadi üles pilt, mida kuvatakse kirjade ülaosas. See salvestatakse vormingus, mida suudab näidata iga e-posti klient. Kui sa eraldi pilti üles ei laadi, kasutatakse kirjades sinu foorumi logo koopiat. Kui kirjades kuvatakse logo asemel foorumi pealkirja, laadi oma logo uuesti üles.'
       enter_hex_message: 'Sisesta kuueteistkümnendsüsteemis värvikood.'
       favicon_heading: Väikeikoon
@@ -178,9 +179,18 @@ core:
       logo_dark_mode_text: 'Vali alternatiivne logo, mida näidatakse, kui tume režiim on sisse lülitatud.'
       logo_heading: Logo
       logo_text: 'Laadi üles pilt, mida näidatakse foorumi pealkirja asemel.'
+      offered_color_schemes:
+        default_text: Vaikeväärtus
+        label: Värviskeemid
+        needed_by_default_text: 'On vaikimisi vajalikud'
+        needs_light_and_dark_text: 'Vajab heledat ja tumedat režiimi'
+        offer_label: Pakkumised
+        offer_scheme_label: 'Pakkumine {scheme}'
       open_as_app_help: 'Telefonid avavad foorumi avakuvalt omaette aknas, ilma brauseri tööriistaribata, ning näitavad laadimise ajal laadimisekraani: rakenduse ikooni laadimisekraani taustal – ühtemoodi nii iPhone''ides, iPadides kui ka Androidis. Selleks on vaja rakenduse ikooni.'
       open_as_app_label: 'Ava kui rakendus avalehelt'
       sections:
+        color_schemes:
+          label: Värviskeemid
         custom_code:
           description: 'Lisa omaenda HTML ja CSS igale foorumi lehele.'
           label: 'Kohandatud kood'
@@ -320,7 +330,9 @@ core:
     edit_group:
       color_label: '=> core.ref.color'
       delete_button: 'Kustuta grupp'
-      delete_confirmation: 'Oled sa kindel, et tahad selle grupi kustutada? Grupi liikmeid ei kustutata.'
+      delete_confirm_button: '=> core.ref.delete'
+      delete_confirmation: 'Grupi liikmeid EI kustutata.'
+      delete_confirmation_title: 'Kas kustutada see grupp?'
       hide_label: 'Peida foorumis'
       icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
       icon_image_label: '=> core.ref.icon_image'
@@ -381,7 +393,7 @@ core:
       send_test_mail_button: Saada
       send_test_mail_heading: 'Saada proovimeil'
       send_test_mail_success: 'Proovimeili saatmine õnnestus!'
-      send_test_mail_text: 'Saada proovikiri aadressile {email}.'
+      send_test_mail_text: 'See saadab sinu salvestatud eelistustega proovikirja sinu e-posti aadressile {email}.'
       smtp_description: 'Seadista SMTP ühendus. Tavapärased seadistused: port 587 TSL-iga või port 465 SSL-iga.'
       smtp_heading: 'SMTP seaded'
       suppress_bounced_help: 'Kui see on sisse lülitatud, jäetakse teavituskirjade saatmisel vahele kasutajad, kelle e-posti aadress on tagasi põrganud või kes on esitanud rämpspostikaebuse, kuni nad oma aadressi uuendavad ja kinnitavad.'
@@ -412,7 +424,8 @@ core:
       abandoned_no_replacement: 'Selle lisaprogrammi autor ei arendata seda enam ning seega ei pruugi see uuendusi saada.'
       abandoned_with_replacement: '{replacement} on asendanud selle lisaprogrammi. Kaalu üle minemist uuemale lisaprogrammile.'
       configure_scopes: 'Kõik õigused'
-      confirm_purge: 'Eemaldatakse kõik andmebaasi kirjed ja lisad, mis seostuvad selle laiendusega. See ei kustuta laiendust; seda tuleb teha kasutades Composerit. Oled sa kindel, et soovid jätkata?'
+      confirm_purge: 'Eemaldatakse kõik andmebaasi kirjed ja lisad, mis seostuvad selle laiendusega. See ei kustuta laiendust; seda tuleb teha kasutades Composerit.'
+      confirm_purge_title: 'Kas kustutada see lisaprogramm?'
       database_driver_mismatch: 'See lisaprogramm ei toeta sinu andmebaasi draiverit.'
       deprecated: Aegunud
       disabled: Keelatud
@@ -533,7 +546,7 @@ core:
       post_without_throttle_label: 'Ilma vahepausita vastamine'
       read_heading: Vaatamine
       remove_scope_button: '=> core.ref.remove'
-      remove_scope_confirmation: 'Oled sa kindel, et soovid eemaldada ulatust {scope}?'
+      remove_scope_confirmation: 'Kas soovid eemaldada ulatust {scope}?'
       remove_scope_label: 'Eemalda ulatus {scope}'
       rename_discussions_label: 'Vestluste ümbernimetamine'
       reply_to_discussions_label: 'Vestlustele vastamine'
@@ -545,6 +558,7 @@ core:
       view_hidden_groups_label: 'Peidetud gruppide vaatamine'
       view_last_seen_at_label: 'Kasutaja viimati lehel olemise vaatamine'
       view_post_ips_label: 'Postituse IP-aadressi näitamine'
+      view_post_source_label: 'Vaata, kuidas postitused tehti (API või ühendatud rakendus)'
     permissions_controls:
       allow_indefinitely_button: 'Määramata ajaks'
       allow_never_button: 'Mitte kunagi'
@@ -555,6 +569,11 @@ core:
       members_button: '=> core.group.members'
       signup_closed_button: Suletud
       signup_open_button: Avatud
+    queue_health:
+      not_processing:
+        label: 'Järjekorda määratud tööd on töötlemata'
+      sync:
+        label: 'Käivita töid, kui külastajad ootavad'
     queue_widget:
       failed: Ebaõnnestus
       pending: Ootel
@@ -668,6 +687,7 @@ core:
       send_button: 'Saada paroolimuutmise meil'
       text: 'Vajuta allolevale nupule ja paroolimuutmise link saadetakse sinu meilile.'
       title: '=> core.ref.change_password'
+      too_many_requests_message: '=> core.ref.too_many_password_reset_requests_message'
     composer:
       close_tooltip: Sulge
       discard_button: Loobu
@@ -679,19 +699,19 @@ core:
       restore_tooltip: Taasta
     composer_discussion:
       body_placeholder: 'Kirjuta teade...'
-      discard_confirmation: 'Sa ei ole oma teemat veel postitanud. Kas tahad sellest loobuda?'
+      discard_confirmation: 'Kas tahad oma postitamata vestlusest loobuda?'
       submit_button: 'Alusta vestlust'
       title: '=> core.ref.start_a_discussion'
       title_placeholder: 'Vestluse pealkiri'
     composer_edit:
-      discard_confirmation: 'Sa pole oma muudatusi veel salvestanud. Kas soovid neist loobuda?'
+      discard_confirmation: 'Kas soovid salvestamata muudatustest loobuda?'
       edited_message: 'Muudatus tehtud.'
       post_link: 'Postitus #{number} vestluses {discussion}'
       submit_button: '=> core.ref.save_changes'
       view_button: '=> core.ref.view'
     composer_reply:
       body_placeholder: '=> core.ref.write_a_reply'
-      discard_confirmation: 'Sa pole oma vastust veel postitanud. Kas soovid sellest loobuda?'
+      discard_confirmation: 'Kas soovid oma postitamata vastusest loobuda?'
       posted_message: 'Vastus postitatud.'
       submit_button: 'Saada vastus'
       view_button: '=> core.ref.view'
@@ -699,7 +719,8 @@ core:
       cannot_reply_button: 'Ei saa vastata'
       cannot_reply_text: 'Sul pole õigust sellele vestlusele vastata.'
       delete_button: '=> core.ref.delete'
-      delete_confirmation: 'Oled sa kindel, et soovid selle vestluse kustutada?'
+      delete_confirmation: 'Vestlus ja kõik selles olevad postitused kustutatakse. Seda tegevust ei saa tagasi võtta.'
+      delete_confirmation_title: 'Kas soovid selle vestluse jäädavalt kustutada?'
       delete_forever_button: '=> core.ref.delete_forever'
       log_in_to_reply_button: 'Vastamiseks logi sisse'
       rename_button: '=> core.ref.rename'
@@ -722,6 +743,7 @@ core:
       submit_button: 'Taasta parool'
       text: 'Sisesta oma meiliaadress ja me saadame sinna paroolimuutmise lingi.'
       title: 'Unustasin parooli'
+      too_many_requests_message: '=> core.ref.too_many_password_reset_requests_message'
     header:
       admin_button: Administreerimine
       back_to_index_tooltip: 'Tagasi vestluste nimekirja'
@@ -739,10 +761,10 @@ core:
       all_discussions_link: '=> core.ref.all_discussions'
       cannot_start_discussion_button: 'Ei saa uut teemat alustada'
       mark_all_as_read_button: '=> core.ref.mark_all_as_read'
-      mark_all_as_read_confirmation: 'Oled sa kindel, et soovid kõik vestlused loetuks märkida?'
+      mark_all_as_read_confirmation: 'Kas märkida kõik vestlused loetuks?'
       mark_all_as_read_tooltip: '=> core.ref.mark_all_as_read'
       mark_filtered_as_read_button: 'Märgi loetuks'
-      mark_filtered_as_read_confirmation: 'Oled sa kindel, et soovid oma praegusele filtrile vastavad postitused loetuks märkida?'
+      mark_filtered_as_read_confirmation: 'Kas märkida kõik sinu praegusele filtrile vastavad postitused loetuks?'
       meta_title_text: '=> core.ref.all_discussions'
       refresh_tooltip: '=> core.ref.refresh'
       skip_to_main_content: 'Otse põhisisu juurde'
@@ -768,8 +790,9 @@ core:
       too_many_attempts_message: '=> core.ref.too_many_login_attempts_message'
       username_or_email_placeholder: '=> core.ref.username_or_email_placeholder'
     notifications:
-      delete_all_button: 'Kustuta kõik'
+      delete_all_button: '=> core.ref.delete'
       delete_all_confirm: 'Oled sa kindel, et soovid kustutada kõik teavitused? Seda ei saa tagasi võtta'
+      delete_all_confirm_title: 'Kas kustutada kõik teavitused?'
       delete_all_tooltip: 'Kustuta kõik teated'
       discussion_renamed_text: '{username} muutis pealkirja'
       empty_text: 'Teateid pole'
@@ -788,10 +811,11 @@ core:
       source_text: 'kasutades {source}'
     post_controls:
       delete_button: '=> core.ref.delete'
-      delete_confirmation: 'Oled sa kindel, et soovid selle postituse igaveseks kustutada? Seda toimingut ei saa tagasi võtta.'
+      delete_confirmation: 'Postitus kustutatakse. Seda toimingut ei saa tagasi võtta.'
+      delete_confirmation_title: 'Kas kustutada see postitus jäädavalt?'
       delete_forever_button: '=> core.ref.delete_forever'
       edit_button: '=> core.ref.edit'
-      hide_confirmation: 'Oled sa kindel, et soovid selle postituse kustutada?'
+      hide_confirmation: 'Kas kustutada see postitus?'
       restore_button: '=> core.ref.restore'
       toggle_dropdown_accessible_label: 'Näita postituse juhtmenüüd'
     post_list:
@@ -839,14 +863,16 @@ core:
         title: 'Uus kontrollkood'
         title_placeholder: Pealkiri
       revoke_access_token: Eemalda
-      revoke_access_token_confirmation: Kinnituskiri
+      revoke_access_token_confirmation: 'Seda tegevust ei saa tagasi võtta.'
       session_terminated: '{count, plural, one {Session lõpetatud} other {# Sessions lõpetatud}}.'
       session_termination_failed: 'Sinu sessiooni lõpetamisel tekkis tõrge.'
       sessions_heading: 'Aktiivsed sessioonid'
       show_access_token: 'Vaata kontrollkoodi'
       terminate_all_other_sessions: 'Lõpeta kõik teised sessioonid'
-      terminate_all_other_sessions_confirmation: Kinnitussõnum
+      terminate_all_other_sessions_confirmation: 'Seda tegevust ei saa tagasi võtta.'
+      terminate_all_other_sessions_confirmation_title: 'Kas lõpetada kõik teised sessioonid?'
       terminate_session: Lõpeta
+      terminate_session_confirmation_title: 'Kas lõpetada see sessioon?'
       title: Turvalisus
       token_item_title: '{title} - {token}'
       token_revoked: 'Kontrollkood on eemaldatud.'
@@ -901,6 +927,7 @@ core:
       button: Juhtpaneel
       delete_button: '=> core.ref.delete'
       delete_confirmation: 'Oled kindel, et soovid antud kasutaja kustutada? Kasutaja postitusi EI kustutata.'
+      delete_confirmation_title: 'Kas kustutada see kasutaja?'
       delete_error_message: 'Kasutaja <i>{username} ({email})</i> kustutamine ebaõnnestus'
       delete_success_message: 'Kasutaja <i>{username} ({email})</i> on kustutatud'
       edit_button: '=> core.ref.edit'
@@ -1077,6 +1104,7 @@ core:
       next_button: 'Järgmine lehekülg'
       page_counter: 'Lehekülg {current} / {total}'
     search:
+      failed_text: 'Midagi läks selle otsinguga valesti.'
       gambit_minus_button_a11y_label: 'Lisa negatiivne filter'
       gambit_plus_button_a11y_label: 'Lisa positiivne filter'
       no_results_text: 'Tundub, et tulemusi pole.'
@@ -1172,6 +1200,7 @@ core:
     title_az: 'Pealkiri (A-Z)'
     title_za: 'Pealkiri (Z-A)'
     too_many_login_attempts_message: 'Liiga palju ebaõnnestunud sisselogimise katseid. Palun oota mõned minutid ja proovi siis uuesti.'
+    too_many_password_reset_requests_message: 'Liiga palju parooli taastamise päringuid. Palun oota mõned minutid ja proovi seejärel uuesti.'
     top: Üles
     username: Kasutajanimi
     username_or_email_placeholder: 'Kasutajanimi või e-post'
