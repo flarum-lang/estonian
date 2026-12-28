@@ -6,43 +6,135 @@ tryhackx-advanced-pages:
   admin:
     edit_page:
       cancel_button: Loobu
+      conflict_load: 'Laadi uuem versioon'
+      conflict_overwrite: 'Kirjuta see üle'
+      conflict_title: 'Lehekülge on vahepeal muudetud'
       content_label: Sisu
+      content_type_label: 'Sisu liik'
+      create_title: 'Loo lehekülg'
       delete_button: Kustuta
+      delete_title: 'Kustuta lehekülg'
+      discard_button: Hülga
+      draft_restore: Taasta
+      edit_title: 'Muuda lehekülge'
+      full: Täisekraan
+      icon_label: 'Pealkirja ikoon (valikuline)'
       is_published_label: Avaldatud
+      keep_editing_button: 'Jätka muutmist'
+      meta_description_label: Kirjeldus
+      parent_label: 'Peamine lehekülg'
+      pin_icon_label: 'Menüü ikoon (valikuline)'
       preview: Eelvaade
+      raw: Tekst
+      redirect_immediate_label: 'Suuna koheselt ümber'
+      redirect_url_label: 'Ümbersuunamise URL'
+      save_stay_button: 'Salvesta ja jää lehele'
+      saved: Salvesta
+      small: 'Lahku täisekraanist'
+      tab_content: Sisu
+      tab_history: Ajalugu
+      tab_place: 'Aadress ja menüü'
+      tab_who: 'Kes seda näevad'
       title_label: Pealkiri
+      type_redirect: Ümbersuunamine
+      type_text: Lihttekst
+      unsaved_title: 'Salvestamata muudatused'
+      visible_all: Kõik
+      visible_groups_label: 'Nähtav gruppidele'
+      visible_selected: 'Ainult valitud grupid'
+      visible_selected_empty: 'Vali vähemalt üks grupp.'
     pages:
       actions_column: Tegevused
       create_button: 'Loo leht'
       draft: Mustand
       edit_button: Muuda
+      edit_button_label: 'Muuda "{title}"'
       everyone: Kõik
       groups_column: Grupid
       hidden: Peidetud
+      move_down: 'Liiguta alla'
+      move_down_label: 'Liiguta "{title}" alla'
+      move_up: 'Liiguta üles'
+      move_up_label: 'Liiguta "{title}" üles'
+      next: 'Järgmine lehekülg nimekirjas'
+      previous: 'Eelmine lehekülg nimekirjas'
       published: Avaldatud
+      restricted: 'Sisselogimine on nõutud'
+      retry: 'Proovi uuesti'
       slug_column: URL
       status_column: Staatus
       title_column: Pealkiri
       type_column: Liik
+      views_recent: '{count, number} 30 päeva jooksul'
     permissions:
+      confirm_button: 'Anna õigus'
       create_bbcode_label: 'Loo lehekülgi: BB-kood'
+      create_html_label: 'Loo lehekülgesid: HTML'
+      create_markdown_label: 'Loo lehekülgesid: Markdown'
+      create_php_label: 'Loo lehekülgesid: PHP'
       create_redirect_label: 'Loo lehekülgesid: Ümbersuunamine'
+      create_text_label: 'Loo lehekülgesid: Lihttekst'
       view_spoilers_label: 'Vaata spoileri sisu'
+    php:
+      more: 'Loe rohkem'
     sections:
       authors: 'Autorid ja PHP'
       bbcode: 'BB-koodi sildid'
       readers: Lugejatele
     settings:
+      bbcode_center: '[center]: keskele joondatud tekst'
+      bbcode_table: '[table] [tr] [th] [td]: tabelid'
+      bbcode_table_help: 'Töötab lehekülgedel ja postitustes.'
+      edit_bar: 'Leheküljelt muutmine'
+      search: 'Leheküljed otsinguaknas'
       toc: Sisukord
     support:
       button: 'Toeta projekti'
     tabs:
       pages: Leheküljed
       settings: Seaded
+    toolbar:
+      bold: Rasvane
+      center: Keskel
+      code: Kood
+      code_block: Koodiplokk
+      color: Värv
+      email: 'E-posti aadress'
+      emoji: Emoji
+      heading: Pealkiri
+      image: Pilt
+      italic: Kaldkiri
+      label: Vormindamine
+      line: 'Horisontaalne joon'
+      link: Link
+      list: Nimekiri
+      magnet: 'Magneti link'
+      numbers: 'Nummerdatud loetelu'
+      quote: Tsitaat
+      sample: tekst
+      spoiler: Spoiler
+      strike: Mahatõmmatud
+      table: Tabel
+      tasks: 'Ülesannete nimekiri'
+      underline: Allajoonitud
   forum:
+    bar:
+      edit: Muuda
+      hidden: Peidetud
     code:
       copied: Kopeeritud!
       copy: Kopeeri
       select: Vali
+    new_page: 'Uus lehekülg'
     page:
+      contents: Sisu
       loading: Laadimine...
+      navigation: 'Seotud leheküljed'
+      next: Järgmine
+      not_found_title: 'Lehekülge ei leitud'
+      php_disabled: 'See lehekülg on välja lülitatud.'
+      previous: Eelmine
+      retry: 'Proovi uuesti'
+      subpages: 'Selles sektsioonid'
+    search:
+      title: Leheküljed
