@@ -42,6 +42,7 @@ ernestdefoe-garage:
       remove_photo: 'Eemalda foto'
       remove_photo_confirm: 'Kas eemaldada see foto?'
       save: 'Salvesta muudatused'
+      story: Lugu
     entry:
       delete: Kustuta
       edit: Muuda

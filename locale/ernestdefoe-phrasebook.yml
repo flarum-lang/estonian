@@ -5,9 +5,51 @@
 ernestdefoe-phrasebook:
   admin:
     provider:
+      base_url: 'Baas URL'
       choose: Teenusepakkuja
+      effort_high: Kõrge
+      effort_low: 'Madal (soovitatav)'
+      effort_medium: Keskmine
       key: 'API võti'
+      key_link: 'Hangi võti'
+      key_remove: Eemalda
+      key_save: 'Salvesta võti'
+      key_saved_message: 'Võti on salvestatud.'
+      model: Mudel
+      optional: (valikuline)
+      price: Hind
+      price_link: Hinnakiri
+    reasons:
+      missing: Puudub
+      stale: 'Pole ajakohane'
+    runs:
+      language: Keel
+      model: Mudel
+      resume: Taasta
+      status: Staatus
+    status:
+      queued: Järjekorras
+      running: Tõlkimine
+      waiting: Ootamine
     tabs:
       provider: Teenusepakkuja
       runs: Käivitab
       translate: Tõlgi
+    translate:
+      add_language: 'Lisa keel'
+      all: Kõik
+      change: Muuda
+      estimate: 'Hinda maksumust'
+      glossary: Sõnastik
+      languages: Keeled
+      new_pack: (uus)
+      notes: 'Märkmed tõlkijale'
+      scan_title: '{language} ({code})'
+      start: 'Alusta tõlkimist'
+      tone: Toon
+      tone_formal: Ametlik
+      tone_informal: Mitteametlik
+      tone_neutral: Neutraalne
+      total: Kokku
+      up_to_date: ajakohane
+      which: Tõlgi
