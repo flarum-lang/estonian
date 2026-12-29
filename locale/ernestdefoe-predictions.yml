@@ -67,7 +67,7 @@ ernestdefoe-predictions:
       kind_help:
         choice: 'Vali üks või mitu vastust'
         number: 'Lähim pakkumine võidab'
-        yesno: 'Kas see juhtub või mitte='
+        yesno: 'Kas see juhtub või mitte?'
       question: Küsimus
       question_placeholder: 'Kes võidab tänase jalgpalli mängu?'
       remove_choice: 'Eemalda see valik'

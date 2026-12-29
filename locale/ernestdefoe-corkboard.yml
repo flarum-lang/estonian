@@ -71,11 +71,11 @@ ernestdefoe-corkboard:
       find_person: 'Leia isik'
       labels: Sildid
       link_discussion: 'Lingi vestlus'
-      loading: Laadimine
+      loading: Laadimine…
       move: Liiguta…
       no_comments: 'Kommentaare pole veel.'
       no_description: 'Kirjeldust pole.'
-      no_due: 'Tähtaega pole'
+      no_due: 'Tähtaega pole.'
       nobody: 'Kedagi pole veel.'
       older_comments: 'Vanemad kommentaarid'
       priority: Tähtsus

@@ -94,7 +94,7 @@ huoxin-filter-rule-manager:
       frontend: Sait
       global: Üldine
     save: Salvesta
-    save_error: 'Reeglite komplekti salvestamine ebaõnnestus. Vaata vigasid vormil'
+    save_error: 'Reeglite komplekti salvestamine ebaõnnestus. Vaata vigasid vormil.'
     save_success: 'Reeglite komplekt on salvestatud.'
     scope_filters:
       all: Kõik

@@ -4,9 +4,32 @@
 
 ernestdefoe-masthead:
   forum:
+    browse:
+      all: 'Kõik sektsioonid'
+      last_post: 'Viimased: {title}'
+      subtags: Alamsildid
+      title: 'Sirvi foorumit'
     compose: 'Alusta vestlust'
+    footer:
+      label: Jalus
+    games:
+      at: '@ {team}'
+      cta: 'Tee oma valik'
+      title: 'Tulevased mängud'
     hero:
       kicker: Funktsioon
       kicker_tag: 'Funtsioon · {tag}'
+      label: 'Esile tõstetud'
+    latest:
+      tab_latest: Viiamsed
+      title: 'Viimased vestlused'
     nav:
       home: Avaleht
+    topic:
+      copy_link: 'Kopeeri link'
+      deleted_user: '[kustutatud]'
+      forum: Foorum
+      jump_best_short: 'Parim vastus ›'
+      rail_best: 'Parim vastus'
+      read_time: '{count} minutiline lugemine'
+    views: '{count, plural, one {# vaatamine} other {# vaatamist}}'

@@ -6,4 +6,37 @@ ernestdefoe-hearth:
   admin:
     colors:
       accent_label: Aktsent
+      paper_label: Paber
+      presets:
+        clay: Savi
+        ink: Tint
+        lake: Järv
+        linen: Linane
+        plum: Ploom
+        rose: Roos
       title: Värvid
+    settings:
+      welcome_label: 'Näita teretulemast reklaami'
+  forum:
+    evening:
+      day: Päev
+      evening: Õhtu
+      to_day: 'Lülitu päevasele ajale'
+      to_evening: 'Lülitu õhtule'
+    house_rules:
+      title: 'Maja reeglid'
+    list:
+      mark_read: 'Märgi loetuks'
+    pills:
+      all: Kõik
+      label: Sildid
+    shelf:
+      label: Sildid
+    welcome:
+      greeting_afternoon: 'Tere päevast, {name}.'
+      greeting_evening: 'Tere õhtust, {name}.'
+      greeting_morning: 'Tere hommikust, {name}.'
+      greeting_night: 'Oled veel üleval, {name}?'
+      hide: 'Peida kuni homseni'
+      label: Teretulemast
+      log_in: 'Logi sisse'

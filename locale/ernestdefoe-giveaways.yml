@@ -4,7 +4,120 @@
 
 ernestdefoe-giveaways:
   api:
+    advent:
+      closed: 'See kalender pole avatud.'
+      not_yet: 'See uks pole veel avatud.'
+      title_required: 'Pealkiri on nõutud.'
     category_name_required: 'Kategooria nimi on nõutud.'
     enter_login: 'Sisenemiseks pead sisse logima.'
     prize_required: 'Auhind on nõutud.'
     title_required: 'Pealkiri on nõutud.'
+  forum:
+    advent:
+      builder:
+        days: Uksed
+        delete: 'Kustuta kalender'
+        description: Kirjeldus
+        door_body: 'Ukse taga'
+        door_opened: Avatud
+        door_prize: Auhind
+        door_title: Pealkiri
+        doors_heading: Uksed
+        exchange: Vaheta
+        exchange_pick: 'Vali vahetus'
+        grand_prize: Auhind
+        publish: Avalda
+        save: Salvesta
+        save_draft: 'Salvesta mustandina'
+        saved: 'Kalender on salvestatud.'
+        starts_on: 'Esimene uks'
+        timezone: Ajavöönd
+        timezone_placeholder: Foorumi
+        title: Pealkiri
+        winners: Võitjad
+      card_doors: '{count} ust'
+      card_starts: 'Algab {date}'
+      draft: Mustand
+      edit: 'Muuda kalendrit'
+      exchange_join: liitu
+      exchange_view: 'vaata ülevaadet'
+      grid_label: 'Kalendri uksed'
+      notification: 'Uks {day} on avatud'
+      over: 'Kalender on lõpetatud.'
+      remind_off: 'Tuleta mulle meelde'
+      see_winners: 'vaata võitjaid'
+      widget:
+        title: 'Tänane uks'
+    categories:
+      add: 'Lisa kategooria'
+      all: Kõik
+      manage: Kategooriad
+      manage_title: 'Halda kategooriaid'
+      name_placeholder: 'Kategooria nimi'
+      none: 'Kategooriaid pole veel.'
+    claim_answer_placeholder: 'Sinu vastus'
+    contests:
+      a_contest: võistlus
+      label: 'Võistluse auhind'
+      none: 'Pole võistluse auhind'
+      places_label: Kohad
+    delete: Kustuta
+    description_label: Üksikasjad
+    drafts_heading: 'Sinu mustandid'
+    edit: Muuda
+    ended: Lõpetatud
+    form:
+      add_to_post: 'Lisa postitusele'
+      cancel: Loobu
+      category_label: Kategooria
+      category_none: '— Pole —'
+      cover_placeholder: 'https://…'
+      description_label: Kirjeldus
+      prize_label: Auhind
+      prize_placeholder: 'Mida võitja saab?'
+      rules_label: 'Ametlikud reeglid'
+      save_draft: 'Salvesta mustandina'
+      skill_answer_label: 'Õige vastus'
+      title_label: Pealkiri
+      winner_count_label: 'Võitjate arv'
+    participants:
+      button: 'Vaata osalejaid'
+      deleted_user: 'Kustutatud kasutaja'
+      load_more: 'Laadi rohkem'
+    prize_label: Auhind
+    publish: 'Avalda kohe'
+    requirements_label: Nõuded
+    rules_label: 'Ametlikud reeglid'
+    sponsors:
+      add: 'Lisa sponsor'
+      back: Tagasi
+      delete: Kustuta
+      edit: Muuda
+      logo: 'Logo aadress'
+      manage: Sponsorid
+      manage_title: Sponsorid
+      name: Nimi
+      none: 'Sponsoreid pole veel.'
+      not_found: 'Seda sponsorit ei eksisteeri.'
+      nothing_yet: 'Siin pole veel midagi.'
+      report_campaign: Kampaania
+      report_clicks: Klikke
+      report_dates: Kuupäevad
+      report_empty: 'Kampaaniaid pole veel.'
+      report_new_members: 'Uusi liikmeid'
+      report_views: Vaatamisi
+      save: Salvesta
+      saved: 'Sponsor on salvestatud.'
+      select_label: Sponsor
+      select_none: 'Sponsorit pole'
+      stop_sharing: 'Peata jagamist'
+      visit: 'Külasta nende veebisaiti'
+      website: Veebisait
+    status_cancelled: Tühistatud
+    status_draft: Mustand
+    status_upcoming: Tulevased
+    tabs:
+      all: Kõik
+      drafts: Mustandid
+      ended: Lõppenud
+    winners_label: Võitjad

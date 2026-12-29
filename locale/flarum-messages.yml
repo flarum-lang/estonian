@@ -141,7 +141,7 @@ flarum-messages:
       message_liked_text: 'Kasutajale {username} meeldis sinu sõnum'
       message_received_text: 'Sõnum kasutajalt {user}'
     read_by_modal:
-      title: 'Loetud:'
+      title: Luges
     recipient_selection_modal:
       cannot_reply_text: 'Ei saa sõnumitele vastata'
       groups_heading: Grupid

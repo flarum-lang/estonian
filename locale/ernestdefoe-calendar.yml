@@ -40,9 +40,9 @@ ernestdefoe-calendar:
     birthday_saved: 'Sünnipäev on salvestatud.'
     birthday_section: Sünnipäev
     cancel: Loobu
-    cd_days: päeva
+    cd_days: '{count, plural, one {päev} other {päeva}}'
     cd_here: 'on siin!'
-    cd_hours: tundi
+    cd_hours: '{count, plural, one {tund} other {tundi}}'
     cd_mins: min
     cd_secs: sek
     celebrations_birthday: 'Sünnipäev 🎂'
@@ -76,7 +76,7 @@ ernestdefoe-calendar:
     field_url: 'Link (valikuline)'
     filter_all: 'Kõik sündmused'
     happening_now: 'Toimub praegu'
-    heat_active_days: 'aktiivsed päevad'
+    heat_active_days: '{count, plural, one {aktiivne päev} other {aktiivset päeva}}'
     heat_cell: '{count} päeval {date}'
     heat_less: Vähem
     heat_more: Rohkem

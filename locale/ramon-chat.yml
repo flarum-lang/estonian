@@ -64,7 +64,7 @@ ramon-chat:
       decline_invite: 'Lükka tagasi'
       edit: 'Muuda kanalit'
       everyone: 'Kõigile avatud'
-      gone: 'Seda kanalit pole enam olemas'
+      gone: 'Seda kanalit pole enam olemas.'
       invite_accepted: 'Liitusid kanaliga.'
       invite_declined: 'Lükkasid kutse tagasi.'
       invite_failed: 'Sellele kutsele ei saanud vastata.'

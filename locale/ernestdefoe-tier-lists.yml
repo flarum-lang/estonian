@@ -7,3 +7,57 @@ ernestdefoe-tier-lists:
     settings:
       max_items: 'Enim kirjeid ühes nimekirjas'
       tag_none: 'Silti pole'
+  forum:
+    card:
+      template: Mall
+    editor:
+      add: Lisa
+      add_pictures: 'Lisa pilte'
+      add_row: 'Lisa rida'
+      cancel: Loobu
+      close: Sulge
+      description: 'Kirjeldus (valikuline)'
+      discussion: 'Alusta vestlust'
+      edit_rows: 'Muuda ridasid'
+      list_title: Pealkiri
+      picture: pilt
+      publish: Avalda
+      remove: 'Eemalda nimekirjast'
+      removed: '{label} eemaldatud.'
+      rename: Nimi
+      row_down: 'Liiguta rida alla'
+      row_name: 'Rida {label}'
+      row_up: 'Liiguta rida üles'
+      save: Salvesta
+      sign_in_button: 'Logi sisse'
+      start_over: 'Alusta uuesti'
+      title_remix: 'Tee omaenda versioon'
+    embed:
+      open: 'Ava nimekiri'
+      rank_it: 'Hinda ise'
+    errors:
+      has_discussion: 'Sellel nimekirjal juba on vestlus.'
+    index:
+      filter_label: Näita
+      filters:
+        all: Algsed
+        mine: Minu
+        templates: Mallid
+      load_more: 'Laadi rohkem'
+      search: 'Otsi nimekirju'
+      sort_label: Sorteeri
+      sorts:
+        new: Uusimad
+        popular: 'Enim meeldinud'
+    show:
+      compare:
+        this: 'See nimekiri'
+        untitled: Pilt
+        you: Sina
+      copy_prompt: 'Kopeeri see link'
+      delete: Kustuta
+      edit: Muuda
+      share: Jaga
+      start_discussion: 'Alusta vestlust'
+      view_list: Nimekiri
+      views_label: Vaatamisi

@@ -3,9 +3,93 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-onramp:
+  admin:
+    export: Ekspordi
+    import: Impordi
+    load_failed: 'Sinu teekonna laadimine ebaõnnestus.'
+    settings:
+      no_group: 'Gruppi pole'
+      reminders: 'Saada meelespäid'
+      reward_group: 'Lisa gruppi'
+    steps:
+      button_label: 'Nupu tekst'
+      button_url: 'Nupu link'
+      count: 'Kui mitu korda'
+      drag: 'Järjekorra muutmiseks lohista'
+      icon: Ikoon
+      'off': 'Välja lülitatud'
+      path: Leht
+      points: Punktid
+      required: Nõutud
+      required_short: Nõutud
+      title: Pealkiri
+      type: 'Miida liige teeb'
+    tabs:
+      settings: Seaded
+      steps: Teekond
+    types:
+      discussion: 'Alusta vestluseid'
+      read: 'Loe vestlusi'
+      reply: 'Vasta vestlustele'
+      visit: 'Külasta lehte'
+    widgets:
+      journey: 'Sinu teekond'
+  forum:
+    launcher:
+      next: Järgmine
+      see_all: 'Vaata kogu oma teekonda'
+      title: 'Sinu teekond'
+    member:
+      finished: lõpetanud
+      reopen: 'Too see tagasi'
+      start: 'Alusta teekonda'
+      started: Alustanud
+      tick: 'Märgi tehtukd'
+    page:
+      title: 'Sinu teekond'
+    step:
+      skip: 'Jäta vahele'
+      skipped: 'Vahele jäetud'
+    widget:
+      title: 'Sinu teekond'
   lib:
     errors:
       too_long: 'See on liiga pikk.'
     types:
       avatar:
         button: 'Lisa foto'
+      best_answer:
+        button: 'Leia küsimus'
+      discussion:
+        button: 'Alusta vestlust'
+      email_confirmed:
+        button: 'Kontrolli minu e-posti seadeid'
+        title: 'Kinnita oma e-posti aadressi'
+      follow_discussion:
+        button: 'Leia vestlus'
+      follow_tag:
+        button: 'Vaata silte'
+      like_received:
+        button: 'Liitu vestlusega'
+      mention:
+        button: 'Leia vestlus'
+      message:
+        button: 'Ava sõnumid'
+      nickname:
+        button: 'Määra näidatav nimi'
+        title: 'Vali näidatav nimi'
+      private_discussion:
+        button: 'Ava privaatsed vestlused'
+      reaction_given:
+        button: 'Leia postitus'
+      read:
+        button: 'Sirvi vestluseid'
+      reply:
+        button: 'Leia vestlus'
+      upload:
+        button: 'Leia vestlus'
+      upvote_given:
+        button: 'Leia postitus'
+      visit:
+        button: 'Vii mind sinna'
+        title: 'Külasta lehte'

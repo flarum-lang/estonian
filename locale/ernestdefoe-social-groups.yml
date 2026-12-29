@@ -68,7 +68,7 @@ ernestdefoe-social-groups:
       words:
         join: Jälgi
         leave: 'Lõpeta jälgimine'
-        members_empty: 'Jälgijaid pole veel'
+        members_empty: 'Jälgijaid pole veel.'
         members_section: Jälgijad
       write: 'Kirjuta artikkel'
     composer:
