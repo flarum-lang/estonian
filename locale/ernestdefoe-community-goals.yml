@@ -4,8 +4,44 @@
 
 ernestdefoe-community-goals:
   forum:
+    form:
+      description: Kirjeldus
+      edit_title: 'Muuda eesmärki'
+      ends: Lõpeb
+      metric_discussions: 'Uus vestlusi'
+      metric_likes: 'Antud meeldimisi'
+      metric_members: 'Uusi liikmeid'
+      metric_replies: Vastuseid
+      name: Eesmärk
+      preset_7: 'Järgmised 7 päeva'
+      preset_month: 'See kuu'
+      preset_week: 'See nädal'
+      starts: Algab
+      tag: Silt
+      tag_choose: 'Vali silt'
+      target: Sihtmärk
+      title: 'Uus eesmärk'
+    goal:
+      ended: 'Lõppes {date}'
+      left: '{time} järgi'
+      percent: '{percent}%'
+      reached_on: 'Saavutati {date}'
+      see_all: 'Vaata kõiki'
+      starts: 'Algab {time}'
+      view: 'Vaata eesmärki'
+    manage:
+      delete: Kustuta
+      edit: Muuda
+      recount: 'Loe uuesti'
     nav: Eesmärgid
     page:
       coming_up: Tulemas
+      load_more: 'Näita vanemaid eesmärke'
+      new: 'Uus eesmärk'
       running: 'Käib praegu'
       title: 'Kogukonna eesmärgid'
+    status:
+      live: Töös
+      upcoming: Tulemas
+    top_modal:
+      you: Sina

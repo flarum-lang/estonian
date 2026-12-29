@@ -4,10 +4,57 @@
 
 ernestdefoe-stances:
   forum:
+    card:
+      closed: Suletud
+      closed_on: 'Suletud {time}'
+      closes: 'Suletakse {time}'
+      featured: 'Esile tõstetud'
+      go_to_post: 'Mine postitusele'
+      remove: 'Eemalda minu hääl'
+      voters: 'Kes hääletas'
+      you_chose: 'Sa valisid {choice}'
+      your_rating: 'Sinu hinnang'
+    filter:
+      everyone: Kõik
+    labels:
+      agree: Nõutun
+      disagree: 'Ei nõustu'
+      'no': Ei
+      'yes': Jah
+    menu:
+      anonymous: 'Tee anonüümseks'
+      close: 'Sulge hääletamine'
+      edit: Muuda
+      reopen: 'Ava hääletamine uuesti'
+    modal:
+      closes: 'Sulgeb (valikuline)'
+      first: 'Esimene nupp'
+      results: 'Näita tulemusi'
+      results_always: Alati
+      results_closed: 'Pärast selle sulgemist'
+      results_voted: 'Pärast hääletamist'
+      second: 'Teine nupp'
+      that: Teine
+      this: See
+      type: Liik
+      what_to_rate: 'Mida hinnata'
     page:
+      all_types: 'Kõik liigid'
+      hide: Peida
+      needs_badge: 'Vajab sinu häält'
+      no_votes: 'Hääli pole veel'
+      rating: '{average} viiest'
       tabs:
         closing: 'Sulgeme varsti'
         needs: 'Vajab sinu hinnangut'
         new: Uus
         trending: 'Populaarsust koguv'
+      tied: Viigis
       type: Liik
+      view: Vaata
+      vote: Hääleta
+    types:
+      agree: 'Nõustu või ära nõustu'
+      pick: 'See või teine'
+      rating: Hindamine
+      yesno: 'Jah või ei'

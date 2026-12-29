@@ -4,10 +4,79 @@
 
 ernestdefoe-answers:
   forum:
+    bounty:
+      amount: Summa
+      currency_money: Raha
+      currency_rep: Reputatsioon
+      reason_attention: 'Vajab rohkem tähelepanu'
+      reason_current: 'Vajab ajakohast vastust'
+    close:
+      reopen_button: 'Ava küsimus uuesti'
+    comments:
+      add: 'Lisa kommentaar'
+      cancel: Loobu
+      delete: Kustuta
+      delete_confirm: 'Kas kustutada see kommentaar?'
+      hidden: 'See kommentaar on peidetud.'
+      submit: 'Lisa kommentaar'
+      upvote: 'See kommentaar on kasulik'
     filter:
       all: 'Kõik küsimused'
       answered: 'Vastatud, mitte lahendatud'
       label: 'Filtreeri küsimudi'
+      solved: Lahendatud
       unanswered: Vastamata
+    history:
+      deleted_user: 'Kustutatud liige'
+      original: Algne
+      title: 'Muuda ajalugu'
+    list:
+      answers_word: '{count, plural, one {vastus} other {vastust}}'
+      votes_word: '{count, plural, one {hääl} other {häält}}'
     nav:
       review: 'Vaata vastused üle'
+    post:
+      improve: 'Täienda seda vastust'
+      suggest: 'Soovita muudatust'
+    profile:
+      empty: 'Reputatsiooni pole veel.'
+      history: Reputatsioon
+      nav: Vastused
+    review:
+      approve: 'Kiida heaks'
+      hide: Peida
+      ok: 'Näib OK'
+      open: Ava
+      reject: 'Lükka tagasi'
+      save_improved: 'Salvesta ja kiida heaks'
+      suggested_by: 'kasutajalt {username}'
+      type_first_answer: 'Esimesed vastused'
+      type_low_quality: 'Madal kvaliteet'
+      type_one_first_answer: 'Esimene astus'
+      type_one_low_quality: 'Madal kvaliteet'
+      type_one_suggested_edit: 'Soovitatud muudatud'
+      type_suggested_edit: 'Soovitatud muudatused'
+    similar:
+      dismiss: 'Ei, minu küsimus on teine'
+      title: 'Kas see on sinu küsimus?'
+    state:
+      answered: Vastatud
+      duplicate: 'Tee koopia'
+      solved: Lahendatud
+      unanswered: Vastamata
+    suggest:
+      submit: 'Saada üle vaatamiseks'
+      summary: 'Mida sa muutsid?'
+      text: Vastus
+      title: 'Soovita muudatust'
+    thread:
+      sort_label: 'Sorteeri vastuseid'
+      sort_newest: 'Uuemad eespool'
+      sort_oldest: 'Vanemad eespool'
+    vote:
+      accept: 'Nõustu selle vastusega'
+      down: 'Vastus pole kasulik'
+      down_question: 'See küsimus pole kasulik'
+      unaccept: 'Eemalda nõustumine'
+      up: 'Vastus on kasulik'
+      up_question: 'See küsimus on kasulik'

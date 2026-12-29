@@ -4,9 +4,62 @@
 
 ernestdefoe-garage:
   forum:
+    build:
+      add_update: 'Lisa uuendus'
+      comments: Kommentaarid
+      copy_link: 'Kopeeri link'
+      discuss_title: '{title}'
+      follow: Jälgi
+      gallery: Galerii
+      like: Meeldib
+      link_copied: 'Link on kopeeritud.'
+      manage: Halda
+      manage_photos: 'Halda fotosid'
+      no_updates: 'Uuendusi pole veel.'
+      publish: Avalda
+      share: Jaga
+      stats:
+        spent: Kulutatud
+        updates: Uuendused
+      story: Lugu
+    card:
+      draft: Mustand
+      latest: 'Viimased: {title}'
+    comment:
+      cancel: Loobu
+      delete: Kustuta
+      delete_confirm: 'Kas kustutada see kommentaar='
+      edit: Muuda
+      edited: muudetud
+      label: 'Kirjuta kommentaar'
+      post: Kommentaar
+      save: Salvesta
+      sign_in: 'Kommenteerimiseks logi sisse'
+    edit:
+      add_photos: 'Lisa fotosid'
+      category: Kategooria
+      photos: Fotod
+      remove_photo: 'Eemalda foto'
+      remove_photo_confirm: 'Kas eemaldada see foto?'
+      save: 'Salvesta muudatused'
+    entry:
+      delete: Kustuta
+      edit: Muuda
+      reply: Kommenteeri
     nav: Garaaž
     page:
       categories: Kategooriad
       featured: Esiletõstetud
       latest: 'Viimased tegevused'
+      load_more: 'Laadi rohkem'
+      sort:
+        followed: 'Enim jälgitud'
+        label: Sorteeri
+        liked: 'Enim meeldinud'
+        newest: Uusimad
+        updates: 'Enim uuendusi'
       title: Garaaž
+    stage:
+      complete: Lõpetatud
+      in_progress: Töös
+      planning: Planeerimisel

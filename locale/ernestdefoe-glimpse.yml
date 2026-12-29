@@ -5,8 +5,30 @@
 ernestdefoe-glimpse:
   admin:
     hours:
+      12: '12 tundi'
       168: '7 päeva'
+      24: '24 tundi'
       48: '48 tundi'
       6: '6 tundi'
     kind_photo: Fotod
+    kind_text: 'Tekst värvil'
+    kind_video: Videod
     lifetime: 'Lood kaovad pärast'
+  api:
+    too_large: 'See fail on liiga suur.'
+  forum:
+    audience:
+      everyone: Kõik
+      followers: Jälgijad
+      members: Liikmed
+    bar:
+      add: 'Lis aoma loole'
+      your_story: 'Sinu lugu'
+    viewer:
+      label: '{name} lugu'
+      more: 'Veel valikuid'
+      mute: Vaigista
+      next: Järgmine
+      previous: Eelmine
+      react: Reageeri
+      your_story: 'Sinu lugu'
