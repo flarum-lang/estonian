@@ -5,9 +5,60 @@
 ernestdefoe-earshot:
   forum:
     hero:
+      chapters: Peatükid
+      clean: Puhas
+      download: 'Laadi alla'
+      followers: Jälgijad
+      following: Jälgimine
+      host: Host
+      hosts: Hostid
+      play_episode: 'Esita episoodi'
+      play_latest: 'Viimati esitatud'
       podcast: Podcast
+      reply: Vasta
     index:
       latest: 'Viimane {date}'
       title: Podcastid
+    links:
+      apple: 'Apple Podcast'
+      overcast: Overcast
+      pocketcasts: 'Pocket Casts'
+      rss: RSS
+      spotify: Spotify
+      youtube: YouTube
+    modal:
+      audio: Heli
+      audio_file: 'Laadi fail üles'
+      audio_url: 'Link failile'
+      category: Kategooria
+      category_placeholder: 'nt. Tehnoloogia'
+      chapters: Peatükid
+      color: Värv
+      delete_show: 'Kustuta seriaal'
+      description: Kirjeldus
+      edit_show: 'Muuda seriaali'
+      hosts: Hostid
+      hosts_placeholder: 'kasutajanimi, kasutajanimi'
+      language: Keel
+      moderation: Modereerimine
+      new_show: 'Uus seriaal'
+      no_tag: 'Silti pole'
+      notes: 'Näita märkmeid'
+      publish: Avalda
+      save: Salvesta
+      season: Hooaeg
+      tag: Silt
+      title: Pealkiri
     nav:
       link: Podcastid
+    player:
+      back: '15 sekundit tagasi'
+      forward: '30 sekundit edasi'
+      pause: Paus
+      play: Esita
+      speed: 'Esitamise kiirus'
+    show:
+      edit: 'Muuda seriaali'
+      left: '{time} järgi'
+      load_more: 'Laadi rohkem'
+      played: Esitatud

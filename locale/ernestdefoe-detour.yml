@@ -3,9 +3,89 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-detour:
+  admin:
+    csv:
+      export: 'Laadi alla CSV'
+      export_title: Ekspordi
+      import: Impordi
+      import_title: Impordi
+    load_more: 'Laadi rohkem'
+    lookups:
+      post: postitus
+      tag: silt
+      topic: vestlus
+      user: liige
+    missing:
+      clear: 'Tühjenda logi'
+      col_hits: Klikke
+      col_seen: 'Viimati nähtud'
+      col_url: Aadress
+      delete: Kustuta
+      export: 'Ekspordi CSV'
+      first_seen: 'esimene {time}'
+      ignore: Ignoreeri
+      search: 'Otsi aadresse'
+      unignore: 'Peata ignoreerimine'
+    modal:
+      add_title: 'Lisa ümbersuunamine'
+      edit_title: 'Muuda ümbersuunamist'
+      mode: Kui
+      note: Märkus
+      save: Salvesta
+      saved: 'Ümbersuunamine on salvestatud.'
+      source: 'Vana aadress'
+    modes:
+      always: Alati
+    platforms:
+      discourse: Discourse
+      invision: 'Invision Community'
+      mybb: MyBB
+      nodebb: NodeBB
+      phpbb: phpBB
+      smf: SMF
+      vanilla: Vanilla
+      vbulletin: 'vBulletin 3 / 4'
+      vbulletin5: 'vBulletin 5'
+      webwiz: 'Web Wiz Forums'
+      xenforo: XenForo
+    presets:
+      install: Paigalda
+      reinstall: 'Paigalda uuesti'
+      remove: Eemalda
+    redirects:
+      add: 'Lisa ümbersuunamine'
+      all_types: 'Kõik liigid'
+      col_hits: Kasutatud
+      delete: Kustuta
+      edit: Muuda
+      gone: läinud
+      sort_hits: 'Enim kasutatud'
+      sort_recent: Uusimad
+    server:
+      run: Kontrolli
+    settings:
+      page_message_label: Sõnum
+      page_title_label: Pealkiri
+      suggestions_label: 'Soovita vestlusi'
+    statuses:
+      301: '301 · jäädavalt liigutatud'
+      302: '302 · ajutiselt liigutatud'
+    tabs:
+      csv: 'Impordi ja ekspordi'
+      missing: '404 logi'
+      redirects: Ümbersuunamised
+    test:
+      gone: läinud
+      label: 'Testi aadressi'
+      submit: Testi
+    types:
+      exact: Täpne
+      prefix: Eesliide
   api:
+    preset_unknown: 'Tundmatu platform.'
     status_invalid: 'Vali 301, 302 või 410.'
   views:
     gone_title: 'See lehekülg on leitud'
     not_found_title: 'Lehekülge ei leitud'
     search_button: Otsi
+    search_placeholder: 'Otsi foorumist'

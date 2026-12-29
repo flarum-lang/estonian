@@ -3,6 +3,47 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-masthead:
+  admin:
+    accent:
+      custom: Kohandatud
+      green: Roheline
+      purple: Lilla
+      red: Punane
+    cover:
+      fill: 'Täida bänner'
+      label: 'Bänneri pilt'
+    footer:
+      add: 'Lisa link'
+      icon: Ikoon
+      icon_placeholder: 'Ikoon (valikuline)'
+      name: Nimi
+      remove: 'Eemalda see link'
+      url: Aadress
+    hero:
+      source_tag: Silt
+      style_label: Paigutus
+      style_overlay: Täislaius
+      tag_label: Silt
+      tag_none: 'Vali silt'
+      tag_secondary: '{name} (teisejärguline)'
+    home:
+      list: 'Vestluste nimekiri'
+      portal: Portaal
+    pictures:
+      label: Pildid
+      'off': 'Pilte pole'
+    preset:
+      gameday: 'Mängu päev'
+      label: Eelseadistus
+      sunday: Pühapäev
+    section:
+      footer: Jalus
+      hero: 'Esiletõstetud lood'
+      home: Avaleht
+      look: Välimus
+    topic:
+      polls_post: Postituses
+      polls_sidebar: Külgribal
   forum:
     browse:
       all: 'Kõik sektsioonid'
@@ -26,10 +67,20 @@ ernestdefoe-masthead:
     nav:
       home: Avaleht
     topic:
+      about: 'Selle vestluse kohta'
       copy_link: 'Kopeeri link'
       deleted_user: '[kustutatud]'
       forum: Foorum
       jump_best_short: 'Parim vastus ›'
+      last_reply: 'Viimane vastus'
+      link_copied: 'Link on kopeeritud.'
+      open_picture: 'Ava täielik pilt'
+      participants_label: Osalejaid
       rail_best: 'Parim vastus'
       read_time: '{count} minutiline lugemine'
+      replies: Vastuseid
+      reply: Vasta
+      share: Jaga
+      started: Alustatud
+      views: Vaatamisi
     views: '{count, plural, one {# vaatamine} other {# vaatamist}}'

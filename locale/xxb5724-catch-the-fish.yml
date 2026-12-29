@@ -3,8 +3,65 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 xxb-catch-the-fish:
+  admin:
+    permissions:
+      visible: 'Kalade nägemine'
+    settings:
+      discussion: Vestlused
+      general: Üldine
+      tags-control:
+        add: 'Lisa valgesse nimekirja'
+        choose: 'Vali silt'
+        delete: 'Eemalda valgest nimekirjast'
+        down: 'Liiguta alla'
+        up: 'Liiguta üles'
+      tags-header:
+        probability: Tõesnäosus
+        tag: Silt
+      user: Kasutajad
   forum:
+    caught-fish-modal:
+      submit-continue: Jätka
+      submit-name: 'Salvesta nimi'
+      title: 'Püüdsid kala!'
+    edit-fish:
+      create: 'Loo kala'
+      delete: 'Kustuta kala'
+      delete-confirmation: 'Kas kustutada kala "{name}"?'
+      name: Nimi
+      save: 'Salvesta kala'
+    edit-round:
+      ends-at: 'Lõpu aeg'
+      starts-at: 'Alguse aeg'
     moderate:
       add: Lisa
       delete: Kustuta
       edit: Muuda
+      fishes: Kalad
+    new-fish-modal:
+      title: 'Uus kala'
+    page-ranking:
+      title: HInnangud
+    table-fish:
+      actions: Tegevused
+      edit: Muuda
+      image: Pilt
+      loading: Laadimine...
+      name: Nimi
+      new: 'Uus kala'
+      no-user-name: 'Ilma nimeta'
+      no-user-place: Juhuslik
+      upload: 'Laadi üles uus pilt'
+    table-ranking:
+      count: 'Püütud kalad'
+      loading: Laadimine...
+      rank: Nimi
+      user: Kasutaja
+    table-round:
+      actions: Tegevused
+      edit: Muuda
+      end: Kuni
+      fishes: Kalad
+      loading: Laadimine...
+      name: Nimi
+      start: Alates
