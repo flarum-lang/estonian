@@ -3,8 +3,126 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 cengizkemec-contact-page:
+  admin:
+    sections:
+      access: Ligipääsuõigused
+      appearance: Välimus
+      email: E-post
+      fields: 'Vormi väljad'
+      form: 'Vormi seadistamine'
+      general: Üldine
+      limits: 'Sõnumite limiit'
+      localization: Tõlkimine
+      security: Turvalisus
+      turnstile: 'Cloudflare Turnstile'
+    settings:
+      access_mode_disabled: 'Välja lülitatud'
+      access_mode_everyone: Kõik
+      access_mode_guests: 'Ainult külalised'
+      access_mode_label: 'Kes saavad tagasisidevormi kasutada?'
+      access_mode_registered: 'Ainult registreerunud kasutajad'
+      categories_help: 'Üks kategooria rea kohta. Kui nimekiri on tühi, siis kategooria väli on peidetud.'
+      categories_label: 'Kontakti kategooriad'
+      custom_css_label: 'Kohandatud CSS'
+      default_language_auto: 'Kasuta foorumi keelt'
+      default_language_label: 'Vaikimisi keel'
+      enabled_label: 'Lülita tagasiside vorm sisse'
+      field_category_enabled_label: 'Lülita kategooria väli sisse'
+      field_category_label_label: 'Kategooria silt'
+      field_category_placeholder_label: 'Kategooria kohahoidja'
+      field_category_required_label: 'Nõua kategooriat'
+      field_label_help: 'Jäta tühjaks, et kasutada tõlgitud vaikeväärtust.'
+      field_message_label_label: 'Sõnumi silt'
+      field_message_placeholder_label: 'Sõnumi kohahoidja'
+      field_message_required_label: 'Nõua sõnumi sisestamist'
+      field_phone_enabled_label: 'Lülita telefoni väli sisse'
+      field_phone_label_label: 'Telefoni silt'
+      field_phone_placeholder_label: 'Telefoni kohatäitja'
+      field_phone_required_label: 'Nõua telefoni'
+      field_placeholder_help: 'Jäta tühjaks, et kasutada tõlgitud vaikeväärtust.'
+      language_en: Inglise
+      language_tr: Türgi
+      max_request_bytes_label: 'Maksimaalne päringu suurus (baitides)'
+      message_max_length_label: 'Sõnumi maksimaalne pikkus'
+      message_min_length_label: 'Sõnumi minimaalne pikkus'
+      nav_label_label: Menüüsilt
+      page_description_help: 'Näidatakse lehekülje pealkirja all. Ainult lihttekst.'
+      page_description_label: 'Lehekülje kirjeldus'
+      page_title_label: 'Lehekülje pealkiri'
+      privacy_url_label: 'Privaatsuspoliitika URL'
+      sender_name_label: 'Saatja nimi'
+      show_in_navigation_label: 'Näita külgriba menüüs'
+      subject_max_length_label: 'Maksimaalne teema pikkus'
+      success_message_label: 'Eduka sõnumi saatmise teade'
+      turnstile_appearance_always: 'Alati nähtav'
+      turnstile_appearance_interaction_only: 'Ainult interaktsioon'
+      turnstile_appearance_label: 'Turnstile välimus'
+      turnstile_enabled_label: 'Lülita Cloudflare Turnstile sisse'
+      turnstile_expected_hostname_label: 'Ootuspärane hostinimi'
+      turnstile_secret_key_label: 'Turnstile salajane võti'
+      turnstile_site_key_label: 'Turnstile saidi võti'
+      turnstile_theme_auto: Automaatne
+      turnstile_theme_dark: Tume
+      turnstile_theme_label: 'Turnstile teema'
+      turnstile_theme_light: Hele
+    validation:
+      boolean: '{field} peab olema sees või väljas.'
+      integer: '{field} peab olema täisarv.'
+      required: '{field} on nõutud.'
+  email:
+    category_label: Kategooria
+    email_label: 'E-posti aadress'
+    footer: 'Saadetud foorumist {forumTitle}.'
+    guest: Külaline
+    message_label: Sõnum
+    name_label: 'Täielik nimi'
+    'no': Ei
+    no_category: Määramata
+    no_message: 'Sõnumit pole'
+    no_subject: 'Teemat pole'
+    not_provided: 'Pole sisestatud'
+    phone_label: Telefoninumber
+    privacy_label: 'Privaatsuspoliitikaga nõustumine on kohustuslik'
+    registered_user: 'Registreerunud kasutaja'
+    subject_label: Teema
+    submitted_at_label: Saadetud
+    submitter_type_label: Saatja
+    unknown_sender: 'Tundmatu saatja'
+    'yes': Jah
   forum:
+    access:
+      guest_submissions_disabled: 'Külaliste poolt kirjade saatmine on praegu välja lülitatud.'
+      registered_not_allowed: 'Tagasisidevorm on saadaval ainult külalistele.'
+      registered_submissions_disabled: 'Liikmete poolt kirjade saatmine on praegu välja lülitatud.'
+      unavailable: 'Tagasisidevorm pole praegu saadaval.'
+    character_count: '{count} / {max} märki'
+    errors:
+      generic: 'Midagi läks valesti. Palun proovi uuesti.'
+      mail_delivery_failed: 'Sinu sõnumi saatmine ebaõnnestus. Palun proovi hiljem uuesti.'
+      payload_too_large: 'Saadetud andmed on liiga suur.'
+      turnstile_missing: 'Palun lõpeta turvakinnitus.'
+    fields:
+      email_label: 'E-posti aadress'
+      email_placeholder: sina@sinusait.ee
+      message_label: Sõnum
+      name_label: 'Täielik nimi'
+      name_placeholder: 'Sinu täielik nimi'
+      subject_label: Teema
+      subject_placeholder: 'Mille kohta su sõnum on?'
     nav: Kontakt
+    optional_field: Valikuline
     page_title: Kontakt
+    privacy_link: privaatsus
+    required_field: Nõutud
+    required_note: 'Tärniga märgitud väljad on kohustuslikud.'
+    select_category: 'Vali kategooria'
     send_another: 'Saada teine sõnum'
     sending: Saatmine...
+    submit_button: 'Saada sõnum'
+    success_message: 'Sinu sõnum on saadetud. Aitäh!'
+    validation:
+      category_invalid: 'Palun vali kategooria.'
+      email_invalid: 'Palun sisesta korrektne e-posti aadress.'
+      phone_invalid: 'Palun sisesta korrektne telefoninumber.'
+      privacy_required: 'Jätkamiseks pead nõustuma meie privaatsuspoliitikaga.'
+      required: '{field} on kohustlik.'

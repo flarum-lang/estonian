@@ -3,7 +3,41 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-sticker-book:
+  admin:
+    rarity:
+      common: '=> ernestdefoe-sticker-book.forum.rarity.common'
+      epic: '=> ernestdefoe-sticker-book.forum.rarity.epic'
+      legendary: '=> ernestdefoe-sticker-book.forum.rarity.legendary'
+      rare: '=> ernestdefoe-sticker-book.forum.rarity.rare'
+    sets:
+      add_set: 'Uus komplekt'
+      add_sticker: 'Lisa kleeps'
+      art: 'Kleepsu pilt'
+      available_from: 'Saadaval alates'
+      available_until: 'Saadaval kuni'
+      cancel: Loobu
+      delete: Kustuta
+      description: 'Kirjeldus (valikuline)'
+      edit: Muuda
+      gift_username: Kasutajanimi
+      hidden: Peidetud
+      move_down: 'Liiguta alla'
+      move_up: 'Liiguta üles'
+      name: Nimi
+      replace_art: 'Asenda pilt (valikuline)'
+      save: Salvesta
+      window_from_tag: 'Alates {date}'
+      window_until_tag: 'Kuni {date}'
+    settings:
+      odds_common: Tavaline
+      odds_epic: Eepiline
+      odds_legendary: Legendaarne
+      odds_rare: Haruldane
   forum:
+    album:
+      filter:
+        all: Kõik
+        missing: Puudub
     hero:
       complete: valmis
     nav: 'Kleepsude raamat'
@@ -11,3 +45,72 @@ ernestdefoe-sticker-book:
       tab:
         album: 'Minu album'
         trades: Vahetused
+    profile:
+      nav: Kleepsud
+    react:
+      button: Kleeps
+    reveal:
+      flip_all: 'Näita kõiki'
+      new: Uus
+      opening: Avamine…
+      see_album: 'Vaata minu albumit'
+    sticker:
+      you_need: 'Sul pole veel seda.'
+    trade:
+      change: Vaheta
+    trades:
+      accept: Aktsepteeri
+      cancel: 'Võta tagasi'
+      decline: 'Lükka tagasi'
+      status:
+        accepted: Valmis
+        declined: 'Tagasi lükatud'
+        expired: Aegunud
+  lib:
+    errors:
+      sticker_art_required: 'Vali kleepsu pilt.'
+    starter:
+      forest-friends:
+        bear-cub:
+          name: Karupoed
+        bunny:
+          name: Jänes
+        fox:
+          name: Rebane
+        frog:
+          name: Konn
+        hedgehog:
+          name: Siil
+        owl:
+          name: Öökull
+        raccoon:
+          name: Pesukaru
+      forum-life:
+        404:
+          name: '404'
+        first:
+          name: Esimene!
+        plus-one:
+          name: '+1'
+      snack-attack:
+        avocado:
+          name: Avokaado
+        coffee-cup:
+          name: Kohvikruus
+        ice-cream-cone:
+          name: Jäätis
+        pizza-slice:
+          name: Pitsatükk
+        sushi-roll:
+          name: 'Sushi rull'
+      space-cadets:
+        comet:
+          name: Komeet
+        moon-face:
+          name: 'Unine kuu'
+        rocket:
+          name: Rakett
+        supernova:
+          name: Supernoova
+        ufo:
+          name: UFO

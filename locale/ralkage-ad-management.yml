@@ -4,8 +4,128 @@
 
 ralkage-ad-management:
   admin:
+    ads:
+      alt_text: 'Alt tekst'
+      approve: 'Kiida heaks'
+      approve_image: 'Kiida pildi muutmine heaks'
+      content: 'HTML/JS sisu'
+      create: 'Loo reklaam'
+      edit: 'Muuda reklaami'
+      end_date: 'Lõpu kuupäev'
+      filter:
+        active: Aktiivne
+        all: Kõik
+        inactive: Mitteaktiivne
+        pending_review: 'Ootab ülevaatamist'
+        rejected: 'Tagasi lükatud'
+      group_visibility: 'Grupi nähtavus'
+      height: 'Kõrgus (pikslites)'
+      image_url: 'Pildi URL'
+      is_active: Aktiivne
+      link_url: 'Lingi URL'
+      max_clicks: 'Maks. klikke'
+      max_impressions: 'Maks. vaatamisi'
+      name: 'Reklaami nimi'
+      owner: 'Reklaami omanik'
+      pending_image_badge: 'Pilt on ootel'
+      priority: Tähtsus
+      reject: 'Lükka tagasi'
+      reject_image: 'Lükka pildi muutmine tagasi'
+      select_zone: 'Vali piirkond...'
+      start_date: 'Alguse kuupäev'
+      stats:
+        clicks: Klikke
+        impressions: Vaatamisi
+      status: Staatus
+      statuses:
+        active: Aktiivne
+        inactive: Mitteaktiivne
+        pending_review: 'Ootab ülevaatamist'
+        rejected: 'Tagasi lükatud'
+      title: Reklaamid
+      type: 'Reklaami liik'
+      types:
+        adsense: 'Google AdSense'
+        html: HTML
+        image: Pilt
+      width: 'Laius (pikslites)'
+      zone: Piirkond
+    analytics:
+      clicks_by_day: 'Klikke päevas'
+      clicks_header: Klikke
+      date: Kuupäev
+      period: Periood
+      period_clicks: 'Klikke (perioodil)'
+      periods:
+        30d: 'Viimased 30 päeva'
+        7d: 'Viimased 7 päeva'
+        90d: 'Viiamsed 90 päeva'
+      select_ad: 'Vali reklaam...'
+    cancel: Loobu
     nav:
       title: 'Reklaamide haldamine'
+    permissions:
+      submit_ad: 'Lisa reklaame'
+    save: Salvesta
+    settings:
+      compression_method: Pakkimismeetod
+      expiration_body_template: 'Sisu mall'
+      expiration_reminder_days: 'Aegumise meeldetuletus (päevades)'
+      expiration_subject_template: 'Teema mall'
+      expiration_templates_title: 'Aegumise e-posti mallid'
+      image_settings_title: 'Pildi seaded'
+      notifications_title: 'E-posti teavitused'
+      performance_body_template: 'Sisu mall'
+      track_clicks: 'Jälgi klikke'
+      track_impressions: 'Jälgi vaatamisi'
     tabs:
       ads: Reklaamid
       settings: Seaded
+    zones:
+      ads_count: Reklaamid
+      create: 'Loo piirkond'
+      default_badge: Vaikimisi
+      description: Kirjeldus
+      dimensions: Mõõdud
+      display_mode: 'Näitamise režiim'
+      display_modes:
+        rotate: Pööra
+      edit: 'Muuda piirkonda'
+      is_active: Aktiivne
+      label: 'Näidatav silt'
+      max_height: 'Maks. kõrgus (pikslit)'
+      max_width: 'Maks. laius (pikslites)'
+      name: 'Piirkonna nimi'
+      position: Asukoht
+      positions:
+        above_footer: 'Jaluse kohal'
+        below_header: 'Päise all'
+        between_posts: 'Postituste vahel'
+        custom: Kohandatud
+        footer: Jalus
+        header: Päis
+        sidebar: Külgriba
+      sort_order: 'Sorteerimise järjekord'
+  forum:
+    ad:
+      sponsored: Sponsoreeritud
+    ads:
+      alt_text: 'Alt tekst'
+      image_url: 'Pildi URL'
+      link_url: 'Lingi URL'
+      name: 'Reklaami nimi'
+      select_zone: 'Vali piirkond...'
+      zone: Piirkond
+    nav:
+      my_ads: 'Minu reklaamid'
+    page:
+      cancel: Loobu
+      edit_image: 'Muuda pilti'
+      stats: Statistika
+      status:
+        active: Aktiivne
+        expired: Aegunud
+        inactive: Mitteaktiivne
+        pending: 'Ootab ülevaatamist'
+        rejected: 'Tagasi lükatud'
+        scheduled: Ajastatud

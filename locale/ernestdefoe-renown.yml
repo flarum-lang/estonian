@@ -6,10 +6,35 @@ ernestdefoe-renown:
   admin:
     status:
       replay_help: 'Kui lisaprogramm Renown on paigaldatud, saab iga liige kogemuspunkte, mida tema varasem tegevus teenis: ajaloole ei kehti päevalimiidid ega jahtumisajad, need kehtivad ainult pärast paigaldamist tehtud tegevusele. Kedagi ei tehta automaatselt "Prestiiži" liigmeks, kelle ajalugu on väärt rohkem kui 100. tase, jääb 100. tasemele (kõrgeim tase) ja ülejäänud kogemuspunktid kogutakse varusse, nii et "Prestiiž" on valmis aktiveerimiseks. Taasesitus käib taustal (ajastaja, kuni see leht on avatud, või php flarum renown:rebuild). Ajalugu tähendab kõike enne Renowni paigaldamist: selle uuesti käivitamine ei maksa pärast seda tehtud tegevuse eest kunagi topelt ning sel hetkel peidetud postitused ei anna midagi.'
+  forum:
+    board:
+      title: Edetabel
+    boost:
+      in_tag: 'sildiga {tag}'
+      starts: 'algab {time}'
+    card:
+      level: 'Tase {level}'
+    nav: Edetabel
   lib:
     ranks:
       1: 'Uus kasutaja'
+      10: Tähelepanuväärne
+      11: Sammas
+      12: Mentor
+      14: Tšempion
+      17: Ikoon
+      18: Legend
+      19: Müütiline
       2: Külastaja
+      20: Surematu
       3: Liige
       4: Tavaline
       5: Panustaja
+      6: Hääl
+      9: Veteran
+    source_other: 'Muud tegevused'
+    tiers:
+      17: Supernoova
+      18: Galaktika
+      19: Kosmos
+      21: Igavene
