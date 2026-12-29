@@ -3,10 +3,206 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-depot:
+  admin:
+    categories:
+      add: 'Lisa kategooria'
+      color: Värv
+      delete: Kustuta
+      description: Kirjeldus
+      edit: Muuda
+      edit_title: 'Muuda {name}'
+      icon: Ikoon
+      name: Nimi
+      parent: Sees
+      save: Salvesta
+      slug: Aadress
+    settings:
+      max_upload: 'Suurim üleslaadimine (MB)'
+      seo_title_placeholder: Allalaadimised
+      window_1: '1 tund'
+      window_168: '7 päeva'
+      window_24: '24 tundi'
   forum:
+    card:
+      last_30_days: '30 päeva'
+      pending: 'Ootab heakskiitu'
+      see_category: 'Vaata, mis siin sees on'
+      updated_badge: Uuendatud
+    download:
+      copy: Kopeeri
+      expect: 'Ootuspärane tulemus:'
+      install_title: Paigaldamine
+      os_linux: Linux
+      os_mac: macOS
+      os_windows: Windows
+      retry: 'Midagi ei juhtunud?'
+      retry_link: 'Laadi otse alla.'
+      watch: Jälgi
+      watch_title: 'Hangi järgmine versioon'
+      watching: Jälgimisel
+    edit:
+      save: 'Salvesta muudatused'
+      title: 'Muuda üksikasju'
+    empty:
+      none_title: 'Siin pole veel ühtegi faili'
+      reset: 'Tühjenda filtrid'
+    file:
+      all_versions: 'Kõik versioonid'
+      approve: 'Kiida heaks'
+      at_a_glance: 'Kiire pilk'
+      author: Autor
+      buy: Osta
+      cancel: Loobu
+      change_added: Lisatud
+      change_changed: Muudetud
+      change_fixed: Parandatud
+      delete: Kustuta
+      delete_review: Kustuta
+      delete_review_confirm: 'Kas kustutada see ülevaade?'
+      delete_version: 'Kustuta see versioon'
+      documentation: Dokumentatsioon
+      download: 'Laadi alla v{version}'
+      download_old: 'v{version} · {time}'
+      download_version: 'Laadi alla v{version}'
+      edit: 'Muuda üksikasju'
+      edit_reply: 'Muuda oma vastust'
+      edit_review: 'Muuda oma ülevaadet'
+      external: 'väline link'
+      featured: Esiletõstetud
+      get_it: 'Hangi see'
+      helpful: 'Oli abiks ({count})'
+      install: Paigaldamine
+      install_with_composer: 'Paigalda Composeriga'
+      last_30: '{count} 30 päeva jooksul'
+      latest: Viimased
+      licence: Litsents
+      login_to_download: 'Alla laadimiseks logi sisse'
+      login_to_review: 'Ülevaate lisamiseks logi sisse'
+      manage_listing: 'Halda oma nimekirja'
+      missing_back: 'Tagasi allalaadimistesse'
+      missing_title: 'See fail pole enam siin'
+      more_like_this: 'Rohkem selliseid'
+      new_version: 'Lisa versioon'
+      no_download_permission: 'Sa ei saa siin faile alla laadida'
+      no_reviews: 'Ülevaateid pole veel.'
+      older_versions: 'Vanemad versioonid'
+      optional: Valikuline
+      paid: Tasuline
+      release_notes: 'Väljalaske märkmed'
+      reply: 'Vasta autorile'
+      reply_placeholder: 'Kirjuta vastus…'
+      reply_save: 'Postita vastus'
+      required: Nõutud
+      requires: 'Vajad ka'
+      screenshot: 'Ekraanipilt {n}'
+      sell_own: 'Müü seda faili'
+      tab_discussion: Vestlused
+      tab_overview: Ülevaade
+      tab_reviews: Ülevaated
+      tab_versions: Versioonid
+      this_version: 'See versioon'
+      thread_open: 'Avab foorumis'
+      total_downloads: allalaadimist
+      total_installs: paigaldust
+      updated: 'uuendatud {time}'
+      version_downloads: '{count} allalaadimist'
+      versions: Versioonid
+      view_on_github: 'Vaata GitHubis'
+      view_profile: Profiil
+      watch: 'Jälgi uuendusi'
+      watchers: '{count} jälgib'
+      watching: Jälgimine
+      write_review: 'Kirjuta ülevaade'
+    hero:
+      count: '{count, plural, one {# fail} other {# faili}}'
+    lightbox:
+      next: 'Järgmine ekraanipilt'
+      previous: 'Eelmine ekraanipilt'
+    link:
+      label: Vestlus
+      save: 'Link sellele vestlusele'
+      title: 'Kasutajatoe vestlus'
     nav:
       all: 'Kõik failid'
       link: Allalaadimised
       mine: 'Minu failid'
+      subcategories: Alamkategooriad
       toggle: 'Vali kategooria'
+      upload: 'Laadi fail üles'
+    notifications:
+      new_version: 'Uus versioon: {version}'
+    price:
+      from: 'Alates {price}'
+      per_day: '{price} päevas'
+      per_month: '{price} kuus'
+      per_week: '{price} nädalas'
+      per_year: '{price} aastas'
+    review:
+      body_label: 'Mida peaksid teised inimesed teadma? (valikuline)'
+      label_3: 'On OK'
+      label_4: Hea
+      label_5: Suurepärane
+      rating: 'Sinu hinnang'
+      submit: 'Postita ülevaade'
+    spotlight:
+      details: 'Vaata üksikasju'
+      download: 'Laadi alla v{version}'
+      downloads: allalaadimist
+      featured: Esiletõstetud
+      get_it: Hangi
+      install: 'Kuidas paigaldada'
+      installs: paigaldust
+      label: 'Esiletõstetud failid'
     title: Allalaadimised
+    toolbar:
+      clear_filter: 'Töötab versiooniga {version}'
+      compat: 'Filtreeri versiooni järgi'
+      load_more: 'Näita rohkem'
+      search: 'Otsi faile'
+      showing: '{count, plural, one {# fail} other {# faili}}'
+      sort_downloads: 'Enim alla laetud'
+      sort_newest: Uusimad
+      sort_rating: 'Kõrgeimalt hinnatud'
+      view: Paigutus
+      view_grid: 'Näita kaartidena'
+      view_list: 'Näita nimekirjana'
+    upload:
+      add_shots: 'Lisa ekraanipilt'
+      back: Tagasi
+      category_label: Kategooria
+      cover: Kaanepilt
+      description_label: Kirjeldus
+      install_label: 'Paigaldamise sammud'
+      licence_label: Litsents
+      lines_help: 'Üks samm rea kohta.'
+      link_label: 'Allalaadimise link'
+      name_label: Nimi
+      next: Jätka
+      no_tagline: 'Kokkuvõtet pole veel'
+      remove: Eemalda
+      replace: Asenda
+      repo_label: Hoidla
+      repo_placeholder: omanik/hoidla
+      source_github: GitHub
+      source_link: Link
+      source_link_help: 'Majutatud mujal'
+      source_upload: 'Laadi üles'
+      source_upload_help: 'Sinu arvutist'
+      step_details: Üksikasjad
+      step_media: Ekraanipildid
+      step_review: Ülevaade
+      step_source: Fail
+      step_support: Kasutajatugi
+      submit: Saada
+      tagline_label: 'Üherealine kokkuvõte'
+      thread_linked: 'Lingitud failiga'
+      thread_opening: 'Postituse avamine'
+      title: 'Laadi fail üles'
+      version_label: Versioon
+    version:
+      lines: 'Üks rea kohta'
+      number: Versioon
+      save: 'Avalda see versioon'
+  lib:
+    kiosk:
+      file: 'Laadib faili alla'

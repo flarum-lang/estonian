@@ -3,7 +3,107 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 datlechin-debugbar:
+  admin:
+    collectors:
+      label: Paneelid
+    open_by_default:
+      label: 'Alusta laiendamist'
   lib:
+    blank: tühi
     collapse: 'Peida veatuvastuse riba'
+    empty: 'Midagi pole salvesatud.'
+    environment:
+      empty: 'Pole midagi teatada.'
+      groups:
+        drivers: Draiverid
+        flarum: Flarum
+        php: PHP
+      keys:
+        cache: Vahemälu
+        database: Andmebaas
+        mail: E-post
+        maintenance: Hooldus
+        memory_limit: 'Mälu limiit'
+        opcache: OPcache
+        queue: Päring
+        sapi: Kasutajaliides
+        session: Sessioon
+        timezone: Ajavöönd
+        url: URL
+        version: Versioon
+    errors:
+      failed: 'Selle profiili laadimine ebaõnnestus.'
+    extensions:
+      columns:
+        dependencies: Sõltub
+        id: Lisaprogramm
+        title: Nimi
+        version: Versioon
+      empty: 'Ühtegi lisaprogrammi pole paigaldatud.'
+      enabled: 'Sisse lülitatud'
+      filter: 'Filtreeri lisaprogramme…'
+      installed: Paigaldatud
+    filter_placeholder: Filter…
+    mail:
+      headers:
+        bcc: Pimekoopia
+        cc: Koopia
+        from: Saatja
+        to: Saaja
+      hide: Peida
+      show: Näita
+      statuses:
+        sending: Saatmine
+        sent: Saadetud
+    messages:
+      levels:
+        debug: Veatuvastus
+        error: Viga
+        info: Info
+        warning: Hoiatus
     'no': Ei
+    queries:
+      bindings: Parameetrid
+      connection: Ühendus
+      count: Päringud
+      duplicates: Duplikaadid
+      duration: 'Aeg kokku'
+      preview: Parameetritega
+    request:
+      admin: Administraator
+      groups: Grupid
+      guest: Külaline
+      method: Meetod
+      sections:
+        json_api: 'JSON:API'
+        overview: Ülevaade
+      status: Staatus
+      uri: URI
+      user: Kasutaja
+    requests:
+      none: 'Päringut pole'
+      toggle: 'Vali päring'
+    settings:
+      count: Seaded
+      empty: 'Seadeid pole salvestatud.'
+      filter: 'Filtreeri võtmeid…'
+      groups: Grupid
+    summary:
+      duration: 'Serveris veedetud aeg'
+      memory: 'Kõrgeim kasutatud mälu hulk'
+      queries: 'Andmebaasi päringud'
+    tabs:
+      cache: Vahemälu
+      environment: Keskkond
+      events: Sündmused
+      extensions: Lisaprogrammid
+      mail: E-post
+      messages: Sõnumid
+      queries: Päringud
+      request: Päring
+      settings: Seaded
+      timeline: Ajatelg
+    timeline:
+      total: Kokku
+      unfinished: (lõpetamata)
     'yes': Jah

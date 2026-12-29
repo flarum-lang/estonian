@@ -4,5 +4,44 @@
 
 ernestdefoe-testimonials:
   admin:
+    aspects:
+      remove: Eemalda
+      up: 'Liiguta üles'
     settings:
       ratings: 'Tähtedega hinnang'
+  forum:
+    byline:
+      anonymous: Liige
+      since: 'Liige alates {year}'
+    course:
+      share: 'Jaga oma kogemust'
+    page:
+      chip_all: Kõik
+      chip_rated: 'Hinnatud 5 ja ülespoole'
+      featured: Esiletõstetud
+      load_more: 'Laadi rohkem'
+    share:
+      about_community: Kogukond
+      about_course: Kursus
+      about_depot: Allalaadimine
+      about_post: 'Üks minu postitustest'
+      about_tag: Silt
+      byline: 'Näita minu nime kui'
+      byline_first: 'Ainult eesnimi'
+      byline_full: 'Nimi ja pilt'
+      change: Muuda
+      counter: '{count} / {max}'
+      find_download: 'Otsi allalaadimisi'
+      optional: Valikuline
+      pick_course: 'Vali kursus, mille sa lõpetasid'
+      pick_tag: 'Vali silt'
+      rating: 'Sinu hinnang'
+      title: 'Jaga oma kogemust'
+      title_wording: 'Paranda sõnastust'
+    subject:
+      community: Kogukond
+    widget:
+      carousel_title: 'Mida liikmed ütlevad'
+      read_thread: 'Loe teemat'
+      see_all: 'Vaata kõiki'
+      slide: '{index} / {count}'

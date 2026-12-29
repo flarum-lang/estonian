@@ -8,4 +8,122 @@ ernestdefoe-stepwise:
       upload_photos: 'Lisa juhendite fotod'
     settings:
       currency_label: Valuuta
+      image_urls_label: 'Luba piltide kasutamine teistelt veebisaitidelt'
+      photo_max_mb_help: '1 ja 50 vahel.'
       photo_max_mb_label: 'Suurim foro üleslaadimine (MB)'
+      photo_max_px_label: 'Foto pikima külje pikkus (pikslites)'
+  api:
+    photo_missing: 'Vali foto, mida üles laadida.'
+  forum:
+    card:
+      based_on: 'Põhineb teisele juhendile'
+      before: 'Enne kui alustad'
+      continue: 'Jätka · etapp {step}. Etappe kokku {count}'
+      cost: Hind
+      difficulty: Raskus
+      duration:
+        days: '{count} p'
+        hours: '{count} h'
+        minutes: '{count} min'
+        seconds: '{count} s'
+      level_1: Lihtne
+      level_2: Keskmine
+      level_3: Raske
+      level_4: Ekspordi
+      materials: Materjalid
+      needs: Vajad
+      note: 'Märkus:'
+      print: 'Prindi see juhend'
+      read_again: 'Loe uuesti'
+      reading:
+        awake: 'Ekraan jääb tööle'
+        back: Tagasi
+        close: 'Sulge lugemise režiim'
+        done_close: Sulge
+        done_local: 'Kõik {count} etappi on tehtud. Sinu edenemine on salvestatud selles brauseris.'
+        done_saved: 'Kõik {count} etappi on tehtud. Sinu edenemine on salvestatud sinu kontole.'
+        done_title: 'Said sellega hakkama'
+        finish: Lõpeta
+        hint: '← → liigutamiseks · Esc sulgemiseks'
+        label: 'Lugemise režiim'
+        needs: 'Mida sa vajad'
+        next: 'Järgmine etapp'
+        step_of: 'Etapp {n}. Etappe kokku {count}'
+        steps: Etapid
+      remix: 'Kombineeri seda juhendit'
+      reset: 'Alusta uuesti'
+      start: 'Alusta juhendit'
+      step_done: 'Märgi etapp {n} tehtuks'
+      steps: Etapid
+      steps_count: '{count, plural, one {# etapp} other {# etappi}}'
+      time: Aeg
+      tip: 'Vihje:'
+      tools: Tööriistad
+      warning: 'Hoiatus:'
+      yields: Tulemus
+    library:
+      all_tags: 'Kõik sildid'
+      any_difficulty: 'Kõik raskused'
+      any_time: 'Kõik pikkused'
+      continue: 'Jätka seal, kuhu sa pooleli jäid'
+      load_more: 'Laadi rohkem'
+      nav: Juhendid
+      no_results: 'Neile filtritele ei vasta ükski juhend.'
+      remix: Kombineeri
+      search_placeholder: 'Otsi juhendeid'
+      sort: Sorteeri
+      sort_postId: Uusimad
+      sort_stepCount: 'Vähim arv etappe'
+      sort_totalSeconds: Kiireimad
+      steps: '{count, plural, one {# etapp} other {# etappi}}'
+      title: Juhendid
+      under: 'Lühem kui {time}'
+    timer:
+      done: 'Aeg on otsas'
+      pause: 'Peata taimer'
+      reset: 'Nulli taimer'
+      resume: 'Taasta taimer'
+      start: 'Alusta {time} taimerit'
+  lib:
+    composer:
+      button: Juhend
+      card_edit: 'Muuda juhendit'
+      card_label: 'Juhend: {title}'
+      card_untitled: 'Pealkirjata juhend'
+    form:
+      add_before: 'Lisa hoiatus'
+      add_group: 'Lisa grupp'
+      add_materials: 'Lisa materjal'
+      add_step: 'Lisa etapp'
+      add_tools: 'Lisa tööriist'
+      cost: 'Hind ({currency})'
+      description: Kirjeldus
+      difficulty: Raskus
+      difficulty_none: Määramata
+      duplicate: Duplikaat
+      group_cost: 'Grupi hind'
+      group_time: 'Grupi aeg'
+      group_title: 'Grupi nimi'
+      insert: 'Sisesta juhend'
+      list_before: 'Enne, kui alustad'
+      list_materials: Materjalid
+      list_tools: Tööriistad
+      move_down: 'Liiguta {name} alla'
+      move_to: 'Liiguta gruppi'
+      move_up: 'Liiguta {name} üles'
+      note_note: Märkus
+      note_tip: Vihje
+      note_warning: Hoiatus
+      remix_start: 'Alusta minu versiooni'
+      remove: Eemalda
+      remove_step: 'Kustuta etapp'
+      save: 'Salvesta juhend'
+      step_photo: Foto
+      step_placeholder: 'Mida teha selles etapis'
+      tab_overview: Ülevaade
+      time_placeholder: '1h 30m'
+      title_edit: 'Muuda juhendit'
+      title_new: 'Kirjuta juhend'
+      upload: 'Laadi üles'
+      uploading: Üleslaadimine…
+      yields: Tulemus
