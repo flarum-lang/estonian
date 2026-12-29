@@ -13,6 +13,16 @@ ernestdefoe-testimonials:
     byline:
       anonymous: Liige
       since: 'Liige alates {year}'
+    controls:
+      decline: 'Lükka tagasi'
+      edit: Muuda
+      edit_wording: 'Paranda sõnastust'
+      feature: 'Tõsta esile'
+      hide_depot: 'Peida vidinatest'
+      move_down: 'Liiguta alla'
+      move_up: 'Liiguta üles'
+      restore: 'Too see tagasi'
+      unfeature: 'Lõpeta esile tõstmine'
     course:
       share: 'Jaga oma kogemust'
     page:
@@ -20,6 +30,41 @@ ernestdefoe-testimonials:
       chip_rated: 'Hinnatud 5 ja ülespoole'
       featured: Esiletõstetud
       load_more: 'Laadi rohkem'
+    profile:
+      status:
+        declined: 'Tagasi lükatud'
+        removed: 'Maha võetud'
+        spam: Avaldamata
+    queue:
+      approve: 'Kiida heaks'
+      approve_feature: 'Kiida heaks ja tõsta esile'
+      cancel: Loobu
+      consent_external_no: 'Ainult foorum'
+      decline: 'Lükka tagasi'
+      decline_send: 'Lükka tagasi ja ütle neile'
+      edit: 'Paranda sõnastust'
+      joined: 'Liitunud {date}'
+      keys_approve: 'kiida heaks'
+      keys_decline: 'lükka tagasi'
+      keys_feature: 'tõsta esile'
+      keys_move: liiguta
+      reasons:
+        short: 'Liiga lühike, et kedagi aidata'
+      select_all: 'Vali kõik'
+      shows:
+        anonymous: 'Näitab: anonüümsena'
+        first: 'Näitab: ainult eesnime'
+        full: 'Näitab: nime ja pilti'
+      spam: 'Märgi rämspostituseks'
+      tabs:
+        declined: 'Tagasi lükatud'
+        featured: 'Esile tõstetud'
+        pending: Ootel
+        removed: 'Maha võetud'
+        spam: Rämpspostitus
+      trust_level: 'Usalduse tase {level}'
+      why: 'Miks mitte?'
+      why_help: 'Liige näeb seda.'
     share:
       about_community: Kogukond
       about_course: Kursus
@@ -27,6 +72,7 @@ ernestdefoe-testimonials:
       about_post: 'Üks minu postitustest'
       about_tag: Silt
       byline: 'Näita minu nime kui'
+      byline_anonymous: Anonüümne
       byline_first: 'Ainult eesnimi'
       byline_full: 'Nimi ja pilt'
       change: Muuda
@@ -35,7 +81,10 @@ ernestdefoe-testimonials:
       optional: Valikuline
       pick_course: 'Vali kursus, mille sa lõpetasid'
       pick_tag: 'Vali silt'
+      preview: Eelvaade
       rating: 'Sinu hinnang'
+      save: Salvesta
+      submit: 'Saada üle vaatamiseks'
       title: 'Jaga oma kogemust'
       title_wording: 'Paranda sõnastust'
     subject:

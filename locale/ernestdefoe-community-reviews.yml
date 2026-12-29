@@ -4,7 +4,70 @@
 
 ernestdefoe-community-reviews:
   admin:
+    categories:
+      add: 'Lisa kategooria'
+      color: Värv
+      delete: 'Kustuta kategooria'
+      description: Kirjeldus
+      details: Kategooria
+      icon: 'Ikoon (Font Awesome klass)'
+      move_down: 'Liiguta alla'
+      move_up: 'Liiguta üles'
+      name: Nimi
+      new_placeholder: 'Uus kategooria nimi'
+      parent: Peamine
+      top_level: 'Kõrgeim tase'
+    criteria:
+      add: 'Lisa väli'
+      copied: 'Väli lisati sellesse kategooriasse.'
+      copy: 'Lisa kategooriasse…'
+      delete: 'Kustuta väli'
+      move_down: 'Liiguta alla'
+      move_up: 'Liiguta üles'
+      name: 'Välja nimi'
+      weight: Kaalukus
+    fields:
+      add: 'Lisa üksikasju'
+      delete: 'Kustuta üksikasjad'
+      label: Silt
+      new_label: 'Uued üksikasjad'
+      title: 'Toote üksikasjad'
+      type: Liik
+      type_choice: Valik
+      type_number: Arv
+      type_text: Tekst
+    merge:
+      done: 'Tooted on liidetud.'
+      submit: Liida
+      title: 'Liida tooted'
     permissions:
       add_items: 'Kõik tooted'
       comment: 'Toote kommentaarid'
       view: 'Vaata ülevaateid'
+      write: 'Kirjuta ülevaated'
+    settings:
+      comments_per_page: 'Kommentaare lehe kohta'
+      display_order_asc: 'Vanimast uuemani'
+      display_order_desc: 'Uusimast vanemani'
+      extra_pros_cons: 'Plussid ja miinused'
+      extras: Lisad
+      item_order_date: 'Lisamis ekuupäev'
+      item_order_dir: 'Järjekorra suund'
+      item_order_dir_asc: Kasvavalt
+      item_order_dir_desc: Kahanevalt
+      item_order_name: Nimi
+      items: Tooted
+      items_per_page: 'Tooteid lehe kohta'
+      merchants: Kaupmehed
+      photos: Fotod
+      reviews_per_page: 'Ülevaateid lehe kohta'
+      save: 'Salvesta seaded'
+      saved: 'Seaded on salvestatud.'
+      writing: 'Ülevaate kirjutamine'
+    tabs:
+      categories: Kategooriad
+      merge: 'Liida tooted'
+      settings: Seaded
+  api:
+    category_missing: 'Vali kategooria.'
+    comment_empty: 'Kirjuta esmalt midagi.'

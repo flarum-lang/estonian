@@ -4,5 +4,32 @@
 
 ernestdefoe-kudos:
   forum:
+    archive:
+      title: 'Eelmised nädalad'
+    banner:
+      dismiss: 'Peida see'
+    card:
+      approve: 'Kiida heaks'
+      hide_note: 'Peida märkus'
+      restore_note: 'Näita märkust uuesti'
+      withdraw: 'Võta see tagasi'
+    designs:
+      sunrise: Päikesetõus
+    give:
+      change: Muuda
+      design: 'Vali kaart'
+      search_placeholder: 'Sisesta kasutajanimi'
     person:
+      former: 'Kunagine liige'
       hidden: Liige
+    profile:
+      this_week: 'see nädal'
+    queue:
+      button: Järjekord
+      title: 'Ootab heakskiitu'
+    wall:
+      more: 'Näita rohkem'
+    week:
+      newer: 'Uuem nädal'
+      older: 'Vanem nädal'
+      this_week: 'See nädal'
