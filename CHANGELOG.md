@@ -9,18 +9,21 @@ CHANGELOG
 
 * [`cengizkemec/flarum-contact-page`](https://github.com/cengizkemec/flarum-contact-page) (109 added, 49% complete)
 * [`cengizkemec/flarum-social`](https://github.com/cengizkemec/flarum-social) (124 added, 15% complete)
+* [`dashzeveg/flarum-ads-manager`](https://github.com/dashzeveg/flarum-ads-manager) (173 added, 100% complete)
 * [`datlechin/flarum-debugbar`](https://github.com/datlechin/flarum-debugbar) (78 added, 55% complete)
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (3 changed, 42% complete)
 * [`ernestdefoe/community-reviews`](https://github.com/ernestdefoe/community-reviews) (56 added, 16% complete)
 * [`ernestdefoe/corkboard`](https://github.com/ernestdefoe/corkboard) (2 changed, 43% complete)
 * [`ernestdefoe/depot`](https://github.com/ernestdefoe/depot) (176 added, 48% complete)
+* [`ernestdefoe/detour`](https://github.com/ernestdefoe/detour) (65 added, 37% complete)
+* [`ernestdefoe/earshot`](https://github.com/ernestdefoe/earshot) (47 added, 37% complete)
 * [`ernestdefoe/gauntlet`](https://github.com/ernestdefoe/gauntlet) (65 added, 20% complete)
 * [`ernestdefoe/giveaways`](https://github.com/ernestdefoe/giveaways) (102 added, 28% complete)
 * [`ernestdefoe/hangout`](https://github.com/ernestdefoe/hangout) (12 added, 3% complete)
 * [`ernestdefoe/hearth`](https://github.com/ernestdefoe/hearth) (24 added, 35% complete)
 * [`ernestdefoe/hype-market`](https://github.com/ernestdefoe/hype-market) (18 added, 13% complete)
 * [`ernestdefoe/kudos`](https://github.com/ernestdefoe/kudos) (18 added, 12% complete)
-* [`ernestdefoe/masthead`](https://github.com/ernestdefoe/masthead) (18 added, 12% complete)
+* [`ernestdefoe/masthead`](https://github.com/ernestdefoe/masthead) (59 added, 36% complete)
 * [`ernestdefoe/member-desk`](https://github.com/ernestdefoe/member-desk) (106 added, 27% complete)
 * [`ernestdefoe/onramp`](https://github.com/ernestdefoe/onramp) (56 added, 23% complete)
 * [`ernestdefoe/predictions`](https://github.com/ernestdefoe/predictions) (1 changed, 42% complete)
@@ -37,6 +40,7 @@ CHANGELOG
 * [`ralkage/flarum-ext-ad-management`](https://github.com/Ralkage/flarum-ext-ad-management) (102 added, 61% complete)
 * [`ramon/chat`](https://github.com/ram0ng1/chat) (1 changed, 27% complete)
 * [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (88 added, 51% complete)
+* [`xxb5724/catch-the-fish`](https://github.com/Xiaoxiaobai5724/catch-the-fish) (44 added, 35% complete)
 
 
 All changes: [2.0.8...2.0.9](https://github.com/flarum-lang/estonian/compare/2.0.8...2.0.9).
