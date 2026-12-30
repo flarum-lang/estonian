@@ -16,6 +16,7 @@ flarum-mcp:
       copied: 'Kopeeritud lõikelauale.'
       copy_button: Kopeeri
       copy_failed: 'Lõikelauale kopeerimine ebaõnnestus.'
+      kind_prompt: Käsk
       kind_resource: Ressurss
       kind_template: 'Ressursi mall'
       kind_tool: Tööriist

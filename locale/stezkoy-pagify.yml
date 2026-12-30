@@ -7,9 +7,21 @@ stezkoy-pagify:
     settings:
       discussion_list_heading: 'Vestluste nimekiri'
       enableDiscussionList: 'Jaga vestluste nimekiri lehekülgedeks'
+      enablePostList: 'Jaga kasutaja postituste voog lehekülgedeks'
       iconClose: Sulge
       iconReset: Nulli
       pagerMode: Režiim
       pagerPreview: Eelvaade
       pager_mode_compact: Kompaktne
       pager_mode_full: Täielik
+      paginationPosition: 'Lehekülje numbrite asukoht'
+      perPage: 'Vestluseid lehe kohta'
+      perPage-Placeholder: 'Vaikimisi: 20'
+      postListPerPage: 'Postitusi lehe kohta'
+      postListPerPage-Placeholder: 'Vaikimisi: 20'
+      postListPosition: 'Leheküljenumbrite asukoht'
+      postStreamPosition: 'Postituse leheküljenumbrite asukoht'
+      post_list_heading: 'Kasutaja postituste voog'
+      post_stream_heading: 'Postituste voog'
+      postsPerPage: 'Postitusi lehe kohta'
+      postsPerPage-Placeholder: 'Vaikimisi: 20'

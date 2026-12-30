@@ -2,6 +2,13 @@
 # Use https://weblate.rob006.net/projects/flarum2/flarum-oauth-provider/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-audit:
+  lib:
+    browser:
+      oauth_client:
+        created: 'Lisati OAuth klient {client}'
+        deleted: 'Kustutati OAuth klient {client}'
+        updated: 'Muudeti OAuth klienti {client}'
 flarum-gdpr:
   lib:
     data:
@@ -15,6 +22,7 @@ flarum-oauth-provider:
         heading: Rakendused
       connections_none: 'Liikmeid pole'
       delete_button: Kustuta
+      delete_confirm_title: 'Kas kustutada see OAuth klient?'
       edit_button: Muuda
       id_column: 'Kliendi ID'
       last_used: 'Viimati kasutatud {ago}'
@@ -51,6 +59,8 @@ flarum-oauth-provider:
       applications: Rakendused
       self_registered: 'Ise registreeritud'
       settings: Seaded
+  api:
+    scope_unknown_message: 'Tundmatu ulatus: {scope}.'
   forum:
     authorize_error:
       error_code: 'Viga:'
@@ -66,7 +76,12 @@ flarum-oauth-provider:
     consent:
       approve_button: Autoriseeri
       deny_button: Loobu
+      from_host: 'saidilt {host}'
+      intro: 'Tere {username}, {client} soovib ligipääsu sinu kontole.'
+      redirect_host: 'Pärast sinu otsust saadetakse sind hostile {host}.'
+      scopes_heading: 'See võimaldab sellel:'
       title: 'Autoriseeri rakendus'
+      unverified: 'kinnitamata, ise allkirjastatud'
   lib:
     gambits:
       users:

@@ -5,17 +5,28 @@
 huseyinfiliz-sticky-title:
   admin:
     settings:
+      integrations_section_title: 'Kolmanda osapoole integreerimised'
       mobile_scroll_options:
         always: 'Näita alati'
         never: 'Ära näita kunagi'
         scroll_down: 'Näita alla kerides'
         scroll_up: 'Näita üles kerides'
-      mobile_section_title: 'Seaded mobiilil'
+      mobile_section_title: 'Mobiili päis'
       save_settings: 'Salvesta seaded'
+      scrubber_replace_desktop_label: 'Töölauad (992px and wider)'
       scrubber_replace_options:
         both: 'Nii mobiilil kui ka arvutis'
         desktop: 'Ainult arvutis'
         mobile: 'Ainult mobiilil'
         never: 'Ära asenda kunagi'
+      scrubber_replace_tablet_label: 'Tahvlid (768px – 991px)'
+      tabs:
+        display: Välimus
+        integrations: Integreerimised
+      tag_color_style_label: 'Sildi värvi stiil'
+      tag_color_style_options:
+        background: 'Taustavärv (vaikimisi)'
+        border: 'Ainult piirjoone värv'
+        text: 'Ainult teksti värv'
       title: 'Kleepuva pealkirja seaded'
-      web_section_title: 'Töölaua seaded'
+      web_section_title: 'Töölaua paneel'

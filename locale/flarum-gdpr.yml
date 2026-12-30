@@ -89,6 +89,8 @@ flarum-gdpr:
         subject: 'Konto kustutamine on lõpetatud'
     export_available:
       subject: 'Andmete eksport on saadaval'
+    exported_by_other:
+      subject: 'Sinu andmed on eksporditud'
   forum:
     badges:
       anonymized_user: 'Anonümiseeritud kasutaja'
@@ -109,11 +111,15 @@ flarum-gdpr:
       export-ready: 'Sinu andmete eksport kasutajakonto {username} andmetega on valmis allalaadimiseks.'
     process_erasure:
       anonymization_button: 'Anonümiseeri kasutaja'
+      auto_processing_failed: 'Automaatne töötlemine ebaõnnestus mitmel korral ja nõuab käsitsi tegevust.'
       comments_label: 'Kommentaarid (valikuline)'
-      confirm: 'Oled sa kindel, et soovid kustutada kasutaja {name} konto režiimis {mode}?'
+      confirm: 'See konto kustutatakse {mode} režiimis. Seda tegevust ei saa tagasi võtta.'
+      confirm_title: 'Kas kustutada {name} konto?'
       confirmed_at: 'Kinnitatud: {date}'
       deletion_button: 'Kustuta kasutaja'
       eligible_at: 'Sobib automaatseks töötlemiseks: {date}'
+      kept_anonymization: '{username} valis kasutaja anonümiseerimise, aga see ebaõnnestus. Automaatne töötlemine kasutab seda meetodit uuesti.'
+      kept_deletion: '{username} valis kasutaja kustutamise, aga see ebaõnnestus. Automaatne töötlemine kasutab seda meetodit uuesti.'
       requested_at: 'Päringu kuupäev: {date}'
       text: '{name} on küsinud konto kustutamist.'
       title: 'Protsessi kustutamise nõue'
@@ -125,9 +131,11 @@ flarum-gdpr:
       request_button: 'Nõua kustutamist'
       status:
         awaiting_user_confirmation: "Sa peaks olema saanud kirja, millega saad kinnitada oma konto kustutamise soovi.\n"
+        processing: "Sinu konto kustutamise päring on praegu töötlemisel.\n"
         user_confirmed: "Oled kinnitanud oma konto kustutamise soovi. See toiming tehakse ära 30 päeva jooksul vastavalt GDPR nõuetele.\n"
       text: 'Kui su soov on kätte saadud ja kinnitanud siis admin vaatab sinu päringu 30 päeva jooksul üle vastavalt GDPR nõuetele.'
       title: 'Nõua konto kustutamist'
+      too_many_requests_message: '=> core.ref.too_many_attempts_message'
     settings:
       data:
         heading: 'Isiklikud andmed'
@@ -135,6 +143,7 @@ flarum-gdpr:
       export_data_help: 'Andmete eksportimine väljastab allalaaditava faili, milles on kõik sinu kontoga seotud informatsioon. See hõlmab postitusi, kommentaare ja profiili andmeid.'
       request_erasure_button: 'Kusuta konto'
       request_erasure_help: 'Andmete kustutamise korral kustutatakse kõik sinu konto ja sellega seotud andmed. See toiming on pöördumatu. Enne jätkamist veendu, et oled salvestanud kõik info mida sa soovid alles hoida.'
+      view_erasure_request_button: 'Vaata kustutamise päringut'
   lib:
     data:
       avatar:

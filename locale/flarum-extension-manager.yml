@@ -13,7 +13,7 @@ flarum-extension-manager:
       add_label: 'Uus autentimisviis'
       add_modal:
         host_label: Host
-        host_placeholder: 'Näidis: bearer.flarum.org'
+        host_placeholder: github.org
         secret_placeholder: 'kontrollkood või parool'
         submit_button: Saada
         token_label: Kontrollkood
@@ -22,12 +22,13 @@ flarum-extension-manager:
         username_placeholder: kasutajanimi
       delete_confirmation: 'Oled sa kindel, et soovid seda autentimisviisi kustutada?'
       delete_label: 'Kustuta autentimisviis'
-      edit_label: 'Muuda autentimisviisi'
+      edit_label: Asenda
       fields:
         host: Host
         password: Parool
         token: Kontrollkood
         username: Kasutajanimi
+      github_token_note: 'Composer foorumis {forum}'
       hide: Peida
       no_auth_methods_configured: 'Ühtegi autentimisviisi pole seadistatud. See on valikuline funktsioon edasijõudnutele, mis võimaldab paigaldada privaatsetest hoidlatest.'
       remove_button_label: 'Eemalda autentimisviis'
@@ -35,15 +36,16 @@ flarum-extension-manager:
       remove_q: 'Eemaldada?'
       show: Näita
       submit_button: 'Salvesta kasutajaandmed'
-      title: Autentimiseviisid
+      title: Autentimine
+      token_stored: 'kontrollkood on salvestatud'
       type_help:
         github-oauth: 'Privaatsed GitHubi hoidlad'
         gitlab-token: 'GitLab.com või sinu enda GitLab'
       types:
         bearer: 'HTTP Bearer'
-        github-oauth: 'GitHub OAuth'
+        github-oauth: 'GitHubi kontrollkood'
         gitlab-oauth: 'GitLab OAuth'
-        gitlab-token: 'GitLab kontrollkood'
+        gitlab-token: 'GitLabi kontrollkood'
         http-basic: 'Kasutajanimi ja parool'
       username_stored: 'kasutajanimi {username}'
     composer:
@@ -53,13 +55,13 @@ flarum-extension-manager:
       edit_repository_label: 'Muuda hoidlat'
       minimum_stability:
         help: 'Seda liiki pakette pole lubatud paigaldada. Muuda seda ainult siis kui sa tõesti tead, mida sa teed.'
-        label: 'Minimaalne stabiilsus'
+        label: 'Kui lõpetatud see väljaanne peab olema'
         options:
           alpha: Alfa
           beta: Beeta
           dev: Arendusversioon
           rc: 'Väljalaske kandidaat'
-          stable: 'Stabiilne (soovitatud)'
+          stable: Stabiilne
         recommended: soovitatud
         short:
           alpha: 'varased eelvaated'
@@ -76,7 +78,7 @@ flarum-extension-manager:
         duplicate: 'See hoidla on juba loetletud.'
         filter: 'Filtreeri hoidlaid'
         help: "Lisa hoidlaid, millest lisaprogramme paigaldada. See on funktsioon asjatundjatele. Ära lisa hoidlaid, mis pole usaldusväärsed, kuna selle kaudu võidakse sinu serveris käivitada pahatahtliku koodi.\n"
-        label: Hoidlad
+        label: 'Kuhu Composer vaatab'
         no_match: 'Ükski hoidla ei vasta päringule "{query}".'
         open: 'Ava uuel vahekaardil'
         placeholders:
@@ -87,11 +89,12 @@ flarum-extension-manager:
         type_help:
           vcs: 'GitHub, GitLab, Bitbucket või mõni Git host'
         types:
-          composer: composer
-          path: kaust
-          vcs: vcs
+          artifact: 'Kaust või paki arhiivid'
+          composer: 'Composeri hoidla'
+          path: 'Kaust selles serveris'
+          vcs: 'Git hoidla'
         will_add: 'Lisab {name} hoidlast {where}.'
-      title: Composer
+      title: Allikad
     exceptions:
       composer_command_failure: 'Käivitamine ebaõnnestus. Heida pilk composeri logidele kaustas storage/logs/composer.'
       extension_already_installed: 'Laiendus on juba paigaldatud.'
@@ -102,11 +105,11 @@ flarum-extension-manager:
         extension_not_found: 'Seda lisa ei leitud või seda pole olemas.'
         extensions_incompatible_with_new_major: "Mõned paigaldatud lisaprogrammid pole uusima versiooniga ühilduvad. Oota, kuni arendajad on oma lisaprogramme uuendanud või eemalda need lisaprogrammid enne jätkamist.\n"
     extensions:
-      already_installed: 'See lisaprogramm on juba paigaldatud'
+      already_installed: paigaldatud
       check_why_it_failed_updating: 'Näita, miks see ei uuenda viimasele versioonile.'
       disabled: 'välja lülitatud'
       enabled: 'sisse lülitatud'
-      install: 'Paigalda uus laiendus'
+      install: Paigalda
       install_help: "Enne jätkamist sisesta lisaprogrammi paketi nimi. Võid sisestada <semantic_link>semantilise versiooni</semantic_link> kasutades vormingut <code>arendaja/paketi nimi:versioon</code>. Lisaprogramme võid vaadata siit: {link}.\n"
       learn_more: 'Loe lisa'
       library: 'Composeri pakk'
@@ -161,12 +164,20 @@ flarum-extension-manager:
       dismiss: Eira
       done: 'Uuendamine on lõpetatud'
       failed: 'Uuendamine peatati'
+      failed_at: 'See peatus etapis: {step}'
+      failed_at_step: 'See peatus kohas: {phase} → {step}'
+      keep_trying: 'Jätka proovimist'
+      log_label: 'Uuenduste logi'
       phases:
+        apply: 'Failide väljavahetamine'
         fetch: Allalaadimine
         finalise: Lõpetamine
+        plan: 'Kontrollime, et mis muutus'
       phases_label: Edenemine
       reload_page: 'Laadi lehekülg uuesti'
       roll_back: 'Tühista see uuendus'
+      roll_back_confirm_button: Tühista
+      roll_back_confirm_title: 'Kas tühistada see uuendus?'
       rolled_back: 'Uuendamine võeti tagasi'
       rolling_back: Tühistamine…
       steps:
@@ -176,8 +187,14 @@ flarum-extension-manager:
         check_the_site_again: 'Saidi uuesti kontrollimine'
         code_cache: 'PHP koodi vahemälu tühjendamine'
         migrations: 'Andmebaasi kolimise käivitamine'
+        put_the_new_files_in_place: 'Uute failide paika panemine'
         register: 'Composeri sissekannete uuendamine'
+        tidy_the_trash: 'Vanade koopiate puhastamine'
         work_out_what_changes: 'Vaatame, mis on muutunud'
+      stop: 'Peata uuendamine'
+      stop_confirm_button: Peata
+      stop_confirm_title: 'Kas peatada see uuendamine?'
+      stop_failed: 'Selle uuenduse peatamine ebaõnnestus.'
       target:
         install: '{packages} paigaldamine'
         more: '{shown} ja veel {count}'
@@ -190,11 +207,12 @@ flarum-extension-manager:
         compat:
           checking: Kontrollimine…
           incompatible: 'mitte sellel Flarumi saidil'
+          prerelease: '{version} — eelväljalase'
           unknown: 'ei saanud kontrollida'
         extension:
           abandoned_for: 'Ei arendata enam: kasuta asendusena {replacement}.'
           badges:
-            abandoned: Hüljatud
+            abandoned: hüljatud
             flarum: Flarum
             fof: 'Flarumi sõbrad (FoF)'
           install_replacement: 'Paigalda {replacement}'
@@ -212,14 +230,15 @@ flarum-extension-manager:
         sort:
           top: 'Enim allalaadimisi'
         tabs:
-          all: Kõik
+          all: 'Kõik lisaprogrammid'
           discover: Avasta
           extensions: Lisaprogrammid
           label: Näita
           languages: Keeled
+          libraries: Teegid
           themes: Teemad
           widgets: Vidinad
-        title: Lisaprogrammid
+        title: 'Otsi lisaprogramme'
       installed:
         title: 'Paigaldatud ({count})'
       queue:
@@ -235,9 +254,9 @@ flarum-extension-manager:
         none: 'Ühtegi ülesannet pole veel.'
         nothing: 'Midagi ei muudetud'
         operations:
-          extension_install: 'Paigalda laiendus'
-          extension_remove: 'Eemalda laiendus'
-          extension_update: 'Uuenda laiendust'
+          extension_install: Paigaldatud
+          extension_remove: Eemaldatud
+          extension_update: Uuendatud
           update_check: 'Kontrolli uuendusi'
           update_global: 'Uuenda kõiki tarkvarapakette'
           update_major: 'Peamine uuendus'
@@ -251,13 +270,13 @@ flarum-extension-manager:
         refresh: 'Värskenda ülesannete nimekirja'
         removed_version: '{version} (eemaldatud)'
         statuses:
-          failure: Ebaõnnestus
+          failure: Peatatud
           pending: Ootel
           rolled_back: Tühistatud
           running: Käimas
           success: Korras
         task_just_started: 'Ülesanne just algas'
-        title: Järjekord
+        title: 'Hiljutised uuendused'
       settings:
         title: 'Valikud ja järjekord'
     settings:
@@ -269,12 +288,16 @@ flarum-extension-manager:
       title: Seaded
     trash:
       days: päeva
+      done: '{count, plural, =0 {Midagi ei vajanud eemaldamist.} one {Eemaldatu # kirje, vabastati {size}.} other {Eemaldati # kirjet, vabastati {size}.}}'
+      freeable: 'Saab nüüd puhastada'
       freeable_value: '{size} — {count, plural, one {# kirje} other {# kirjet}}'
       last: 'Viimati puhastatud'
       last_never: 'Mitte veel'
+      prune: 'Puhasta kohe'
       pruning: Puhastamine…
       runs: uuendused
       saved: Salvestatud.
+      size: 'Võtab ruumi'
     update_successful: 'Flarum on uuendatud.'
     updater:
       ago:
@@ -290,7 +313,8 @@ flarum-extension-manager:
       check_now: 'Kontrolli kohe'
       checking: Kontrollimine…
       core:
-        confirm: 'Kas uuendada Flarum versioonilt {from} versioonile {to}?{count, plural, =0 {} one { Sellega koos uuendatakse ka # allpool loetletud laiendus, kuna selle praegune versioon ei toeta uut Flarumit.} other { Sellega koos uuendatakse ka # allpool loetletud laiendust, kuna nende praegused versioonid ei toeta uut Flarumit.}} Kui sait pärast seda ei tööta, taastatakse eelmine seis.'
+        confirm: 'Kas uuendada Flarum kohe versioonilt {from}?{count, plural, =0 {} one { Sellega koos uuendatakse ka # allpool loetletud laiendus, kuna selle praegune versioon ei toeta uut Flarumit.} other { Sellega koos uuendatakse ka # allpool loetletud laiendust, kuna nende praegused versioonid ei toeta uut Flarumit.}} Kui sait pärast seda ei tööta, taastatakse eelmine seis.'
+        confirm_title: 'Kas uuendada Flarum versioonile {version}?'
         current: 'PÄrast viimast kontrollimist pole uuemat Flarumi versiooni avaldatud.'
         loading: 'Flarumi kontrollimine…'
         overrides: '{count, plural, one {See lisaprogramm asendab osa Flarumist endast, seega ei piisa üksnes märkest, et see toetab Flarumi versiooni {version}: selle koopia on külmutatud selle Flarumi versiooni järgi, mille jaoks see loodi.} other {Need lisaprogrammid asendavad osasid Flarumist endast, seega ei piisa üksnes märkest, et need toetavad Flarumi versiooni {version}: nende koopiad on külmutatud selle Flarumi versiooni järgi, mille jaoks need loodi.}} Kui uuendus rikub saidi, taastatakse eelmine seis. Uuri esmalt {count, plural, one {autorilt} other {autoritelt}} või eemalda {count, plural, one {see} other {need}} uuendamise ajaks; üksnes keelamisest ei piisa, sest Composer laadib koopia ikkagi.'
@@ -300,12 +324,12 @@ flarum-extension-manager:
         running: 'See foorum kasutab Flarumi versiooni {version}.'
         update_to: 'Uuenda Flarum versioonile {version}'
       core_newer: 'Flarumil endal on uuem versioon.'
-      flarum: 'Flarumi tuum'
+      flarum: 'Flarum ise'
       global_update_successful: 'Kõik paketid on uuendatud.'
       last_update_checked_at: 'Viimane uuenduste kontroll: '
       run_global_update: 'Käivita üldine uuendamine'
       starting: Alustamine…
-      up_to_date: 'Ootel uuendusi pole.'
+      up_to_date: 'Kõik kontrollitav on ajakohane.'
       update_all: 'Uuenda kõik {count}'
       updater_help: 'Otsib Flarumi ja lisaprogrammide uuendusi.'
       updater_title: Uuendused
@@ -323,23 +347,43 @@ flarum-extension-manager:
       added: '{package} {version} (uus)'
       removed: '{package} {version} (eemaldatud)'
     composer:
+      after_update_ran: 'Käivitati käsk {command}.'
+      after_update_unreadable: '{path} lugemine ebaõnnestus.'
       and_more: 'ja veel {count}'
+      composer_failed: 'Composer ebaõnnestus:'
       downloaded: '{package} laaditi alla'
+      flarum_command_failed: 'Käsk `flarum {command}` ebaõnnestus:'
+      health_ok_before: 'Sait vastab enne, kui me alustame.'
       limit_joiner: 'ja '
       needs_git: 'Composer pidi käivitama programmi git (Giti või kataloogitee hoidla jaoks), kuid see majutusteenus ei luba PHP-l teisi programme käivitada. GitHubi või GitLabi hoidla puhul lisa juurdepääsuluba jaotises Laienduste haldur → Allikad, et Composer kasutaks giti asemel nende API-t; muul juhul paigalda pakett Composeri hoidlast (Packagist, Private Packagist või Satis).'
       nothing_to_do: 'pole midagi teha'
       permissions_not_checked: 'Selle hosti failide õigused pole kontrollitud'
       reread_done: 'Server on uued failid uuesti sisse lugenud.'
       resolve_failed: 'Composer ei suutnud uuenduse asja lahendada:'
+      the_error_was: 'Tõrge oli: {error}'
+      tidy_rest_tonight: 'Ülejäänu puhastatakse täna.'
     config:
       credential_empty: 'Kasutajaandmed on tühi.'
       json_replace_failed: 'Ei suutnud asendada {path}.'
       json_unreadable: 'Ei suutnud lugeda kohta {path}.'
+      repo_missing: 'Seda hoidlat pole failis composer.json.'
+      unknown_error: 'tundmatu tõrge'
+    discover:
+      unreachable: 'Teenusega Packagist ei saadud ühendust.'
+    fs:
+      remove_failed: 'Kausta {path} eemaldamine ebaõnnestus.'
     health:
+      answered: 'Sait vastas {status}.'
+      never_reached: 'Saidiga ei saadud kunagi ühendust.'
       no_response: 'vastust pole'
+    migrations:
+      already_reversed: 'Juba tagasi pööratud: {list}.'
+      reversed: 'tagasi võetud andmebaasi muudatus {migration}'
     permissions:
       and_more: '... ja veel {count}'
       web_user: 'veebiserveri kasutaja'
+    php:
+      exit_code: 'väljumise kood {code}'
     php_path:
       did_not_run: 'Kausta {path} ei käivitatud. {error}'
       missing: 'Kaustas {path} pole midagi.'
@@ -348,10 +392,14 @@ flarum-extension-manager:
       start_failed: 'Ei suutnud käivitada käsku {command}.'
       the_command: käsk
       the_command_start: Käsk
+      timeout: '{command} ei lõpetanud {seconds} sekundiga.'
     prune:
+      cannot_list: 'Kausta {path} nimekirja laadimine ebaõnnestus.'
       not_readable: 'Kaust {path} pole loetav.'
       remove_failed: 'Ei suutnud eemaldada kausta {path}.'
     rollback:
+      already: 'See uuendus on juba tühistatud.'
+      nothing: 'Pole mingeid samme, mida tagasi võtta.'
       restored: 'taastatud {file}'
     run:
       finished: Lõpetatud
@@ -359,8 +407,11 @@ flarum-extension-manager:
       nothing_to_undo: 'pole midagi tühistada'
       put_back: 'Pane automaatselt tagasi: {undone}'
       queue_worker: 'järjekorra töötaja'
+      rolled_back: 'Tagasi vanemale versioonile: {undone}'
       starting: Alustamine
+      stopped_by: 'Peatas {name}'
     start:
       in_progress: 'Uuendamine on juba käimas.'
       not_a_package: 'See pole paki nimi: {package}'
+      nothing_selected: 'Midagi polnud valitud ning seega ka midagi ei käivitatud.'
     unknown_action: 'Tundmatu toiming.'

@@ -17,6 +17,7 @@ flarum-ai:
       locked_text: 'Määra failis config.php'
       make_default_button: 'Tee vaikrväärtuseks'
       no_key_text: 'Võtit pole'
+      region_required_message: '"{name}" vajab AWS regiooni.'
       remove_button: '=> core.ref.remove'
       test_button: Test
     drivers:
@@ -65,6 +66,8 @@ flarum-ai:
       no_features_text: 'funktsioone pole'
       not_offered_text: '{connection} ei paku mudelit {model}.'
       refresh_button: 'Laadi mudelite nimekiri uuesti'
+    permissions:
+      use_feature_label: 'Kasuta AI-d: {feature}'
     server:
       heading: Server
       queue_label: Taustatöö
@@ -83,13 +86,17 @@ flarum-ai:
         failed_text: 'Test ebaõnnestus.'
       ms_text: '{ms} ms'
       provider_text: 'Teenusepakkuja ütles: {message}'
+      reply_label: 'Vastus siiamaani'
       seconds_text: '{seconds} s'
+      streams_text: 'Vastus jõudis sellele lehele nii nagu see on kirjutatud.'
       title: 'Testimine {name}'
+      waiting_text: 'Ootame esimesi sõnu…'
     usage:
       by_connection_heading: 'Ühenduse järgi'
       by_feature_heading: 'Funktsiooni järgi'
       calls_column: Päringuid
       days_heading: 'Viimased 30 päeva'
+      empty_text: 'Sellel kuul pole veel AI päringuid.'
       heading: 'Kasutamine kuus {month}'
       load_error_text: 'Kasutamise koguarvude laadimine ebaõnnestus.'
       name_column: Nimi

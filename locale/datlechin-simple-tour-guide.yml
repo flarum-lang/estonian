@@ -6,10 +6,79 @@ datlechin-simple-tour-guide:
   admin:
     devices:
       any: 'Iga seade'
+      desktop: 'Ainult töölaual'
+      mobile: 'Ainult mobiilil'
     devices_label: Seadmed
     move_down: 'Liiguta alla'
     move_up: 'Liiguta üles'
+    placement:
+      bottom: 'Elemendi all'
+      left: 'Elemendist vasakul'
+      right: 'Elemendist paremal'
+      top: 'Elemendi kohal'
     settings:
+      allow_close_label: 'Luba sulgemine'
+      heading: Seaded
       show_progress_label: 'Näita edenemist'
     start_mode:
       auto: 'Algab ise'
+    stats:
+      completion_rate: Lõpetatud
+      finished: Lõpetatud
+    step_modal:
+      create_title: 'Uus samm'
+      delete_button: 'Kustuta samm'
+      delete_confirmation: 'Kas kustutada see samm tuurist?'
+      description_label: Kirjeldus
+      edit_title: 'Muuda {title}'
+      pick_button: Vali
+      placement_label: Asukoht
+      save_button: Salvesta
+      target_label: Sihtkoht
+      test_button: Testi
+      title_label: Pealkiri
+      translations_label: Tõlked
+      translations_pick: 'Vali keel'
+    steps:
+      add_button: 'Lisa samm'
+      copy_title: '{title} (koopia)'
+      duplicate_action: 'Tee koopia'
+      flags:
+        desktop: 'Ainult töölaud'
+        disabled: 'Välja lülitatud'
+        mobile: 'Ainult mobiil'
+    tour_modal:
+      audience_label: 'Kes seda näeb'
+      create_title: 'Uus tuur'
+      delete_button: 'Kustuta tuur'
+      edit_title: 'Muuda {title}'
+      enabled_label: 'Sisse lülitatud'
+      key_label: Võti
+      route_label: Lehekülg
+      route_placeholder: 'Iga lehekülg'
+      save_button: Salvesta
+      start_mode_label: Algab
+      title_label: Nimi
+    tours:
+      add_button: 'Uus tuuri'
+      copy_title: '{title} (koopia)'
+      disabled: Väljas
+      duplicate_button: 'Tee sellest tuurist koopia'
+      edit_action: Muuda
+      export_button: 'Ekspordi failina'
+      heading: Tuurid
+      import_button: Impordi
+      none: 'Ühtegi tuuri pole veel.'
+      preview_button: 'Eelvaade foorumist'
+  forum:
+    click_to_continue: 'Kliki, et jätkata'
+    close_button: 'Vali tuuri'
+    done_button: Valmis
+    next_button: Järgmine
+    picker:
+      cancel: Loobu
+      resume: Vali
+      show: Näita
+    previous_button: Tagasi
+    settings:
+      heading: Tuurid

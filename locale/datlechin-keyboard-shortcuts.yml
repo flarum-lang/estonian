@@ -6,9 +6,60 @@ datlechin-keyboard-shortcuts:
   admin:
     behaviour_heading: Käitusmine
     bindings_heading: Otseteed
+    column_binding: Klahvid
+    column_shortcut: Otsetee
+    enabled_by_default_label: 'Lülita klaviatuuri otseteed sisse'
+    filter_clear_label: 'Tühjenda filter'
+    filter_placeholder: 'Filtreeri otseteid'
+  forum:
+    customize:
+      saved_message: 'Sinu klaviatuuri otseteed on salvestatud.'
+      submit_button: 'Salvesta otseteed'
+      title: 'Kohanda otseteid'
+    modal:
+      customize_button: Kohanda
+      enabled_label: 'Klaviatuuri otseteed on sisse lülitatud'
+      filter_clear_label: 'Tühjenda otsing'
+      filter_placeholder: 'Otsi otseteid'
+      title: 'Klaviatuuri otseteed'
+    settings:
+      enabled_label: 'Kasuta klaviatuuri otseteid'
+      heading: 'Klaviatuuri otseteed'
+      view_button: 'Vaata otseteid'
   lib:
+    binding_or: või
+    groups:
+      composer: Kirjuta
+      discussion: Vestlus
+      discussionList: 'Vestluste nimekirja'
+      global: 'Igal pool'
+      navigation: Mine
+    recorder:
+      reset_label: 'Taasta vaikeväärtused'
     shortcuts:
+      back: 'Mine tagasi'
+      first_post: 'Mine esimese postituse juurde'
+      go_home: 'Kõik vestlused'
+      go_notifications: Teavitused
+      go_profile: 'Sinu profiil'
+      go_settings: 'Sinu seaded'
+      help: 'Näita klaviatuuri otseteid'
+      last_post: 'Mine viimase postituse juurde'
+      login: 'Logi sisse'
       mark_all_as_read: 'Märgi kõik loetuks'
+      minimize_composer: 'Minimeeri kirjutamise aken'
+      new_discussion: 'Alusta vestlust'
+      next_discussion: 'Järgmine vestlus'
+      next_post: 'Järgmine postitus'
+      notifications: 'Lülita vestlust'
+      pin_nav: 'Kinnita või eemalda vestluse kinnitamine'
+      previous_discussion: 'Eelmine vestlus'
+      previous_post: 'Eelmine postitus'
+      refresh: 'Värskenda nimekirja'
+      rename_discussion: 'Nimeta vestlus ümber'
       reply: Vasta
       search: Otsi
       signup: Registreeru
+      toggle_full_screen: 'Lülita täisekraani'
+      toggle_theme: 'Muuda värviskeemi'
+    unbound: Määramata

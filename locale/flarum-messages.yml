@@ -28,7 +28,7 @@ flarum-gdpr:
     data:
       messages:
         anonymize_description: 'Aadressid, millelt su privaatsõnumid on saadetud on eemaldatud. Sõnumid on alles.'
-        delete_description: 'Sinu privaatsõnumid on kustutatud.'
+        delete_description: 'Sinu privaatsõnumid on kustutatud koos koopiatega, mis oli adminile saadetud teates.'
         export_description: 'Sinu privaatsõnumid koos saatmise aja ja saatja aadressiga.'
 flarum-messages:
   admin:
@@ -59,7 +59,7 @@ flarum-messages:
       cannot_send_message_text: 'Sul pole õigusi sõnumite saatmiseks.'
       more_recipients_text: '{count, plural, one {veel #} other { veel #}}'
     composer:
-      discard_confirmation: 'Sa pole oma sõnumit saatnud. Oled sa kindel, et soovid sellest loobuda?'
+      discard_confirmation: 'Oled sa kindel, et soovid sõnumi saatmisest loobuda?'
       placeholder: 'Kirjuta sõnum...'
       recipients: Saajad
       submit_button: 'Saada sõnum'
@@ -91,6 +91,8 @@ flarum-messages:
         recipients: Osalajad
         remove_button: 'Eemalda {name}'
         title: 'Vestluse üksikasjad'
+      leave_confirm_button: Lahku
+      leave_confirmation_title: 'Kas lahkuda sellest vestluses?'
       members_button: '{count, plural, one {# liige} other {# liiget}}'
     header:
       dropdown_tooltip: Sõnumid
@@ -100,6 +102,7 @@ flarum-messages:
       latest_button: Viimased
       newest_button: Uusimad
       oldest_button: Vanimad
+      toggle_dropdown_accessible_label: 'Muuda vestluse nimekirja sorteerimist'
     message:
       deleted_text: 'See sõnum kustuti.'
       edited_text: '=> core.forum.post.edited_text'
@@ -109,12 +112,19 @@ flarum-messages:
         read_tooltip: Loetud
         sent_tooltip: Saadetud
     message_controls:
-      delete_button: Kustuta
-      delete_confirmation: 'Oled sa kindel, et soovid selle sõnumi kustutada? Seda tegevust ei saa tagasi võtta.'
+      delete_button: '=> core.ref.delete'
+      delete_confirmation: 'Seda saab taastada.'
+      delete_confirmation_title: 'Kas kustutada see sõnum?'
       delete_forever_button: '=> core.ref.delete_forever'
-      delete_forever_confirmation: 'Oled sa kindel, et soovid selle sõnumi jäädavalt kustutada? Seda tegevust ei saa tagasi võtta.'
+      delete_forever_confirmation: 'Seda tegevust ei saa tagasi võtta.'
       edit_button: '=> core.ref.edit'
+      report_button: 'Sobimatu sõnum'
       restore_button: '=> core.ref.restore'
+    message_flag_modal:
+      edited_text: (muudetud)
+    message_flags:
+      empty_text: 'Sobimatuid sõnumeid pole'
+      load_more_button: '=> core.ref.load_more'
     messages_page:
       cannot_send_message_button: 'Ei saa sõnumit saata'
       empty_text: 'Uusi sõnumeid pole'
@@ -122,6 +132,7 @@ flarum-messages:
         subtitle: 'Sinu privaatsed vestlused teiste kasutajatega'
         title: Sõnumeid
       mark_all_as_read_tooltip: 'Märgi kõik loetuks'
+      no_dialog_text: 'Vestluse lugemiseks vali vestlus'
       refresh_tooltip: Värskenda
       send_message_button: 'Saada sõnum'
       stream:
@@ -151,6 +162,8 @@ flarum-messages:
       name_label: Nimi
       submit_button: Salvesta
       title: 'Nimeta vestlus ümber'
+    report_message:
+      dismiss_button: '=> core.ref.okay'
     search_source:
       conversation_with: 'Vestlused kasutajaga {username}'
       heading: Sõnumid

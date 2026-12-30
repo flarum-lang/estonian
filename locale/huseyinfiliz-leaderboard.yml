@@ -7,8 +7,52 @@ huseyinfiliz-leaderboard:
     modals:
       cancel: Loobu
       close: Sulge
+      none_selected: 'Midagi pole valitud'
+      save: Salvesta
       select_groups: 'Vali grupid'
+      select_tags: 'Vali sildid'
+    permissions:
+      view_leaderboard: 'Vaata edetabelit'
+    settings:
+      excluded_groups_label: 'Eiratud grupid'
+      excluded_tags_label: 'Eiratud sildid'
+      extension_not_enabled: 'See lisaprogramm pole sisse lülitatud.'
+      points_best_answer_label: 'Punktid parima vastuse eest'
+      recalculate_points_button: 'Arvuta kogu tegevus uuesti'
+      recalculate_points_failed: 'Uuesti arvutamine ebaõnnestus. Võid hiljem uuesti proovida.'
+      recalculate_points_retry: 'Proovi uuesti'
+      recalculate_points_success: 'Kõik tegevused on uuesti arvutatud.'
+      recalculate_points_title: 'Arvuta kogu tegevus uuesti'
+      section_best_answer: 'Parim vastus'
+      section_likes: Meeldimisi
+      section_reactions: Reaktsioone
+      sync_step_best_answer: 'Parimate vastuste skännimine...'
+      sync_step_discussion_started: 'Vestluste skännimine...'
+      sync_step_like_given: 'Antud meeldimiste skännimine...'
+      sync_step_like_received: 'Saadud meeldimiste skännimine...'
+      sync_step_post_created: 'Postituste skännimine...'
+      sync_step_reaction_given: 'Antud reaktsioonide skännimine...'
+      sync_step_reaction_received: 'Saadud reageeringute skännimine...'
     tabs:
       general: Üldine
       maintenance: Hooldus
       points: Punktid
+  forum:
+    list:
+      load_more: 'Näita rohkem'
+      no_results: 'Sellest perioodist tulemusi pole.'
+      points: '{points} {label}'
+      rank: Koht
+    period:
+      all: 'Kogu aeg'
+      daily: Igapäevaselt
+      monthly: Igakuiselt
+      quarterly: 'Kord kvartalis'
+      weekly: Iganädalaselt
+      yearly: Iga-aastaselt
+    podium:
+      first: '1.'
+      second: '2.'
+      stat_comments: Kommentaarid
+      stat_discussions: Vestlused
+      third: '3.'

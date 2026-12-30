@@ -51,6 +51,7 @@ flarum-deck:
         hide_label: 'Peida see tutvustus'
       navigator_label: Veerud
       reset_button: 'Nulli veerud'
+      reset_confirmation_title: 'Kas nullida su veerud?'
       resize_rows_label: 'Muuda ridade kürgust'
       scroll_left_label: 'Keri vasakule'
       scroll_right_label: 'Keri paremale'
