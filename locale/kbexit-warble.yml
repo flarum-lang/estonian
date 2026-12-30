@@ -8,4 +8,5 @@ linkrobins-warble:
       polling_seen: 'Külastaja brauser kontrollis uuendusi viimati {at}.'
       updates_quiet: 'Viimase {minutes} jooksul ei saadetud ühtegi uuendust. Postita vastus teisel vahekaardil ja kontrolli seejärel uuesti.'
       updates_seen: 'Viimane uuendus saadeti {at}.'
+    health_failed: 'Tervisekontrolli laadimine ebaõnnestus. Laadi leht uuesti ja proovi uuesti.'
     health_recheck: 'Kontrolli uuesti'

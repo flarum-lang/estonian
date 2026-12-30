@@ -5,7 +5,35 @@
 ernestdefoe-lectern:
   admin:
     enabled_label: 'Näita dokumente postitustes'
+    mode:
+      inline: Postitused
+      modal: Täisekraanile
     mode_label: 'Ava dokumendid'
+    permission: 'Vaata dokumente postitused'
+    template:
+      name: 'Dokumentide kaart (Lectern)'
     type_pdf: PDF
     type_sheets: 'Arvutustabelid (.xlsx, .xls, .ods, .csv)'
+    type_word: 'Wordi dokumendid(.docx)'
     types_label: Failitüübid
+  forum:
+    close_file: 'Sulge {name}'
+    download: 'Laadi alla'
+    error_denied: 'Sul pole õigusi selle faili vaatamiseks.'
+    error_missing: 'Seda faili ei leitud.'
+    error_open: 'Selle PDF-i avamine ebaõnnestus.'
+    error_open_file: 'Selle faili avamine ebaõnnestus.'
+    hide: 'Sulge vaataja'
+    loading: 'PDF-i laadimine…'
+    loading_file: 'Faili laadimine…'
+    loading_file_percent: 'Faili laadimine... {percent}%'
+    loading_percent: 'PDF-i laadimine ... {percent}%'
+    pages: '{count, plural, one {# leht} other {# lehte}}'
+    sheet_label: 'Leht {name}'
+    sheets: '{count, plural, one {# leht} other {# lehte}}'
+    sheets_label: Lehed
+    title: 'PDF vaataja: {name}'
+    title_sheet: 'Arvutustabeli vaataja: {name}'
+    title_word: 'Wordi dokumendi vaataja: {name}'
+    view: Vaata
+    view_file: 'Vaata {name}'

@@ -4,11 +4,43 @@
 
 huseyinfiliz-language-detection:
   admin:
+    cleanup:
+      button: 'Kustuta vana statistika kohe'
+      confirm_title: 'Kustuta vana statistika'
+      section_title: 'Andmete hooldamine'
     dashboard:
+      card_countries_label: Riigid
+      card_requests_label: Lehevaatamisi
+      card_unstated_label: 'Pole eelistust'
+      card_visitors_label: 'Päevaseid külastajaid'
+      countries_column_country: Riik
+      countries_column_requests: Lehevaatamisi
+      countries_column_visitors: 'Päevaseid külastusi'
+      languages_no_preference: 'Ühtegi keelt pole märgitud'
       load_failed: 'Statistika laadimine ebaõnnestus.'
+      missing_column_language: Keel
+      missing_column_package: Keelepakk
+      missing_column_requests: Lehevaatamisi
+      missing_column_visitors: 'Päevaseid külastusi'
+      missing_no_package: 'Ühtegi keelepakki pole'
+      summary_title: KOkkuvõte
       tab_countries: Riigid
       tab_languages: Keeled
       tab_missing: Puudub
       tab_overview: Ülevaade
+      tab_settings: Seaded
+      trend_title: 'Lehevaatamisi päeva kohta'
       window_30: '30 päeva'
+      window_7: '7 päeva'
       window_90: '90 päeva'
+      window_label: Ajavahemik
+    settings:
+      default_locale_label: 'Tagavara keel'
+      enable_analytics_label: 'Kogu keele statistikat'
+      retention_days_180: '180 päeva'
+      retention_days_30: '30 päeva'
+      retention_days_365: '365 päeva'
+      retention_days_90: '90 päeva'
+      retention_days_never: 'Ära kustuta kunagi'
+      section_analytics_title: 'Statistika ja privaatsus'
+      section_detection_title: Tuvastamine

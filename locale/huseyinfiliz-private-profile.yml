@@ -7,10 +7,36 @@ huseyinfiliz-private-profile:
     settings:
       audience_members: 'Sisseloginud liikmed'
       default_visibility_label: 'Admini profiili nähtus'
+      discovery_complete: 'Profiili vahekaardid on ajakohased.'
+      lockdown_member: 'Luba liikmetel valida'
+      lockdown_tabs: 'Peida ainult valitud kaardid'
+      mode_admin: 'Administraator otsustab'
       mode_label: 'Kes juhib profiili nähtavust?'
       mode_member: 'Liikmed otsustavad'
+      option_everyone: Kõik
+      option_members: 'Ainult liikmed'
+      option_private: Privaatne
+      page_only_group: 'Ainult profiili leht'
+      refresh_tabs: 'Värskenda profiili vahekaarte'
+      settings_group: Seaded
+      supported_group: 'Täielikult toetatud'
+    tabs:
+      discussions: Vestlused
+      likes: Meeldimised
+      mentions: Mainimised
+      posts: Postitused
+      privateDiscussions: 'Privaatsed vestlused'
+      uploads: Üleslaadimised
+      votes: Hääled
   forum:
+    card_is_private: 'Privaatne profiil'
+    card_members_only: 'Ainult liikmete profiil'
+    locked_title: 'See profiil on privaatne'
     profile_is_private: 'See profiil on privaatne.'
     user:
       settings:
+        option_everyone: Kõik
+        option_members: 'Ainult liikmed'
+        option_private: Privaatne
         private_profile_description: 'Tee minu profiil privaatseks'
+        private_profile_heading: 'Profiili nähtavus'
