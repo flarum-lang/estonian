@@ -9,3 +9,39 @@ ernestdefoe-lobby:
       accent_green: Roheline
       accent_label: 'Aktsendi värv'
       accent_primary: 'Foorumi värv'
+  forum:
+    channel:
+      following: Jälgimisel
+    compose:
+      anywhere: 'Alusta vestlust'
+    online:
+      empty: 'Siin pole praegu mitte kedagi teist.'
+      label: Veebis
+      members: 'Veebis — {count}'
+      staff: 'Personal — {count}'
+    phone:
+      alerts: Hoiatused
+      back: Tagasi
+      home: Avaleht
+      log_in: 'Logi sisse'
+      tabs: Peamine
+      you: Sin
+    presence:
+      invisible: Nähtamatu
+      online: Veebis
+    sidebar:
+      activity: Tegevus
+      channels: Kanalid
+      explore: Sirvi
+      label: Kanalid
+      messages: Sõnumid
+      more_tags: 'Kõik sildid'
+      tags: Sildid
+      unread: 'Uus tegevus'
+    topic:
+      created: Loodud
+      first: Esimene
+      replies_label: Vastuseid
+      solved: Lahendatud
+      started_by: Alustas
+      unread: Lugemata
