@@ -3,13 +3,35 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-cascade:
+  admin:
+    settings:
+      allow_user_preset_label: 'Luba liikmetel enda oma valida'
+      engagement_bar_auto: Automaatne
+      engagement_bar_label: 'Kaasamise riba'
+      engagement_bar_off: Peida
+      engagement_bar_on: 'Näita alati'
+      feed_density_excerpt: 'Ainult väljavõte'
+      feed_density_excerpt_media: 'Väljavõte ja pilt'
+      feed_density_title: 'Ainult pealkiri'
+      preset_label: Eelseade
   forum:
     composer:
+      cannot_start: 'Sul pole õigusi vestluse alustamiseks'
       placeholder: 'Alusta vestlust…'
+    modal:
+      no_replies: 'Vastuseid pole veel.'
+      open_full: 'Ava täielik leht'
+      replies_title: '{count, plural, one {# vastus} other {# vastust}}'
+      reply_button: 'Kirjuta vastus'
+      title: '{username} postitus'
     preset:
       follow_forum: 'Kasuta foorumi vaikeväärtust'
       heading: 'Uudisvoo stiil'
+      help: 'Millise paigutusega sulle vestlusi näidatakse. See ei muuda midagi kellegi teise jaoks.'
       save_failed: 'Sinu voo salvestamine ebaõnnestus. Palun proovi uuesti.'
+    rail:
+      hashtags_count: '{count, plural, one {# postitus} other {# postitust}}'
+      trending_all: 'Enim arutletud'
     reactions:
       confused: Segaduses
       heart: Armastus
@@ -20,6 +42,8 @@ ernestdefoe-cascade:
     row:
       open_post: 'Ava see vestlus'
       react_button: Reageeri
+      react_failed: 'Sinu reaktsiooni ei salvestatud. Proovi hetke pärast uuesti.'
+      replies_failed: 'Vastuste laadimine ebaõnnestus. Proovi hetke pärast uuesti.'
       reply_button: Vasta
       see_less: 'Vaata vähem'
       see_more: 'Vaata veel'
@@ -27,3 +51,8 @@ ernestdefoe-cascade:
       share_button: Jaga
       share_copied: 'Link on kopeeritud'
       view_replies: '{count, plural, one {Vaata veel # vastust} other {Vaata veel # vastust}}'
+  lib:
+    preset:
+      stream: 'Bluesky stiilis — sisesta read'
+      timeline: 'X stiilis — read'
+      wall: 'Facebooki stiilis — kaardid'

@@ -6,8 +6,36 @@ tapao-line-notification:
   admin:
     settings:
       line_heading: 'LINE teavitused'
+      line_login_channel_id_label: 'LINE sisselogimise kanali ID'
+      line_login_channel_secret_label: 'LINE sisselogimise kanali salasõna'
   forum:
     settings:
       line_connect_button: 'Ühenda LINE'
       line_connected_as: 'Ühendatud kui {name}'
+      line_disconnect_button: 'Katkesta LINE ühendus'
+      line_disconnect_confirm: 'Oled sa kindel, et soovid oma LINE konto ühenduse katkestada?'
+      line_error: 'LINE-ga ühendumine ebaõnnestus: {error}'
       line_section_heading: 'LINE teavitused'
+  lib:
+    line_message:
+      connection_success_alt_text: '✅ LINE konto ühendatud foorumiga {forum}'
+      connection_success_feature_like: '❤️ Meeldis sinu postitus'
+      connection_success_feature_mention: '💬 Mainis sinu postitust'
+      connection_success_feature_new_post: '🔔 Postitused vestluses, mida sa jälgid'
+      connection_success_feature_user_mention: '📣 Mainis sind'
+      connection_success_greeting: Tere!
+      connection_success_greeting_name: 'Tere {name}!'
+      connection_success_header: '✅ Ühendatud'
+      connection_success_open_forum: 'Ava {forum}'
+      connection_success_settings_hint: 'Võid hallata oma teavituste eelistusi oma foorumi seadete lehel.'
+      fallback_title: 'Uus teavitus'
+      notification_default: '🔔 Uus teavitus foorumist {forum}'
+      notification_from_user: 'Kasutajalt {user}'
+      notification_newPost: '🔔 Uus postitus vestluses, mida sa jälgid'
+      notification_postLiked: '❤️ Kellelegi meeldis sinu postitus'
+      notification_postMentioned: '💬 Keegi mainis sinu postitust'
+      notification_privateDiscussion: '✉️ Said uue privaatsõnumi'
+      notification_userMentioned: '📣 Keegi mainis sind'
+      view_post_button: 'Vaata postitust'
+    notification:
+      line_driver_label: LINE
