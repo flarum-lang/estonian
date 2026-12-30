@@ -9,11 +9,22 @@ ernestdefoe-wardrobe:
   forum:
     theme:
       flarum: Vaikimisi
+forumaker-profile-cover:
+  forum:
+    save_position_button: 'Salvesta asukoht'
 linkrobins-wiki:
   forum:
+    action:
+      save_changes: 'Salvesta muudatused'
+    comments:
+      error_edit: 'Kommentaari salvestamine ebaõnnestus.'
     compose:
       body_label: Sisu
       category_label: Kategooria
+      draft_label: 'Salvesta mustandina'
+      submit_update: 'Salvesta muudatused'
+    errors:
+      submit: 'Artikli salvestamine ebaõnnestus.'
     index:
       uncategorised: Muu
     nav: Viki
@@ -61,13 +72,44 @@ ramon-canela:
         badges_enabled_label: Märgid
         col_badge: Märk
         col_enabled: 'Sisse lülitatud'
+        col_type: Liik
         edit: Muuda
+        field_description: Kirjeldus
+        field_enabled: 'Sisse lülitatud'
         field_grouping: Rühmitamine
+        field_icon: 'Ikoon (Font Awesome)'
+        field_image: 'Pilt (URL)'
+        field_long_description: 'Pikk kirjeldus'
+        field_name: Nimi
+        field_reason: 'Põhjus (valikuline)'
         field_type: Liik
+        field_user: Kasutaja
         field_user_placeholder: Kasutaja
+        grouping_community: Kogukond
+        grouping_getting_started: Alustamine
         grouping_other: Muu
+        grouping_posting: Postitamine
+        level_1: '1 · Põhitase'
+        level_2: '2 · Liige'
+        level_3: '3 · Tavaline'
+        level_4: '4 · Juht'
+        load_more: 'Laadi rohkem'
+        remove: Eemalda
+        run_done: Valmis.
+        save: Salvesta
+        section_requirements: 'Usalduse taseme nõuded'
+        tag_custom: Kohandatud
         tag_manual: Käsitsi
+        tag_system: Süsteem
+        tl1_requires_read_posts_label: 'Loetud postitusi'
+        tl1_requires_time_spent_mins_label: 'Lugemisele kuulutatud aeg'
+        tl1_requires_topics_entered_label: 'Vaadatud vestlusi'
+        type_bronze: Pronks
+        type_gold: Kuld
+        type_silver: Hõbe
         unit_days: päeva
+        unit_minutes: min
+        unit_percent: '%'
       bug_reports:
         ai_title: 'Paranda AI-ga'
         browser: Brauser
@@ -89,6 +131,7 @@ ramon-canela:
         page: Leht
         previous: Eelmine
         region_alt: 'Märgitud ala'
+        save_failed: 'Salvestamine ebaõnnestus. Proovi hiljem uuesti.'
         save_note: 'Salvesta vastus'
         status_fixed: Parandatud
         status_in_progress: Töös
@@ -100,10 +143,22 @@ ramon-canela:
         user_gone: 'kustutatud konto'
         viewport: Ekrraan
       chat:
+        chars: märki
+        chat_upload_max_kb_help: 'Faili kohta.'
         days: päeva
       composer:
         section_drafts: Mustandid
+      content_width_90: 90%
+      content_width_caption: '1440px ekraan'
+      content_width_custom: Kohandatud
+      content_width_default: Vaikeväärtus
+      content_width_full: Täislaius
+      content_width_label: 'Sisu laius'
       content_width_preview_discussion: Vestlus
+      content_width_preview_index: Avaleht
+      content_width_reset: Vaikeväärtus
+      content_width_wide: Lai
+      content_width_wider: 'Eriti lai'
       font_system: Süsteemifont
       forum_background_label: 'Foorumi taust'
       gaps:
@@ -118,25 +173,54 @@ ramon-canela:
       group_profile: Profiil
       group_sidebar: Külgriba
       group_topic: Vestlus
+      keyboard_shortcuts_label: 'Klaviatuuri otseteed'
       loader:
+        color_label: Värv
+        custom_apply: 'Rakenda SVG'
+        custom_clear: Eemalda
+        custom_label: 'SVG kood'
+        custom_upload: 'Laadi üles SVG fail'
         preview: Eelvaade
+        size_label: Suurus
+        style_avocado: Avocado
+        style_bars: Ribad
+        style_custom: 'Kohandatud SVG'
+        style_default: 'Flarumi vaikeväärtus'
+        style_dots: Punktid
+        style_label: Disain
+        style_pulse: Pulss
+        title: 'Laadimise indikaator'
       palette_accent: Aktsent
       palette_dark: Tume
       palette_link: Link
       palette_selected: Valik
       post_style_discourse: Vaikeväärtus
+      post_username_first_label: 'Kasutajanimi eespool'
       profile:
         profile_birthday_label: Sünnipäev
       section_buttons: Nupud
       section_colored: 'Värvitud aktsendid'
       section_colors: Värvid
       section_font: Font
+      section_header_search: 'Päise otsing'
       section_logo: Logo
       section_sidebar: Külgriba
       section_surfaces: 'Taust ja kaart'
+      section_welcome_banner: 'Teretulemast bänner'
       shell:
+        autosave: 'Kõik salvestatakse automaatselt'
+        group_assistant: Assistent
+        group_auth: 'Logi sisse ja liitu'
         group_integrations: Integratsioon
+        group_moderation: Modereerimine
+        group_people: 'Profiil ja vastused'
+        locked: 'Pole saadaval'
+        'off': Väljas
+        'on': Sees
+        open_extension: 'Ava lisaprogramm'
+        save_error: 'Salvestamine ebaõnnestus'
         saved: Salvestatud
+        saved_all: 'Muudatused on salvestatud'
         saving: Salvestamine…
       sidebar_enabled_label: 'Näita külgriba'
       templates:
@@ -164,6 +248,7 @@ ramon-canela:
         position_label: Järjekord
         required_label: 'Vaba teksti pole'
         save: Salvesta
+        save_failed: 'Malli salvestamine ebaõnnestus.'
         tags_all: 'Kõik kategooriad'
       user_default_tab_summary: Kokkuvõte
       user_stats_label: Statistika
@@ -189,15 +274,19 @@ ramon-canela:
       translation:
         prefs:
           cancel: Loobu
+          save: 'Salvesta muudatused'
           understood_placeholder: Vali…
     assign:
       suggestions: Soovitused
+    auth:
+      reset_submit: 'Salvesta uus parool'
     badges:
       trust_level_modal:
         submit: Salvesta
     bookmarks:
       modal:
         name_label: Nimi
+        save: Salvesta
       page:
         column_date: Järjehoidjates
         column_topic: Vestlus
@@ -227,6 +316,7 @@ ramon-canela:
       join: Liitu
       notification_levels:
         never: 'Mitte kunagi'
+      save: Salvesta
       search:
         short_title: Otsi
       thread:
@@ -245,6 +335,8 @@ ramon-canela:
           quarterly: Veerand
     composer:
       drafts:
+        save_for_later: 'Salvesta mustand hilisemaks'
+        status_error: 'Mustandi salvestamine ebaõnnestus'
         status_saving: Salvestamine…
         type_message: Sõnum
       emoji:
@@ -254,9 +346,13 @@ ramon-canela:
         autocomplete_header: Sildid
       preview:
         label: Eelvaade
+      shell:
+        save_and_close: 'Salvesta ja sulge'
+        submit_edit: 'Salvesta muudatus'
     events:
       builder:
         recurrence: Korda
+        save: 'Salvesta sündmus'
       status:
         public: Avalik
         standalone: Teadaanne
@@ -321,6 +417,8 @@ ramon-canela:
       tags: Sildid
       top: Üleval
     profile:
+      settings:
+        save: 'Salvesta profiil'
       status:
         label: Staatus
     review:
@@ -343,6 +441,7 @@ ramon-canela:
       categories: Kategooriad
       customize_community: Kohanda
       customize_filter: Filter…
+      customize_save: Salvesta
       label: Külgriba
     stats:
       views:

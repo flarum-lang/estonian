@@ -3,21 +3,65 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-longshot:
+  admin:
+    event:
+      save: Salvesta
+    feed:
+      save: Salvesta
+    limits:
+      save: 'Salvesta limiidid'
+    teams:
+      failed: 'Ei saanud meeskonda salvestada.'
+      save: 'Salvesta ja lukusta'
   forum:
+    bet:
+      status:
+        lost: Kaotusi
+        open: Avatud
+        won: Võite
+    bets:
+      open: Avatud
     board:
       all: Kõik
       details: Üksikasjad
       leagues: Liigad
     event:
       final: Finaal
+    exchange:
+      mine: Minu
+      none: 'Siin pole pakkumisi.'
+    leaderboard:
+      all: 'Kogu aeg'
+      member: Liige
+      month: 'See kuu'
+      profit: Kasum
+      roi: ROI
+      settled: Pakkumised
+      week: 'See nädal'
     load_more: 'Laadi rohkem'
     market:
       over: Üle
       priced_by: 'Hinnad: {provider}'
       total: Kokku
       under: Alla
+    offer:
+      pick: 'Sinu valik'
+      pick_placeholder: 'Tee valik…'
+      send_challenge: 'Saada väljakutse'
+    points: '{count, plural, one {# punkt} other {# punkti}}'
     profile_tab: Pakkumised
+    slip:
+      clear: Tühjenda
+      not_enough: 'Pole piisavalt punkte'
+      remove: Eemalda
     tabs:
       bets: 'Minu pakkumised'
+      exchange: Vaheta
       leaderboard: Edetabel
       results: Tulemused
+      wallet: Rahakott
+    wallet:
+      gamification: '(sinu foorumi punktid)'
+      ledger: Ajalugu
+      no_allowance: Pole
+      no_ledger: 'Pole veel midagi.'

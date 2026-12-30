@@ -55,6 +55,8 @@ ernestdefoe-brainstorm:
       search: 'Otsi küsitlusi'
       title: 'Lisa oma postitusele küsitlusele'
     draft: Mustand
+    editor:
+      save: Salvesta
     facts:
       course_only: 'Ainult kursuse liikmed'
     index:

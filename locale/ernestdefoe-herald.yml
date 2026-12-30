@@ -131,6 +131,9 @@ ernestdefoe-herald:
       unschedule: 'Eemalda ajastamine'
       untitled: '(pealkirja pole)'
       use_template: 'Kasuta seda malli'
+    emails:
+      edit:
+        save: Salvesta
     filters:
       at_least: Vähemalt
       at_most: 'Kõige rohkem'

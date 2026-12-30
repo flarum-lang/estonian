@@ -71,3 +71,6 @@ ernestdefoe-community-reviews:
   api:
     category_missing: 'Vali kategooria.'
     comment_empty: 'Kirjuta esmalt midagi.'
+  forum:
+    comments:
+      save: Salvesta

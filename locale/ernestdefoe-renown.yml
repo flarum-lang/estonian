@@ -4,20 +4,51 @@
 
 ernestdefoe-renown:
   admin:
+    extensions:
+      ernestdefoe-answers: Vastused
+      ernestdefoe-panels: Paneelid
     status:
       replay_help: 'Kui lisaprogramm Renown on paigaldatud, saab iga liige kogemuspunkte, mida tema varasem tegevus teenis: ajaloole ei kehti päevalimiidid ega jahtumisajad, need kehtivad ainult pärast paigaldamist tehtud tegevusele. Kedagi ei tehta automaatselt "Prestiiži" liigmeks, kelle ajalugu on väärt rohkem kui 100. tase, jääb 100. tasemele (kõrgeim tase) ja ülejäänud kogemuspunktid kogutakse varusse, nii et "Prestiiž" on valmis aktiveerimiseks. Taasesitus käib taustal (ajastaja, kuni see leht on avatud, või php flarum renown:rebuild). Ajalugu tähendab kõike enne Renowni paigaldamist: selle uuesti käivitamine ei maksa pärast seda tehtud tegevuse eest kunagi topelt ning sel hetkel peidetud postitused ei anna midagi.'
   forum:
+    adjust:
+      submit: Salvesta
     board:
+      empty_title_month: 'Värske kuu'
+      empty_title_week: 'Värske nädal'
+      max_eternal: 'Tase 100 · Igavik'
+      more: 'Näita rohkem'
+      next: '{pct}% tasemeni {rank}'
       period_month: 'See kuu'
       period_week: 'See nädal'
+      quiet: 'Sellel nädalal vaikne'
+      quiet_short: vaikne
+      this_week: '+{xp} sellel nädalal'
       title: Edetabel
+      week_short: '+{xp}'
       you: Sina
     boost:
       in_tag: 'sildiga {tag}'
       starts: 'algab {time}'
+      until: 'kuni {time}'
     card:
       level: 'Tase {level}'
+    errors:
+      renown_adjust_reason: 'Anna põhjus.'
+      renown_icon_missing: 'Vali ipilt.'
+      renown_unknown_action: 'See on tundmatu toiming.'
     nav: Edetabel
+    prestige:
+      cancel: 'Mitte nüüd'
+    profile:
+      level_of: 'Tase {level} / {max}'
+      prestige: '{tier}'
+      week: 'See nädal'
+    source:
+      best_answer: 'Parimad vastused'
+      discussion: 'Uus vestlus'
+      reply: Vastuseid
+    toast:
+      title: '{rank} · Tase {level}'
   lib:
     ranks:
       1: 'Uus kasutaja'
@@ -41,3 +72,5 @@ ernestdefoe-renown:
       18: Galaktika
       19: Kosmos
       21: Igavene
+      7: Virmalised
+      8: Päikesevarjutus

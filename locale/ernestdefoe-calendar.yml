@@ -10,6 +10,7 @@ ernestdefoe-calendar:
     calendar_system: 'Kalendri süsteem'
     date_order: 'Kuupäeva vorming'
     date_order_auto: Automaatne
+    follow_save: Salvesta
     numerals: Numbrid
     second_calendar: 'Teine kalender'
     second_calendar_none: Pole

@@ -3,6 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-parley:
+  admin:
+    rooms:
+      save: Salvesta
   api:
     empty_message: 'Kirjuta esmalt sõnum.'
     unknown_reaction: 'Tundmatu reageering.'

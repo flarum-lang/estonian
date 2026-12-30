@@ -88,7 +88,9 @@ tryhackx-homepage-blocks:
   forum:
     adv_field_seasons: Hooajad
     copied: Kopeeritud!
+    data_save: Salvesta
     filter_all: Kõik
     filter_category: Kategooria
     interval_today: Täna
     stats_downloads: Allaladimisi
+    view_save_button: Salvesta

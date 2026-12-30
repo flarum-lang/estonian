@@ -3,6 +3,9 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 cengizkemec-social:
+  admin:
+    common:
+      save: 'Salvesta muudatused'
   forum:
     aside:
       comments: Kommentaarid
@@ -28,6 +31,8 @@ cengizkemec-social:
       register_title: 'Liitu kogukonnaga'
       remember: 'Pea mind meeles'
       username: Kasutajanimi
+    bookmarks:
+      empty_text: 'Kasuta ükskõik, mis postituse juures järjehoidja nuppu, et see siia salvestada.'
     comments:
       confirm_delete: 'Kas kustutada see kommentaar?'
       placeholder: 'Kirjuta kommentaar…'
@@ -154,3 +159,5 @@ cengizkemec-social:
       days: '{count} p tagasi'
       hours: '{count} h tagasi'
       minutes: '{count} min. tagasi'
+    voice:
+      save_settings: 'Salvesta heli seaded'

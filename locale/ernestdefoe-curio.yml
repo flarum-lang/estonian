@@ -12,25 +12,114 @@ ernestdefoe-curio:
       poor: Vilets
       sealed: Pitseeritud
       very_good: 'Väga hea'
+    edit:
+      delete: 'Kustuta kogu'
+      description: Kirjeldus
+      name: Nimi
+      save: Salvesta
+      title_edit: 'Kogu seaded'
+      title_new: 'Uus kogu'
+      visibility: 'Kes seda näevad'
     filter:
+      all: 'Kõik kirjed'
       wishlist: 'Soovide nimekiri'
     hours:
+      label: Tundi
       short: '{hours} h'
+    item:
+      cancel: Loobu
+      choose_collection: 'Millisesse kogusse?'
+      choose_new: 'Uus kogu…'
+      condition: Seisukord
+      developer: Arendaja
+      edit: Muuda
+      edit_this: 'Muuda seda kirjet'
+      favourite: Lemmik
+      less: 'Näita vähem'
+      more: 'Loe rohkem'
+      move: Liiguta
+      'no': Ei
+      platforms: Platformid
+      price: 'Makstud hind'
+      publisher: Avaldaja
+      read_review: 'Loe minu ülevaadet'
+      released: 'Välja antud'
+      want_it: 'Lisa minu soovide nimekirja'
+      'yes': Jah
+    item_edit:
+      acquired: Ostetud
+      add: 'Lisa kogusse'
+      card_language: 'Kaardi keel'
+      choose: Vali…
+      condition: Seisukord
+      condition_none: Määramata
+      delete: 'Kustuta kirje'
+      favourite: Lemmik
+      notes: Märkmed
+      other_choice: Muu…
+      price: 'Makstud hind'
+      price_private: 'Ainult sina näed seda'
+      rating: 'Sinu hinnang'
+      release:
+        port: Port
+      remove_photo: 'Eemalda foto'
+      save: Salvesta
+      scan: Skänni
+      status: Staatus
+      tab_details: 'Üksikasjad ja fotod'
+      tab_find: 'Vaata järgi'
+      title: Pealkiri
+      title_new: 'Lisa {name}'
+      year: Aasta
+    page:
+      arrange: Korralda
+      arrange_done: Valmis
+      empty: 'Siin pole veel midagi.'
+      filter_label: Näita
+      follow: Jälgi
+      following: Jälgimine
+      load_more: 'Näita rohkem'
+      settings: Seaded
+      sort_label: Järjekord
+      view_grid: Võrgustik
+      view_label: Vaata
+      view_list: Nimekiri
+      wanted: 'Soovide nimekiri'
     printing:
+      cosmos: Kosmos
+      galaxy: Galaktika
+      jumbo: Jumbo
+      metal: Metall
       normal: Tavaline
+      shadowless: 'Ilma varjudeta'
       unlimited: Piiramatu
+    profile:
+      collections: Kogud
+      collections_heading: Kogud
+      empty: 'Kogusid pole veel.'
+      nav: Kogud
+      new: 'Uus kogu'
+      played_empty_in_progress: 'Praegu pole veel midagi töös.'
+      played_heading: Edenemine
+      wanted: 'Soovide nimekiri'
     progress:
       abandoned: Hüljatud
       completed: Lõpetatud
       in_progress: Töös
       label: Edenemine
       none: 'Pole määratud'
+      on_hold: Ootel
       pending: Alustamata
     sort:
       title: Pealkiri
     status:
       trade: 'Avatud vahetamiseks'
       wishlist: 'Soovide nimekiri'
+    table:
+      progress: Edenemine
+      rating: Hinnang
+      status: Staatus
+      title: Pealkiri
     visibility:
       members: Liikmed
       private: 'Ainult mina'

@@ -10,3 +10,4 @@ acpl-mobile-tab:
       label_placeholder: 'Minu kohandatud kirje'
       modal_title: 'Muuda kirjet'
       path: Asukoht
+      submit_button: Salvesta

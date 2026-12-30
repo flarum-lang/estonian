@@ -5,11 +5,116 @@
 huseyinfiliz-awards:
   admin:
     awards:
+      categories: Kategooriad
+      create: 'Loo auhind'
+      create_title: 'Loo uus auhind'
+      delete_confirm: 'Oled sa kindel, et soovid selle auhinna kustutada?'
+      edit_title: 'Muuda auhinda'
+      empty: 'Ühtegi auhinda pole veel loodud'
+      name: 'Auhinna nimi'
+      publish: 'Avalda tulemused'
+      status: Staatus
+      status_active: Aktiivne
+      status_draft: Mustand
+      status_ended: Lõpetatud
+      status_published: Avaldatud
       title: 'Halda auhindasid'
+      year: Aasta
+    categories:
+      create: 'Loo kategooria'
+      create_title: 'Loo uus kategooria'
+      edit_title: 'Muuda kategooriat'
+      empty: 'Kategooriaid ei leitud.'
+      name: 'Kategooria nimi'
+      select_award: 'Vali auhind'
+      title: 'Halda kategooriaid'
     nav:
+      description: 'Halda kogukonna auhindasid ja hääletamist'
       title: Auhinnad
+    nominees:
+      adjustment: Kohandamine
+      image: Pilt
+      image_url: 'Pildi URL'
+      load_more: 'Laadi rohkem'
+      reset: Nulli
+      select_category: 'Vali kategooria'
+    permissions:
+      manage: 'Halda auhindasid'
+      view: 'Vaata auhindasid'
+    settings:
+      nav_icon: 'Menüü ikoon'
+      nav_title: 'Menüükirje nimi'
+      title: Seaded
+    suggestions:
+      all_awards: 'Kõik auhinnad'
+      all_categories: 'Kõik ategooriad'
+      approve: 'Kiida heaks'
+      category: Kategooria
+      date: Kuupäev
+      empty: 'Ootel olevaid soovitusi pole'
+      merge: Liida
+      merge_title: 'Liida soovitused'
+      name: 'Soovitatud nimi'
+      reject: 'Lükka tagasi'
+      reject_confirm: 'Kas lükata see soovitus tagasi?'
+      user: Soovitaja
     tabs:
       awards: Auhinnad
+      categories: Kategooriad
       settings: Seaded
       suggestions: Soovitused
     title: 'Auhindade haldamine'
+  forum:
+    empty:
+      no_awards: 'Aktiivseid auhindasid pole'
+    hero:
+      draft_preview: 'Mustandi eelvaade'
+      results_preview: 'Tulemuste eelvaade'
+      voting_ended: 'Hääletamine on lõppenud'
+    my_votes:
+      add_vote: 'Lisa hääl'
+      categories_remaining: 'Ilma häälteta kategooriad'
+      change: Muuda
+      no_votes: 'Sa pole veel hääletanud'
+      remove: Eemalda
+      vote_now: 'Hääleta kohe'
+    nav:
+      all_categories: 'Kõik kategooriad'
+      categories: Kategooriad
+      title: Auhinnad
+    other:
+      cancel: Loobu
+      cancel_confirm: 'Kas tühistada see soovitus?'
+      my_suggestions: 'Minu soovitused'
+      status_approved: 'Heaks kiidetud'
+      status_merged: Liidetud
+      status_pending: Ootel
+      status_rejected: 'Tagasi lükatud'
+      submit: 'Saada soovitus'
+    page:
+      select_award: 'Vali auhind'
+    prediction:
+      correct: 'Tõene:'
+      wrong: 'Vale:'
+    progress:
+      complete: Valmis!
+      next: Järgm
+      prev: Eelm
+    results:
+      full_results: 'Täielikud tulemused'
+      percentage: '{percent}%'
+      view_all: 'Vaata kõiki tulemusi'
+      winner: Võitja
+    tabs:
+      categories: Kategooriad
+      results: Tulemused
+    voting:
+      select: Vali
+  lib:
+    description: Kirjeldus
+    move_down: 'Liiguta alla'
+    move_up: 'Liiguta üles'
+    save: 'Salvesta muudatused'
+    upload_error: 'Pildi üleslaadimine ebaõnnestus'
+    upload_image: 'Laadi pilt üles'
+    upload_success: 'Pilt on üles laaditud'

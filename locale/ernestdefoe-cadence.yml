@@ -3,11 +3,38 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-cadence:
+  admin:
+    map_heading: 'Aktiivsuse kaart'
+    widgets:
+      my_flame: 'Minu leek'
   forum:
     kind_all: Kõik
     kind_best_answer: 'Parimad vastused'
+    kind_count_discussion: '{count, plural, one {# alustatud vestlus} other {# alustatud vestlust}}'
+    kind_count_reply: '{count, plural, one {# vastus} other {# vastust}}'
     kind_discussion: Vestlused
+    kind_like: Meeldimisi
     kind_reaction: Reaktsioonid
     kind_reply: Vastused
+    less: Vähem
     map_label: 'Tegevused läbi aegade'
     metric_label: 'Mida näidata'
+    more: Rohkem
+    nothing: 'Mitte midagi'
+    streak:
+      best_short: 'parim {count}'
+      board:
+        current: Praegune
+      calendar:
+        next: 'Järgmine kuu'
+        previous: 'Eelmine kuu'
+      freezes: Külmumisi
+      leaderboard: Edetabel
+      settings:
+        celebrate_all: 'Iga päev'
+        celebrate_never: 'Mitte kunagi'
+      total_days: 'Päevi kokku'
+  lib:
+    streak:
+      tiers:
+        spark: Säde

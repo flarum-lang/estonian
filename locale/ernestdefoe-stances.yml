@@ -33,6 +33,7 @@ ernestdefoe-stances:
       results_always: Alati
       results_closed: 'Pärast selle sulgemist'
       results_voted: 'Pärast hääletamist'
+      save: Salvesta
       second: 'Teine nupp'
       that: Teine
       this: See

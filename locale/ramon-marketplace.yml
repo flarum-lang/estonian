@@ -19,6 +19,7 @@ ramon-marketplace:
       field_language: Keel
       field_title: Pealkiri
       product_price: Hind
+      save_failed: 'Salvestamine ebaõnnestus.'
       saved: Salvestatud.
       title: Raamatud
     bundles:
@@ -32,6 +33,7 @@ ramon-marketplace:
       error: Viga
       preview_savings: Salvestamine
       remove: Eemalda
+      save: 'Salvesta muudatused'
       savings: Salvestamine
       section_display: Näita
       section_identity: Identiteet
@@ -81,11 +83,14 @@ ramon-marketplace:
     courses:
       add: Lisa
       col_title: Pealkiri
+      err_save_failed: 'Salvestamine ebaõnnestus.'
       field_active: Aktiivne
       field_overview: Ülevaade
       field_title: Pealkiri
       lesson_position: Asukoht
       product_price: Hind
+      save_course: 'Salvesta kursus'
+      save_failed: 'Salvestamine ebaõnnestus.'
       saved: Salvestatud
       title: Kursused
     customers:
@@ -210,6 +215,7 @@ ramon-marketplace:
       pay_failed: Ebaõnnestus
       pay_paid: Makstud
       reference: Viide
+      save_error: 'Salvestamine ebaõnnestus.'
       search: Otsi...
       status: Staatus
       status_cancelled: Tühistatud
@@ -281,6 +287,7 @@ ramon-marketplace:
       activation_field_required: Nõutud
       activation_field_text: Tekst
       activation_field_type: Liik
+      activation_fields_error: 'Väljade salvestamine ebaõnnestus'
       activation_uploading: Üleslaadimised...
       active: Aktiivne
       active_no: Mitteaktiivne
@@ -334,6 +341,7 @@ ramon-marketplace:
       type_book_title: Raamat
       type_course_title: Kursus
       version: Versioon
+      version_save_error: 'Salvestamine ebaõnnestus'
       visibility: Nähtavus
     refund_requests:
       approve: 'Kiida heaks'
@@ -368,6 +376,7 @@ ramon-marketplace:
       col_store: Pood
       commission_global: Üldine
       connected_yes: Ühendatud
+      save_failed: 'Salvestamine ebaõnnestus.'
       saved: Salvestatud.
       status_active: Aktiivne
       status_pending: Ootel

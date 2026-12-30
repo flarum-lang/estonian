@@ -14,6 +14,7 @@ stezkoy-time-of-magic:
     leaves_density_medium: Keskmine
     scheduler_cancel_button: Loobu
     scheduler_confirm_button: Kustuta
+    scheduler_modal_save: Salvesta
     scheduler_status_inactive: Mitteaktiivne
     scheduler_title_label: Pealkiri
     section_effects: Efektid

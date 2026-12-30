@@ -34,3 +34,5 @@ ffans-threadmarks:
       color_label: '=> core.ref.color'
       icon_label: '=> core.ref.icon'
       key_label: '=> ffans-threadmarks.ref.key'
+  ref:
+    save: Salvesta

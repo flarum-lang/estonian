@@ -206,6 +206,8 @@ ramon-chat:
     new_direct:
       submit: 'Alusta vestlust'
       submit_group: 'Aluta grupivestlust'
+    ranks:
+      save: Salvesta
     schedule:
       event_label: Sündmus
       mode_always: 'Alati avatud'

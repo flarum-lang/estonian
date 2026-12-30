@@ -8,6 +8,15 @@ ernestdefoe-hangout:
       label: 'Ütle midagi või sisesta käsk'
       log_in: 'Logi sisse'
       say: Ütle
+    board:
+      body: 'Sinu märkus'
+      cancel: Loobu
+      delete: 'Võta maha'
+      delete_confirm: 'Kas võtta see märkus maha?'
+      empty: 'Midagi pole veel postitatud.'
+      subject: Teema
+      tab_newest: 'Uusimad vestlused'
+      write: 'Kinnita märkus'
     card:
       afk: eemal
       afk_reason: 'eemal: {reason}'
@@ -15,7 +24,9 @@ ernestdefoe-hangout:
       friend: 'Lisa sõber'
       ignore: Ignoreeri
       page: Lehekülg
+      partner: '{name} partner'
       profile: Profiil
+      unignore: 'Lõpeta ignoreerimine'
       wave: Lehvita
     emotes:
       dance: Tantsimine
@@ -27,6 +38,11 @@ ernestdefoe-hangout:
       wave: Lehvitamine
     head:
       here: '{count, plural, one {# siin} other {# siin}}'
+    idle:
+      now: nüüd
+    mail:
+      delete: Kustuta
+      reply: Vasta
     stage:
       label: 'Ruum ja inimesed, kes selles on'
     tabs:
