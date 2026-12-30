@@ -113,7 +113,7 @@ CHANGELOG
 * [`ralkage/flarum-ext-ad-management`](https://github.com/Ralkage/flarum-ext-ad-management) (102 added, 61% complete)
 * [`ramon/canela`](https://github.com/ram0ng1/canela) (91 added, 10% complete)
 * [`ramon/chat`](https://github.com/ram0ng1/chat) (1 added, 1 changed, 27% complete)
-* [`ramon/marketplace`](https://github.com/ram0ng1/marketplace) (9 added, 24% complete)
+* [`ramon/marketplace`](https://github.com/ram0ng1/marketplace) (16 added, 24% complete)
 * [`stezkoy/flarum-pagify`](https://github.com/Stezkoy/flarum-pagify) (52 added, 65% complete)
 * [`stezkoy/flarum-telegram-notify`](https://github.com/Stezkoy/flarum-telegram-notify) (22 added, 38% complete)
 * [`stezkoy/flarum-time-of-magic`](https://github.com/Stezkoy/flarum-time-of-magic) (1 added, 11% complete)
