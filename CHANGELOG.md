@@ -5,6 +5,16 @@ CHANGELOG
 2.0.9 (XXXX-XX-XX)
 ------------------
 
+**General changes**:
+
+* Updated Flarum core translations (8 added, 4 changed).
+
+
+**Added support for new extensions**:
+
+* [`fof/github-autolink`](https://github.com/FriendsOfFlarum/github-autolink) (76% complete)
+
+
 **Updated translations for extensions**:
 
 * [`cengizkemec/flarum-contact-page`](https://github.com/cengizkemec/flarum-contact-page) (109 added, 49% complete)
@@ -12,9 +22,11 @@ CHANGELOG
 * [`dashzeveg/flarum-ads-manager`](https://github.com/dashzeveg/flarum-ads-manager) (173 added, 100% complete)
 * [`datlechin/flarum-debugbar`](https://github.com/datlechin/flarum-debugbar) (78 added, 55% complete)
 * [`ernestdefoe/answers`](https://github.com/ernestdefoe/answers) (56 added, 30% complete)
+* [`ernestdefoe/buzz`](https://github.com/ernestdefoe/buzz) (18 added, 31% complete)
 * [`ernestdefoe/calendar`](https://github.com/ernestdefoe/calendar) (3 changed, 42% complete)
 * [`ernestdefoe/community-goals`](https://github.com/ernestdefoe/community-goals) (31 added, 23% complete)
 * [`ernestdefoe/community-reviews`](https://github.com/ernestdefoe/community-reviews) (56 added, 16% complete)
+* [`ernestdefoe/concourse`](https://github.com/ernestdefoe/concourse) (28 added, 62% complete)
 * [`ernestdefoe/corkboard`](https://github.com/ernestdefoe/corkboard) (2 changed, 43% complete)
 * [`ernestdefoe/depot`](https://github.com/ernestdefoe/depot) (176 added, 48% complete)
 * [`ernestdefoe/detour`](https://github.com/ernestdefoe/detour) (65 added, 37% complete)
@@ -24,6 +36,7 @@ CHANGELOG
 * [`ernestdefoe/giveaways`](https://github.com/ernestdefoe/giveaways) (102 added, 28% complete)
 * [`ernestdefoe/glimpse`](https://github.com/ernestdefoe/glimpse) (17 added, 10% complete)
 * [`ernestdefoe/hangout`](https://github.com/ernestdefoe/hangout) (12 added, 3% complete)
+* [`ernestdefoe/hashtags`](https://github.com/ernestdefoe/hashtags) (2 added, 16% complete)
 * [`ernestdefoe/hearth`](https://github.com/ernestdefoe/hearth) (24 added, 35% complete)
 * [`ernestdefoe/hype-market`](https://github.com/ernestdefoe/hype-market) (18 added, 13% complete)
 * [`ernestdefoe/kudos`](https://github.com/ernestdefoe/kudos) (18 added, 12% complete)
@@ -33,6 +46,7 @@ CHANGELOG
 * [`ernestdefoe/phrasebook`](https://github.com/ernestdefoe/phrasebook) (38 added, 17% complete)
 * [`ernestdefoe/predictions`](https://github.com/ernestdefoe/predictions) (1 changed, 42% complete)
 * [`ernestdefoe/renown`](https://github.com/ernestdefoe/renown) (23 added, 8% complete)
+* [`ernestdefoe/rubric`](https://github.com/ernestdefoe/rubric) (20 added, 44% complete)
 * [`ernestdefoe/secret-santa`](https://github.com/ernestdefoe/secret-santa) (9 added, 3% complete)
 * [`ernestdefoe/slow-mail`](https://github.com/ernestdefoe/slow-mail) (62 added, 40% complete)
 * [`ernestdefoe/social-groups`](https://github.com/ernestdefoe/social-groups) (1 changed, 39% complete)
@@ -43,6 +57,8 @@ CHANGELOG
 * [`ernestdefoe/tier-lists`](https://github.com/ernestdefoe/tier-lists) (44 added, 27% complete)
 * [`flarum/messages`](https://github.com/flarum/messages) (1 changed, 72% complete)
 * [`huoxin/filter-rule-manager`](https://github.com/huoxin233/flarum-ext-filter-rule-manager) (1 changed, 38% complete)
+* [`huoxin/money-with-history`](https://github.com/huoxin233/flarum-ext-money-with-history) (37 added, 76% complete)
+* [`kbexit/shoutbox`](https://linkrobins.com/KBExit/flarum-shoutbox.git) (13 added, 35% complete)
 * [`ralkage/flarum-ext-ad-management`](https://github.com/Ralkage/flarum-ext-ad-management) (102 added, 61% complete)
 * [`ramon/chat`](https://github.com/ram0ng1/chat) (1 changed, 27% complete)
 * [`tryhackx/flarum-advanced-pages`](https://github.com/TryHackX/flarum-advanced-pages) (88 added, 51% complete)
