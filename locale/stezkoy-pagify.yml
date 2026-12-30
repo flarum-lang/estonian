@@ -9,14 +9,42 @@ stezkoy-pagify:
       enableDiscussionList: 'Jaga vestluste nimekiri lehekülgedeks'
       enablePostList: 'Jaga kasutaja postituste voog lehekülgedeks'
       iconClose: Sulge
+      iconFirst: 'Ikoon — esimene leht'
+      iconJump: 'Ikoon — lehele minemise nup'
+      iconLast: 'Ikoon — viimane leht'
+      iconNext: 'Ikoon — järgmine leht'
+      iconPrev: 'Ikoon — eelmine leht'
       iconReset: Nulli
+      mobileButtonSize: 'Nupu suurus, pikslites'
+      mobileButtonSize-Placeholder: 'Vaikeväärtus: 22'
+      mobileHideCounter: 'Peida loendur'
+      mobileSmall: 'Väiksemad nupud'
+      mobile_heading: Mobiilivaade
+      pageInputText: 'Lehekülg {input} / {total}'
+      pageOfText: 'Lehekülg {page} / {total}'
+      pagerAriaLabel: Lehed
+      pagerButtonSize: 'Nupu suurus, pikslites'
+      pagerButtonSize-Placeholder: 'Vaikeväärtus: 36'
+      pagerCounter: 'Näita "Leht X/Y"'
+      pagerLabelFirst: 'Esimene leht'
+      pagerLabelJump: 'Mine lehele'
+      pagerLabelLast: 'Viimane leht'
+      pagerLabelNext: 'Järgmine leht'
+      pagerLabelPrev: 'Eelmine leht'
       pagerMode: Režiim
       pagerPreview: Eelvaade
+      pagerScrollOffset-Placeholder: 'Vaikeväärtus: 80'
+      pagerWindow-Placeholder: 'Vaikimisi: 3'
+      pager_heading: 'Pehekülje numbrid'
       pager_mode_compact: Kompaktne
       pager_mode_full: Täielik
       paginationPosition: 'Lehekülje numbrite asukoht'
       perPage: 'Vestluseid lehe kohta'
       perPage-Placeholder: 'Vaikimisi: 20'
+      position:
+        above: Üleval
+        both: 'Mõlemad (üleval ja all)'
+        under: All
       postListPerPage: 'Postitusi lehe kohta'
       postListPerPage-Placeholder: 'Vaikimisi: 20'
       postListPosition: 'Leheküljenumbrite asukoht'
@@ -25,3 +53,19 @@ stezkoy-pagify:
       post_stream_heading: 'Postituste voog'
       postsPerPage: 'Postitusi lehe kohta'
       postsPerPage-Placeholder: 'Vaikimisi: 20'
+  forum:
+    list:
+      aria_label: 'Lehekülgedeks jagamine'
+      first: 'Esimene leht'
+      jump: 'Mine lehele'
+      last: 'Viimane leht'
+      next: 'Järgmine leht'
+      pageInput: 'Leht {input} / {total}'
+      pageOf: 'Leht {page} / {total}'
+      previous: 'Eelmine leht'
+    post_stream:
+      aria_label: 'Postitamise lehed'
+      first: 'Esimene leht'
+      last: 'Viimane leht'
+      next: 'Järgmine leht'
+      previous: 'Eelmine leht'

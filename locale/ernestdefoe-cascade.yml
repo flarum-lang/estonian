@@ -4,10 +4,26 @@
 
 ernestdefoe-cascade:
   forum:
+    composer:
+      placeholder: 'Alusta vestlust…'
     preset:
       follow_forum: 'Kasuta foorumi vaikeväärtust'
       heading: 'Uudisvoo stiil'
+      save_failed: 'Sinu voo salvestamine ebaõnnestus. Palun proovi uuesti.'
     reactions:
+      confused: Segaduses
+      heart: Armastus
       laughing: 'Ha Ha'
       tada: Tähista
+      thumbsdown: 'Ei meeldi'
       thumbsup: Meeldib
+    row:
+      open_post: 'Ava see vestlus'
+      react_button: Reageeri
+      reply_button: Vasta
+      see_less: 'Vaata vähem'
+      see_more: 'Vaata veel'
+      see_more_loading: Laadimine…
+      share_button: Jaga
+      share_copied: 'Link on kopeeritud'
+      view_replies: '{count, plural, one {Vaata veel # vastust} other {Vaata veel # vastust}}'
