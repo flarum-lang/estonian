@@ -3,9 +3,72 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 huseyinfiliz-pickem:
+  admin:
+    permissions:
+      manage: 'Halda valimis esüsteemi'
+  forum:
+    picks:
+      your_pick: 'Sinu valik'
   lib:
+    actions:
+      create: Loo
+      edit: Muuda
+      enter_result: 'Sisesta tulemus'
+    buttons:
+      cancel: Loobu
+      create: Loo
+      delete: Kustuta
+      edit: Muuda
+      load_more: 'Laadi rohkem'
+      save: Salvesta
     common:
       away: Eemal
+      home: Avaleht
+      pick: Vali
+      points: Punkte
+      result: Tulemus
+      score: Skoor
       season: Hooaeg
+      status: Staatus
       team: Meeskond
+      vs: vs
       week: Nädal
+    filters:
+      all: Kõik
+      newest: 'Uuemad eespool'
+      oldest: 'Vanemad eespool'
+      sort: Sorteeri
+    form:
+      end_date: 'Lõpu kuupäev'
+      logo_url: 'Logo URL'
+      name: Nimi
+      search_team: 'Otsi meeskonda...'
+      select_season: 'Vali hooaeg'
+      select_week: 'Vali nädal'
+      start_date: 'Alguse kuupäev'
+    headers:
+      accuracy: Täpsus
+      correct: Korrektne
+      logo: Logo
+      name: Nimi
+      total: Kokku
+      week_number: 'Nädala number'
+    messages:
+      invalid_outcome: 'Vigane valik.'
+      login_required: 'Mängimiseks logi palun sisse.'
+      same_team: 'Meeskonnad peavad olema erinevad.'
+      scores_required: 'Sisesta mõlemad punktisummad.'
+    nav:
+      leaderboard: Edetabel
+      my_picks: 'Minu valikud'
+      seasons: Hooajad
+      settings: Seaded
+      teams: Meeskonnad
+      weeks: Nädalad
+    status:
+      closed: Suletud
+      correct: Korrektne
+      finished: Lõpetatud
+      incorrect: Ebakorrektne
+      pending: Ootel
+      scheduled: Ajastatud

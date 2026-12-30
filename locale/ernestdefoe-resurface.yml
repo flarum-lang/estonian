@@ -3,6 +3,29 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-resurface:
+  admin:
+    groups:
+      group: Grupp
+    settings:
+      cooldown_label: 'Rahunemine (tundides)'
   forum:
     bump_button: 'Lükka üles'
     bumped_alert: 'Lükatud nimekirja alugusesse.'
+    schedule:
+      cancel_button: 'Tühista plaan'
+      days: '{count, plural, one {päev} other {päeva}}'
+      every_help: 'Vähemalt {hours, plural, one {# tund} other {# tundi}} lahus.'
+      hours: '{count, plural, one {tund} other {tundi}}'
+      save_button: 'Salvesta plaan'
+      times_label: 'Kui palju kordi'
+  lib:
+    log:
+      deleted: '[kustutatud]'
+      discussion: Vestlus
+      how: Kuidas
+      more: 'Laadi rohkem'
+      source:
+        auto: Kordamine
+        manual: Käsitsi
+        scheduled: Planeeritud
+      when: Millal

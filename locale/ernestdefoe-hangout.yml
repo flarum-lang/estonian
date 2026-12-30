@@ -5,20 +5,33 @@
 ernestdefoe-hangout:
   forum:
     bar:
+      label: 'Ütle midagi või sisesta käsk'
       log_in: 'Logi sisse'
       say: Ütle
     card:
       afk: eemal
+      afk_reason: 'eemal: {reason}'
       close: Sulge
+      friend: 'Lisa sõber'
+      ignore: Ignoreeri
+      page: Lehekülg
+      profile: Profiil
+      wave: Lehvita
     emotes:
       dance: Tantsimine
       hug: Kallistus
       label: 'Kiired tunded'
       laugh: Naer
       more: Veel…
+      sit: Istu
       wave: Lehvitamine
+    head:
+      here: '{count, plural, one {# siin} other {# siin}}'
     stage:
       label: 'Ruum ja inimesed, kes selles on'
+    tabs:
+      room: Ruum
+      room_empty: 'Siin on vaikne. Ütle tere!'
     who:
       friend: 'Sinu sõber'
       full: 'Täielik nimekiri'

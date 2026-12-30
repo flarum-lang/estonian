@@ -6,5 +6,23 @@ cengizkemec-cloudflare:
   admin:
     settings:
       account_id_label: 'Konto ID'
+      actions_label: 'Cloudflare tegevused'
       api_token_label: 'API kontrollkood'
+      apply_failed: 'Seadete salvestamine ebaõnnestus.'
+      apply_partial: 'Mõningate seadete rakendamine ebaõnnestus.'
+      apply_settings: 'Rakenda Cloudflare seaded'
+      apply_success: 'Cloudflare seaded on salvestatud.'
+      auto_purge_confirm_cancel: Loobu
+      auto_purge_confirm_enable: 'Lülita sellegipoolest sisse'
+      development_mode_label: Arendusrežiim
+      early_hints_label: 'Varased vihjed'
+      http2_label: HTTP/2
+      http3_label: HTTP/3
+      purge_cache: 'Tühjenda vahemälu'
+      purge_failed: 'Vahemälu tühjendamine ebaõnnestus.'
+      purge_success: 'Vahemälu on tühjendatud.'
+      test_connection: 'Testi ühendust'
+      test_failed: 'Ühenduse test ebaõnnestus.'
+      test_success: 'Ühendus Cloudflarega on loodud.'
+      tls_1_3_label: 'TLS 1.3'
       zone_id_label: 'Piirkonna ID'

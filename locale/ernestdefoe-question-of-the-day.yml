@@ -3,10 +3,65 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-question-of-the-day:
+  admin:
+    settings:
+      timezone: Ajavöönd
+      timezone_utc: 'UTC (määramata)'
   forum:
+    answer:
+      cancel: Loobu
+      delete: Kustuta
+      edit: Muuda
+      edited: muudetud
+      reactions: Reaktsioonid
+      save: Salvesta
+      you: Sina
+    answers:
+      none: 'Ühtegi vastust pole veel.'
+      sort_new: Uus
+    archive:
+      more: 'Vanemad küsimused'
+    card:
+      badge: 'Päeva küsimus'
+      discussion: Vestlus
+      hide: 'Peida homseni'
+      next_title: 'Aeg järgmise küsimuseni'
+      post: 'Postita minu vastus'
+      your_answer: 'Sinu vastus'
+    errors:
+      not_found: 'See küsimus pole siin.'
+      reaction: 'See reaktsioon pole saadaval.'
     nav: 'Päeva küsimused'
     page:
       add_some: 'Lisa küsimusi'
+      guest: 'Logi sisse, et näha päeva küsimust'
       none_title: 'Täna pole veel küsimusi'
       suggest_one: 'Soovita küsimust'
       title: 'Päeva küsimud'
+    pool:
+      add_button: Lisa
+      delete: Kustuta
+      next: Järgmine
+      schedule: 'Küsi sellel kuupäeval'
+      suggested_by: Soovitaja
+    queue:
+      approve: 'Kiida heaks'
+      delete_confirm: 'Kas kustutada see küsimus?'
+      reject: 'Lükka tagasi'
+      suggest_button: Soovita
+      suggest_label: 'Soovita küsimust'
+      yours: Sinu
+    reaction:
+      fire: Tuli
+      haha: Naljakas
+      like: Meeldib
+      love: Armastus
+    stats:
+      total: Vastatud
+    tabs:
+      archive: Arhiiv
+      queue: Soovita
+      today: Täna
+    time:
+      hours_minutes: '{hours}h {minutes}m'
+      minutes: '{minutes}m'

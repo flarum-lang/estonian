@@ -3,11 +3,93 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-festoon:
+  admin:
+    edit:
+      after_label: 'Päeva pärast'
+      area_label: 'Kuhu see langeb'
+      area_page: 'Kogu lehekülg'
+      area_sides: 'Ainult küljed'
+      before_label: 'Päeva enne'
+      day_label: Päev
+      effect_label: Efekt
+      from_label: Algab
+      hat_label: Müts
+      intensity_label: Intensiivsus
+      intensity_normal: Tavaline
+      intensity_strong: Tugev
+      motion_label: Animatsioon
+      motion_none: Pole
+      motion_pulse: Pulss
+      motion_spin: 'Aeglane pööramine'
+      motion_sway: 'Kerge pööramine'
+      name_label: Nimi
+      on_label: 'Sisse lülitatud'
+      pin_label: 'Kinnita vestlus'
+      pin_remove: Eemalda
+      preview_label: Eelvaade
+      primary_label: 'Peamine värv'
+      priority_label: Tähtsus
+      save: Salvesta
+      secondary_label: 'Aktsendi värv'
+      speed_fast: Kiire
+      speed_label: Kiirus
+      speed_normal: Tavaline
+      speed_slow: Aeglane
+      strength_s100: TÄielik
+      strength_s25: 25%
+      strength_s50: 50%
+      strength_s75: 75%
+      svg_label: 'Sinu SVG pilt'
+      title: 'Muuda {name}'
+      title_new: 'Lisa püha'
+      to_label: Lõpeb
+      trim_none: Pole
+      trim_snow: Lumi
+    groups:
+      custom: 'Sinu oma'
+      days: 'Rahvusvahelised päevad'
+      holidays: Pühad
+      seasons: Hooajad
+    look:
+      add: 'Lisa püha'
+      delete: Kustuta
+      edit: Muuda
+      next_none: 'Kuupäeva ei leitud'
+      preview: Eelvaade
+    options:
+      apple: 'Õun ja raamatud'
+      atom: Aatom
+      camera: Kaamera
+      chess: 'Male kuningas'
+      code: 'Koodi loogelised sulud'
+      egg: Muna
+      eggs: Munad
+      emoji: 'Sinu emoji'
+      flake: Lumehelves
+      hearts: Südamed
+      leaves: Lehed
+      none: Pole
+      pi: Pi
+      sun: Päike
+      svg: 'Sinu SVG'
+      unlock: 'Avatud tabalukk'
+    parts:
+      colors: Värvid
+      effects: Efektid
+      hats: Mütsid
+      ornaments: Ornamendid
+    timezone_label: Ajavöönd
+    today: 'Täna: {name}'
   lib:
     looks:
       christmas: Jõulud
       easter: Lihavõttepühad
+      fall: Sügis
       halloween: Halloween
       newyear: 'Uus aasta'
+      photography: 'Maailma fotograafia päev'
+      programmers: 'Programmeerijate päev'
       spring: Kevad
+      summer: Suvi
       valentines: Valentinipäev
+      winter: Talv

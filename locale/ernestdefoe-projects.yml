@@ -3,9 +3,101 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-projects:
+  admin:
+    config:
+      add: Lisa
+      button_required: Nõutud
+      categories_title: Sildid
+      category_edit: 'Muuda silti'
+      category_new: 'Uus silt'
+      confirm_delete: 'Kas kustutada see kirje?'
+      field_color: Värv
+      field_description: Kirjeldus
+      field_edit: 'Muuda parameetrit'
+      field_name: Nimi
+      field_new: 'Uus parameeter'
+      field_options: Valikud
+      field_required: Nõutud
+      field_type: Liik
+      fields_title: 'Kohandatud parameetrid'
+      move_down: 'Liiguta alla'
+      move_up: 'Liiguta üles'
+      save: Salvesta
+      types:
+        boolean: 'Jah / Ei'
+        date: Kuupäev
+        number: Number
+        select: Vali
+        text: Tekst
+        textarea: Lõik
+        url: URL
+    permissions:
+      create: 'Loo projekte'
+      moderate: 'Halda projekte'
   api:
+    button_label_required: 'Nupu silt on nõutud.'
+    categories_max: 'Palun vali vähemalt {max} silti.'
+    categories_min: 'Palun vali vähemalt {min} silti.'
+    category_name_required: 'Sildi nimi on nõutud.'
+    field_choice: 'Väljal {field} on vigane valik.'
     field_date: '{field} peab olema korrektne kuupäev.'
+    field_name_required: 'Välja nimi on nõutud.'
+    field_number: '{field} peab olema arv.'
     field_required: '{field} on nõutud.'
     field_url: '{field} peab olema korrektne URL.'
     image_invalid: 'Pildi URL pole korrektne.'
+    link_required: 'Nupu {button} link on vigane.'
+    title_max: 'Pealkirja maksimaalne pikkus on 255 märki.'
     title_required: 'Pealkiri on nõutud.'
+    upload_none: 'Ühtegi faili ei laaditud üles.'
+  forum:
+    add_project: 'Lisa projekt'
+    ai_badge: 'Tehtud AI-ga'
+    all_categories: 'Kõik sildid'
+    back: 'Tagasi projektidesse'
+    delete: Kustuta
+    edit: Muuda
+    empty: 'Projekte pole veel.'
+    feature: 'Tõsta profiilil esile'
+    featured: 'Esile tõstetud'
+    form:
+      ai_label: 'Tehtud AI-ga'
+      categories_label: Sildid
+      coauthors_add: Lisa
+      coauthors_placeholder: 'Kasutajanimi või nimi…'
+      content_label: Üksikasjad
+      content_placeholder: 'Kirjelda oma projekti…'
+      create: 'Lisa projekt'
+      create_title: 'Lisa projekt'
+      discussion_label: 'Lingitud vestlused'
+      edit_title: 'Muuda projekti'
+      excerpt_label: Lühikirjeldus
+      image_change: 'Muuda pilti'
+      image_label: Kaanepilt
+      image_remove: Eemalda
+      image_upload: 'Laadi pilt üles'
+      links_label: Lingid
+      save: 'Salvesta muudatused'
+      title_label: Pealkiri
+    like: Meeldib
+    load_more: 'Laadi rohkem'
+    moderate:
+      approve: 'Kiida heaks'
+      reject: 'Lükka tagasi'
+    nav: Projektid
+    page_title: Projektid
+    profile:
+      empty: 'Pole projekte, mida näidata'
+      tab: Projektid
+    project_error: 'Selle projekti laadimine ebaõnnestus.'
+    retry: 'Proovi uuesti'
+    search_placeholder: 'Otsi projekte…'
+    show_less: 'Näita vähem'
+    show_more: 'Näita rohkem'
+    sort:
+      recent: 'Kõige viimane'
+    status:
+      all: 'Kõik staatused'
+      published: Avaldatud
+      rejected: 'Tagasi lükatud'
+    'yes': Jah

@@ -11,6 +11,7 @@ ernestdefoe-duskline:
     hero_image:
       label: 'Pildi aadress'
     hero_mode:
+      clock: 'Taevas, mis jälgib iga kasutaja kella'
       image: 'Sinu oma pilt'
       video: 'Sinu oma video'
     hero_video:
@@ -26,7 +27,43 @@ ernestdefoe-duskline:
     tag_strip:
       'off': Peidetud
   forum:
+    hero:
+      tags_title: Sildid
+    hud:
+      alerts: Hoiatused
+      home: Avaleht
+      label: Peamine
+      me: Mina
+      tags: Sildid
+    paint:
+      accent:
+        coral: Korall
+        ice: Jää
+        label: Aktsent
+      density:
+        comfortable: Mugav
+        compact: Kompaktne
+        label: Tihedus
+      motion:
+        full: Täielik
+        label: Liikumine
+        'off': Väljas
+        reduced: Vähendatud
+      profile:
+        label: 'Sinu profiili taevad'
+        visitor: 'Külastaja aeg'
+      sky:
+        label: Taevas
+    radar:
+      title: Rdaril
     scene:
       dawn: Koidik
       day: Päev
       golden: 'Kuldne tund'
+      night: Öö
+      sunset: Päikeseloojang
+    tiles:
+      label: Sildid
+      new: Uus
+    xp:
+      next: 'Järgmine: tase {level}'
