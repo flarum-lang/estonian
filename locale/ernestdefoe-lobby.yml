@@ -4,20 +4,26 @@
 
 ernestdefoe-lobby:
   admin:
+    permissions:
+      view_online: 'Näeb, kes on veebis'
     settings:
       accent_blue: Sinine
       accent_green: Roheline
       accent_label: 'Aktsendi värv'
+      accent_pink: Roosa
       accent_primary: 'Foorumi värv'
+      staff_groups_label: 'Personali grupid'
   forum:
     channel:
       following: Jälgimisel
     compose:
       anywhere: 'Alusta vestlust'
+      in_channel: 'Alusta vestlus kanalis #{channel}'
     online:
       empty: 'Siin pole praegu mitte kedagi teist.'
       label: Veebis
       members: 'Veebis — {count}'
+      more: '{count, plural, one {ja veel {formatted}} other {ja veel {formatted}}}'
       staff: 'Personal — {count}'
     phone:
       alerts: Hoiatused
@@ -29,19 +35,40 @@ ernestdefoe-lobby:
     presence:
       invisible: Nähtamatu
       online: Veebis
+    row:
+      last: 'Viimane {ago}'
+      new_since: 'Uus pärast viimast külastust'
+      pinned: Kinnitatud
+      replies: '{count, plural, one {# vastus} other {# vastust}}'
     sidebar:
       activity: Tegevus
       channels: Kanalid
       explore: Sirvi
       label: Kanalid
+      members: '{count, plural, one {{formatted} liige} other {{formatted} liiget}}'
+      mentions: '{count, plural, one {# lugemata mainimine} other {# lugemata mainimist}}'
       messages: Sõnumid
       more_tags: 'Kõik sildid'
       tags: Sildid
       unread: 'Uus tegevus'
+      unread_messages: '{count, plural, one {# lugemata vestlus} other {# lugemata vestlust}}'
     topic:
       created: Loodud
       first: Esimene
+      jump_to: Mine
+      latest: Viimased
+      locked: 'Vestlus on lukustatud.'
+      message: 'Sõnum {title}'
+      message_in: 'Sõnum #{channel} › {title}'
+      new_messages: 'Uued sõnumid'
+      online: Veebis
+      participants: 'Osalejaid — {count}'
+      participants_label: '{count, plural, one {# osaleja} other {# osalejat}}'
+      replies: '{count, plural, one {{formatted} vastus} other {{formatted} vastust}}'
       replies_label: Vastuseid
+      replying_to: 'Vastamine kasutajale {name}'
       solved: Lahendatud
       started_by: Alustas
+      today: Täna
       unread: Lugemata
+      yesterday: Eile

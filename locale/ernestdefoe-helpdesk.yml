@@ -3,8 +3,38 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-helpdesk:
+  admin:
+    accent_label: 'Aktsendi värv'
+    bar_label: 'Päise värv'
+    popular_label: 'Populaarsed otsingud'
+    topic_count_label: 'Teema kaardid, mida näidata'
   forum:
     ask_button: 'Küsi küsimus'
     hero:
       both: '{first} ja {second}'
+      popular: 'Populaarne:'
+      shortcut: 'Vajuta / et otsida'
       title: 'Kuidas me saame aidata?'
+    kb:
+      heading: Teadmistebaasist
+    list:
+      heading: 'Hiljutised küsimused'
+    question:
+      community: Kogukond
+      solved: Lahendatud
+    solved:
+      'no': Ei
+      question: 'Kas see lahendas sinu probleemi?'
+      thanks_yes: 'Aitäh! Tore, et see aitas.'
+      undo: Tühista
+      'yes': Jah
+    toc:
+      replies: Vastused
+    topics:
+      all: 'Kõik {count} teemat'
+      answered: '{percent}% vastatud'
+      discussions: '{count, plural, one {# vestlus} other {# vestlust}}'
+      heading: 'Sirvi teemade järgi'
+      questions: '{count, plural, one {# küsimus} other {# küsimust}}'
+    tree:
+      heading: Teemad

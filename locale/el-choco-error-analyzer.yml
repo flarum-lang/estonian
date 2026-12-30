@@ -4,7 +4,34 @@
 
 el-choco-error-analyzer:
   admin:
+    all_packages: 'Kõik pakid'
+    copy_report: 'Kopeeri aruanne'
+    disabled: 'Välja lülitatud'
+    download_report: 'Salvesta tekstina'
+    editable_report: 'Muudeta aruanne'
+    enabled: 'Sisse lülitatud'
+    extensions: 'Paigaldatud lisaprogrammid'
     file_limit: Logifailid
+    files_scanned: 'Skännitud failid'
+    groups: 'Vigade grupid'
     latest_files: 'Viimased {count} faili'
+    log_files: Logifailid
     minimum: 'Kaasa tasmed'
     minimum_error: 'Ainult vead'
+    minimum_warning: 'Hoiatused ja veateated'
+    occurrences: Esinemised
+    problem: 'Mis juhtus?'
+    report_environment: Keskkond
+    report_error: 'Valitud vigade grupp'
+    report_generated: Genereeritud
+    scan: 'Analüüsi logisid'
+    scanned_at: Skännitud
+    scanning: Analüüsimine…
+    search: 'Otsi vigasid'
+    sort: Sorteeri
+    sort_count: 'Kõige sagedasem'
+    sort_latest: 'Viimane esinemine'
+    type_core: 'Flarumi tuum'
+    type_extension: Lisaprogramm
+    type_library: Teek
+    unknown: Tundmatu

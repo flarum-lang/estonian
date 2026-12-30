@@ -6,4 +6,8 @@ lcoy-cipher:
   forum:
     card_default_password_label: 'Vaikimisi parool:'
     insert_protected: 'Sisesta kaitstud sisu'
+    locked_text: 'See sisu on parooliga kaitstud'
     password_label: Parool
+    password_optional_label: 'Parool (valikuline)'
+    password_required: 'Palun sisesta avamiseks parool.'
+    placeholder_content: 'Sisesta kaitstud sisu siia'

@@ -9,3 +9,43 @@ linkrobins-discussion-banners:
       banners_empty: 'Bännereid pole veel.'
       banners_label: Bännerid
       bottom_heading: 'Vestluse all'
+      bottom_short: All
+      color_label: 'Aktsendi värv'
+      content_label: 'Bänneri sisu (HTML)'
+      delete: 'Kustuta bänner'
+      first_heading: 'Pärast esimest postitust'
+      first_short: 'Pärast esimest postitust'
+      groups_label: 'Nähtav gruppidele'
+      groups_loading: 'Gruppide laadimine...'
+      groups_unavailable: 'Gruppide laadimine ebaõnnestus.'
+      icon_emoji: Emoji
+      icon_emoji_placeholder: 'Trüki või aseta'
+      icon_image: 'Üles laetud pildid'
+      icon_label: Ikoon
+      icon_none: 'Ikoon ipole'
+      icon_remove: Eemalda
+      icon_replace_image: 'Asenda pilt'
+      icon_upload_image: 'Laadi pilt üles'
+      label_label: 'Väike pealkiri'
+      most_specific_label: 'Näita ainult kõige spetsiifilisemat bännerit'
+      placement_label: 'Kus seda näidatakse'
+      scope_all: 'Kõik vestlused'
+      scope_label: 'Millised vestlused'
+      stream_every_label: 'Näidatakse pärast igat N postitust'
+      stream_heading: 'Postituste vahel'
+      stream_short: 'Postituste vahel'
+      summary_all: 'Igas vestluses'
+      summary_discussion_many: '{count} vestlust'
+      summary_discussion_one: '1 vestlus'
+      summary_group_many: '{count} gruppi'
+      summary_group_one: '1 grupp'
+      summary_tag_many: '{count} silti'
+      summary_tag_one: '1 silt'
+      target_tags_label: Sildid
+      target_tags_loading: 'Siltide laadimine...'
+      top_heading: 'Vestluse kohal'
+      top_short: Üleval
+      visibility_everyone: Kõik
+      visibility_guests: 'Ainult külalised'
+      visibility_label: 'Kes seda näevad'
+      visibility_members: 'Ainult sisseloginud kasutajad'

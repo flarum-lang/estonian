@@ -5,5 +5,27 @@
 stezkoy-telegram-notify:
   admin:
     connection_heading: Ühendus
+    ex_compact: 'kompaktne sõnum'
+    ex_link_word: 'Mine teema juurde'
+    ex_minimal: 'ainult link'
+    examples_heading: Näited
+    hints_heading: 'Vihjed ja näited'
+    new_discussion_label: 'Uue vestluse mall'
+    new_post_label: 'Uus postituse mall'
+    ph_author: 'Autori nimi'
+    ph_title: 'Vestluse pealkiri'
+    ph_url: 'Link vestlusele'
     proxy_label: 'Proksi aadress'
+    retry_attempts_label: 'Saatmise katsed'
+    tag_bold: 'rasvane tekst'
+    tag_italic: kaldkiri
+    tag_pre: koodiplokk
+    tag_quote: tsitaadiplokk
+    tag_spoiler: 'peidetud tekst (spoiler)'
+    tag_strike: 'mahatõmmatud tekst'
+    tag_underline: 'allajoonitud tekst'
     tags_heading: Sildid
+    templates_heading: 'Sõnumi mallid'
+    test_button: 'Saada testisõnum'
+    test_sample_title: Testiteema
+    topic_id_label: 'Teema ID'
