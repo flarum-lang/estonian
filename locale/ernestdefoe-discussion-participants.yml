@@ -3,7 +3,21 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-discussion-participants:
+  admin:
+    avatar_size_label: 'Avatari suurus'
+    avatar_size_large: Suur
+    avatar_size_medium: Keskmine
+    avatar_size_small: Väike
+    order_label: Järjekord
+    placement_label: 'Kus neid näidatakse'
+    rebuild_button: 'Arvuta uuesti'
+    rebuild_progress: '{percent}% valmis'
+    strip_size_label: 'Avatare näidatakse'
+    tags_empty: 'Selles foorumis pole veel sitle.'
+    tags_label: 'Piira siltidele'
   forum:
+    author_badge: Autor
+    load_failed: 'Osalejate nimekirja laadimine ebaõnnestus.'
     modal_title_loading: Osalejad
     next_page: 'Järgmine leht'
     previous_page: 'Eelmine leht'

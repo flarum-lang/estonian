@@ -6,11 +6,51 @@ mrcaspan-flarum2-events-calendar:
   forum:
     banner:
       add: 'Lisa sündmuse {event} kuupäev'
+      clear: 'Eemalda kuupäev'
+      delete: Kustuta
       edit: 'Muuda kuupäeva'
       edit_title: 'Muuda sündmuse {event} kuupäeva'
+      save: Salvesta
+      when: Millal
     button:
       landing: '{Events} kalender'
       post_game: 'Postitus {Event}'
     composer:
       event_when: 'Millal?'
       required: nõutud
+    picker:
+      clear: 'Tühjenda kuupäev'
+      ok: OK
+      placeholder: 'Vali kuupäev ja kellaaeg'
+    players:
+      cancel: Loobu
+      create: 'Loo nimekiri'
+      guest: Külaline
+      host_menu:
+        approve: 'Kiida heaks'
+        confirm: 'Märgi kinnitatuks'
+        down: 'Liiguta alla'
+        note: 'Muuda märkust'
+        remind_send: 'Saada meeldetuletus'
+        remind_title: 'Saada meeldetuletus'
+        remove: Eemalda
+        seat: 'Lisa sündmusele {event}'
+        up: 'Liiguta üles'
+        waitlist: 'Liiguta ootenimekirja'
+      min_players_placeholder: Valikuline
+      open_seat: 'Avatud {spot}'
+      out: Väljas
+      remove_list: 'Eemalda nimekiri'
+      requests: 'Paluti liituda'
+      save: Salvesta
+      status:
+        confirmed: Kinnitanud
+        invited: 'Ootab vastust'
+        pill_offer: PAKUTUD
+        pill_requested: KÜSITUD
+        tbd: SELGUMISEL
+      use_waitlist: 'Kasuta ootenimekirja'
+      waitlist: Ootenimekiri
+    schedule_next:
+      game_title: Pealkiri
+      submit: 'Loo {event}'

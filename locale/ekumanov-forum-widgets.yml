@@ -3,9 +3,30 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ekumanov-forum-widgets:
+  admin:
+    settings:
+      bar_position_above: 'Tööriistariba kohal'
+      bar_position_above_footer: 'Jaluse kohal'
+      bar_position_below: 'Tööriistariba all'
+      bar_position_desktop: 'Riba asukoht (töölaual)'
+      bar_position_inside: 'Tööriistariba sees'
+      widget_layout: 'Vidina paigutus'
+      widget_layout_classic: 'Külgriba (klassikaline)'
+      widget_layout_full_width: 'Täislaius (vestluste kohal)'
+      widgets_core_tile_title: 'Foorumi statistika riba'
   forum:
+    aria:
+      collapse_details: 'Peida foorumi üksikasjad'
+      details_panel: 'Foorumi üksikasjad'
     online_users:
       hidden_users: peidetud
       overflow_more: veel
     stats:
       discussions_count: 'Vestluseid: {count}'
+      latest_registration: 'Viimane registreerumine:'
+      posts_count: 'Postitusi: {count}'
+      title: 'Foorumi statistika'
+      tooltip_discussions: Vestluseid
+      tooltip_posts: Postitusi
+      tooltip_users: Kasutajaid
+      users_count: 'Kasutajaid: {count}'

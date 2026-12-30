@@ -3,11 +3,53 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-scribe:
+  admin:
+    video:
+      providers: Teenusepakkujad
+  forum:
+    composer:
+      apply: Rakenda
+      clear_colour: Tühjenda
+      clear_highlight: Tühjenda
+      emoji_label: emoji
+      image_placeholder: 'Pildi aadress…'
+      info_title_placeholder: Pealkiri…
+      link_placeholder: 'Aseta või trüki link…'
+      pick_colour: 'vali värv'
+      remove_link: 'Eemalda link'
+      spoiler_title_placeholder: 'Spoileri pealkiri…'
+      toolbar_label: Vormindamine
+    slash:
+      label: Sisesta
+    video:
+      remove: 'Eemalda video'
+      replace: 'Asenda video'
+    voice:
+      no_microphone: 'Mikrofoni ei leitud.'
   lib:
     buttons:
+      align: Joondus
+      align_center: 'Joonda keskele'
+      align_left: 'Joonda vasakule'
+      align_right: 'Joonda paremale'
       bold: Rasvane
+      bullet_list: Loetelu
+      code_block: Koodiplokk
+      heading: Pealkiri
+      heading1: Pealkiri
+      highlight: Esiletõstmine
+      info_box: 'Info kast'
       italic: Kaldkiri
+      link: Link
+      ordered_list: 'Nummerdatud loetelu'
+      quote: Tsitaat
+      redo: 'Samm edasi'
+      reply_gate: 'Vaastamiseks vasta'
+      spoiler: Spoiler
       strike: Mahatõmmatud
+      subheading: Alaindeks
       subscript: Alaindeks
+      superscript: Ülaindeks
       text_color: 'Teksti värv'
       underline: Allajoonitud
+      undo: 'Samm tagasi'
