@@ -58,6 +58,7 @@ ramon-marketplace:
       products_label: Tooted
       remove_product: Eemalda
       save: Salvesta
+      save_error: 'Kogu salvestamine ebaõnnestus.'
       title: Kogud
     coupons:
       cancel: Loobu
@@ -205,6 +206,7 @@ ramon-marketplace:
       subscriptions: Tellimused
     orders:
       activation_activated: Aktiveeritud
+      activation_error: 'Aktiveerimise salvestamine ebaõnnestus'
       customer: Klient
       date: Kuupäev
       download_reset: Nulli
@@ -319,6 +321,7 @@ ramon-marketplace:
       remove_file_action: Eemalda
       remove_screenshot_action: Eemalda
       save: Salvesta
+      screenshots_after_save: 'Enne ekraanipiltide lisamist salvesta toode.'
       screenshots_title: Ekraanipildid
       search: Otsi...
       section_course_title: Kursus
@@ -593,6 +596,8 @@ ramon-marketplace:
       inactive: Mitteaktiivne
       loading: Laadimine…
       save: Salvesta
+      save_failed: 'Toote salvestamine ebaõnnestus.'
+      screenshots_save_first: 'Enne ekraanipiltide lisamist salvesta toode.'
       screenshots_title: Ekraanipildid
       tab_delivery: Tarne
       tab_media: Meedia
@@ -671,6 +676,8 @@ ramon-marketplace:
       cancel: Loobu
       delete: Kustuta
       edit: Muuda
+      errors:
+        save_failed: 'Kupongi salvestamine ebaõnnestus.'
       field_active: Aktiivne
       field_code: Kood
       field_type: Liik
@@ -721,6 +728,7 @@ ramon-marketplace:
       open_title: 'Ava oma pood'
       retry: 'Proovi uuesti'
       save: 'Salvesta muudatused'
+      save_failed: 'Salvestamine ebaõnnestus. Proovi siia.'
       status_active: Aktiivne
       status_label: Staatus
       store_name_required: 'Sisesta poe nimi.'
