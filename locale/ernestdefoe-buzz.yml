@@ -3,7 +3,30 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-buzz:
+  admin:
+    mask_names_label: 'Maskeeri nimed'
+    none: Pole
+    offset_x_label: 'Kaugus küljest (pikslites)'
+    opt_in_label: 'Küsi esmalt liikmetelt'
+    pages:
+      all: 'Iga lehel'
+      home: 'Ainult vestluste nimekirjas'
+    pages_label: Näita
+    profile_link_label: 'Seosta kasutajanimed profiilidega'
+    sections:
+      display: 'Kuidas see välja näeb'
+      privacy: Privaatsus
+    show_avatar_label: 'Näita avatare'
+    show_username_label: 'Näita kasutajanimesid'
+    side:
+      left: 'All vasakul'
+      right: 'All paremal'
+    style_label: Stiil
+    types:
+      discussion: 'Uued vestlused'
+      reply: 'Uued vastused'
   forum:
+    close: Sulge
     event:
       discussion: '{user} alustas vestluse {title}'
       member: '{user} just liitus'

@@ -3,6 +3,10 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-hashtags:
+  admin:
+    backfill:
+      heading: 'Olemasolevad postitused'
   forum:
     browse:
       sort_popular: 'Enim kasutatud'
+      sort_recent: 'Hiljuti kasutatud'

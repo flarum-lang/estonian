@@ -4,9 +4,51 @@
 
 huoxin-money-with-history:
   admin:
+    permissions:
+      disable_money_label: 'Lülita rahalised auhinnad välja'
+      edit_money_label: 'Muuda raha'
+      query_others_history: 'Teiste raha ajaloo vaatamine'
+    remove_money_trigger:
+      - 'Ära kunagi eemalda raha'
+      - 'Kui vestlus või postitus on peidetud või taastatud (vaikeväärtus)'
+      - 'Kui postitus või vestlus kustutatakse'
     settings:
+      discussion_reward_amount: 'Uue vestluse eest antud raha'
+      post_reward_amount: 'Uue postituse eest antud raha'
       remove_money_trigger: 'Uuenda raha automaatselt'
       title: Seaded
   forum:
+    list-empty: 'Andmeid ei leitud'
     modal:
+      current: 'Praegune:'
+      reason: 'Põhjus /Märkus (valikuline)'
+      reason_placeholder: 'Selgita, miks see muudatus tehti...'
       submit_button: '=> core.ref.save_changes'
+      title: '{username} raha'
+    money-history:
+      discussion-hidden: 'Vähendamine vestluse peitmisel'
+      discussion-restored: 'Tasu vestluse taastamise eest'
+      discussion-reward: 'Vestluse tasu'
+      manual-adjustment: 'Saldo käsitsi muutmine'
+      manual-adjustment-with-reason: 'Käsitsi muutmine: {reason}'
+      post-deleted: 'Vähendamine postituse kustutamisel'
+      post-hidden: 'Vähendamine postituse peitmisel'
+      post-liked: 'Postituse meeldimise tasu'
+      post-restored: 'Postituse taastamise tasu'
+      post-reward: 'Postituse tasu'
+      post-unliked: 'Vähendamine postituse mittemeeldimisel'
+    nav: 'Raha ajalugu'
+    record:
+      money-in: Tasu
+      money-list-amount: Summa
+      money-list-assign-at: Aeg
+      money-list-balance: Saldo
+      money-list-from-user: Operaator
+      money-list-id: ID
+      money-list-target-user: 'Opereerimise konto'
+      money-list-transfer-notes: Eesmärk
+      money-list-type: Liik
+      money-out: Laadimine
+    title: 'Raha ajalugu'
+    user_controls:
+      money_button: 'Muuda raha'

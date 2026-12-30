@@ -5,6 +5,43 @@
 ernestdefoe-concourse:
   admin:
     settings:
+      contributors_count_help: '1 ja 10 vahel'
       period_day: Täna
+      period_month: 'See kuu'
       period_week: 'See nädal'
+      period_year: 'See aasta'
+      show_participants_label: 'Näita, kes osalevad'
       show_profile_label: 'Näita profiilikaart'
+  forum:
+    blocks:
+      label: 'Profiil ja kogukond'
+    contributors:
+      period:
+        day: Täna
+        month: Igakuine
+        week: Iganädalane
+        year: Igaaastane
+      period_label: Periood
+    panel:
+      label: 'Selle vestluse info'
+      participants: '{count, plural, one {inimene} other {inimest}}'
+      replies: '{count, plural, one {vastus} other {vastust}}'
+      views: '{count, plural, one {vaatamine} other {vaatamist}}'
+    phone:
+      messages: Sõnumid
+      more: Veel
+      tabs: Peamine
+    profile:
+      edit: 'Muuda profiili'
+      label: 'Sinu profiil'
+    row:
+      participants: '{count, plural, one {# inimene osaleb} other {# inimest osaleb}}'
+    sidebar:
+      admin: Admin
+      all_tags: 'Kõik sildid'
+      following: Jälgimine
+      home: Avaleht
+      label: 'Foorumi navigeerimine'
+      more: Veel
+      tags: Sildid
+      unread: 'Uus tegevus'

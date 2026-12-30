@@ -3,7 +3,23 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 linkrobins-shoutbox:
+  admin:
+    settings:
+      composer_position_bottom: 'Alati kõige all'
+      composer_position_top: 'Alati kõige kõrgemal'
+      display_mode_label: 'Näitamise režiim'
+      display_mode_page: 'Ainult lehekülg'
+      display_mode_widget: 'Ainult vidin'
+      order_label: 'Sõnumite järjekord'
+      poll_interval_label: 'Värskendamise intervall (sekundites)'
+  api:
+    empty_content: 'Pead sisestama sõnumi.'
   forum:
     widget:
       delete: Kustuta
       placeholder: 'Ütle midagi...'
+      send: Saada
+      time_hours: '{count}h'
+      time_minutes: '{count}m'
+      time_seconds: '{count}s'
+      unknown_user: Kasutaja

@@ -3,10 +3,31 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 ernestdefoe-rubric:
+  admin:
+    add_button: 'Lisa eesliide'
+    color_label: Värv
+    delete_button: Kustuta
+    drag_tooltip: 'Järjekorra muutmiseks lohista'
+    edit_button: Muuda
+    empty: 'Eesliiteid pole veel.'
+    everywhere: 'Igas sildis'
+    icon_label: 'Ikoon (valikuline)'
+    name_label: Nimi
+    name_placeholder: Kuulujutt
+    only_in: 'Ainult siltides: {tags}'
+    prefixes_heading: Eesliited
+    preview: Eelvaade
+    preview_title: 'Kuidas see vestluse pealkirja eest välja näeb'
+    slug_label: 'Lingi nimi'
+    staff_only_badge: 'Ainult personal'
   forum:
+    change_button: 'Muuda eesliidet'
     change_title: 'Muuda eesliidet'
     choose_prefix: Eesliide
     choose_prefix_required: 'Vali eesliide'
+    filter_chip: 'Eesliide:'
+    filter_clear: 'Näita kõiki vestlusi'
+    no_prefix: 'Eesliidet pole'
   lib:
     gambits:
       prefix:
