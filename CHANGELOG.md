@@ -13,6 +13,7 @@ CHANGELOG
 **Added support for new extensions**:
 
 * [`fof/github-autolink`](https://github.com/FriendsOfFlarum/github-autolink) (76% complete)
+* [`huseyinfiliz/flagify`](https://github.com/huseyinfiliz/flagify) (17% complete)
 
 
 **Updated translations for extensions**:
@@ -47,6 +48,7 @@ CHANGELOG
 * [`ernestdefoe/hype-market`](https://github.com/ernestdefoe/hype-market) (18 added, 13% complete)
 * [`ernestdefoe/kudos`](https://github.com/ernestdefoe/kudos) (18 added, 12% complete)
 * [`ernestdefoe/lectern`](https://github.com/ernestdefoe/lectern) (25 added, 42% complete)
+* [`ernestdefoe/lobby`](https://github.com/ernestdefoe/lobby) (28 added, 47% complete)
 * [`ernestdefoe/masthead`](https://github.com/ernestdefoe/masthead) (59 added, 36% complete)
 * [`ernestdefoe/member-desk`](https://github.com/ernestdefoe/member-desk) (106 added, 27% complete)
 * [`ernestdefoe/onramp`](https://github.com/ernestdefoe/onramp) (56 added, 23% complete)
