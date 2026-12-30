@@ -3,11 +3,44 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 lcoy-cipher:
+  admin:
+    settings:
+      default_password: 'Vaikimisi parool'
+      section_general: Üldine
   forum:
     card_default_password_label: 'Vaikimisi parool:'
+    condition_follow: 'Peab autorit jälgima'
+    condition_follow_discussion: 'Peab seda vestlus jälgima'
+    condition_like: 'Peab märkima teema meeldivaks'
+    condition_minlikes: 'Postitusel peab olema nii palju meeldimisi'
+    condition_reply: 'Peab sellele postitusele vastama'
+    condition_time: 'Nähtav pärast ajastatud aega'
+    conditions_label: 'Nähtavuse tingimused:'
+    confirm_insert: Kinnita
+    edit_protected: 'Muuda kaitstud sisu'
     insert_protected: 'Sisesta kaitstud sisu'
+    invalid_request: 'Vigase päringu parameetrid.'
     locked_text: 'See sisu on parooliga kaitstud'
+    met_follow: 'Autori jälgimine'
+    met_follow_discussion: 'Vestluse jälgimine'
+    met_like: Meeldis
+    met_reply: 'Vastanud sellel postitusele'
+    password_keep_hint: 'Parool on juba määratud. Jäta see tühjaks, et seda mitte muuta'
     password_label: Parool
+    password_optional_hint: 'Vaikimisi parooli kasutamiseks jäta tühjaks'
     password_optional_label: 'Parool (valikuline)'
     password_required: 'Palun sisesta avamiseks parool.'
+    password_unlock_hint: 'Sisesta parool'
+    password_using_default_hint: 'Kasutab vaikimisi parooli'
     placeholder_content: 'Sisesta kaitstud sisu siia'
+    quick_time_12h: '12 tunni pärast'
+    quick_time_1d: '1 päeva pärast'
+    quick_time_1h: '1 tunni pärast'
+    quick_time_3d: '3 päeva pärast'
+    quick_time_6h: '6 tunni pärast'
+    submit: Ava
+    title_label: 'Pealkiri (valikuline)'
+    unlock: Ava
+    unlock_disabled: 'See sisu on praegu sinu jaoks lukustatud.'
+    unlock_modal_title: 'Ava kaitstud sisu'
+    wrong_password: 'Vale parool, palun proovi uuesti.'

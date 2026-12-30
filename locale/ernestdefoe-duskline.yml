@@ -4,8 +4,29 @@
 
 ernestdefoe-duskline:
   admin:
+    accent:
+      coral: Korall
+      ice: Jää
+      label: 'Aktsendi värv'
+    hero_image:
+      label: 'Pildi aadress'
+    hero_mode:
+      image: 'Sinu oma pilt'
+      video: 'Sinu oma video'
+    hero_video:
+      label: 'Video aadress'
+    radar:
+      label: 'Näita, kes on veebis'
     scene:
       dawn: Koidik
       day: Päev
       golden: 'Kuldne tund'
+      night: Öö
       sunset: Päikeseloojang
+    tag_strip:
+      'off': Peidetud
+  forum:
+    scene:
+      dawn: Koidik
+      day: Päev
+      golden: 'Kuldne tund'

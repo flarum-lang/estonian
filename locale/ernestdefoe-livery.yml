@@ -4,6 +4,32 @@
 
 ernestdefoe-livery:
   admin:
+    edit_tag:
+      dark_custom: 'Värv, mida ma valin'
+      dark_default: 'Foorumi seaded ({choice})'
+      dark_label: 'Värv tumedas režiimis'
+      dark_placeholder: 'Tumedas režiimis'
+      light_placeholder: 'Heledas režiimis'
+      on_dark: Tume
+      on_light: Hele
+      random: Juhuslik
+      random_dark: Tume
+      random_light: Hele
+      text_auto: Automaatne
+      text_custom: 'Minu enda värvid'
+      text_label: 'Teksti värv'
+    palette:
+      base_custom: 'Värv, mille ma valin'
+      scheme_analogous: Analoogsed
+      scheme_label: Skeem
+      scheme_tonal: 'Üks värv'
+      shuffle: Juhuslik
+    preview:
+      dark: Tume
+      light: Hele
+      none: pole
+      now: Nüüd
+      tag: Silt
     settings:
       dark_auto: 'Kohanda automaatselt'
       dark_same: 'Sama kui hele'

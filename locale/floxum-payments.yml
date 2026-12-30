@@ -2,10 +2,32 @@
 # Use https://weblate.rob006.net/projects/flarum2/floxum-payments/et/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+core:
+  forum:
+    index_sort:
+      mostBacked_button: 'Enim toetatud'
 floxum-payments:
   forum:
     accept-terms-modal:
       continue_button: 'Jätka maksmist'
+      title: 'Nõustu tingimustega'
+    access-portal:
+      options: valikud
+      purchase: osta
+      subscribed: tellitud
+    backers-widget:
+      none: 'Toetajaid pole veel'
+    choose-bounty-amount-modal:
+      checkout-control: Kassa
+    nav:
+      user_subscriptions: Tellimused
+    pay-to-post:
+      purchase: 'Osta avaldamisõigus'
+      purchase-control: 'Avaldamiseks maksa'
+    pay-to-view:
+      purchase-completed: Lukustamata
+      purchase-control: 'Vaatamiseks maksa'
     subscription-card:
+      cancel-control: Loobu
       pta: 'Ligipääsemiseks maksa'
       ptv: 'Vaatamiseks maksa'

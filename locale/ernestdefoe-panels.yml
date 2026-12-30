@@ -4,32 +4,190 @@
 
 ernestdefoe-panels:
   forum:
+    age:
+      button: 'Olen 18 või vanem'
     all: Kõik
+    back_to_library: 'Tagasi raamatukokku'
+    chapters_heading: 'peatükid ({count})'
     continue: Jätka
+    continue_at: 'Jätka {chapter} · lk. {page}'
     continue_reading: 'Jätka lugemist'
+    copyright:
+      email: E-post
+      name: 'Sinu täielik nimi'
+      org: 'Organisatsioon (valikuline)'
+      title: Autoriõigused
+      work: 'Töö, mida sa omad'
     early_access: 'Varane ligipääs'
     empty: 'Siin pole veel midagi.'
     follow: Jälgi
     following: Jälgimisel
+    form:
+      alt_titles: 'Muud nimed'
+      cover: Kaas
+      description: Kirjeldus
+      editors: Kaasautorid
+      format: Vorming
+      mode: 'Lugemise režiim'
+      rating: Hinnang
+      save: Salvesta
+      status: Staatus
+      title: Pealkiri
     format:
       comic: Koomiks
       manga: Manga
       other: Muu
     format_label: Vorming
     genre_label: Žanr
+    library:
+      completed: Lõpetatud
+      hold: Ootel
+      planned: 'Plaanin lugeda'
+      reading: Lugemine
+      title: 'Minu raamatukogu'
+    load_more: 'Laadi rohkem'
     long:
       chapter: 'Peatükk {number}'
+      issue: 'Väljaanne {number}'
     mark_all_read: 'Märgi kõik loetuks'
     mark_read: 'Märgi loetuks'
     mark_unread: 'Märgi kui lugemata'
+    mode:
+      rtl_short: 'loeb paremalt vasakule'
+      vertical_short: 'kerib alla'
+    moderation:
+      approve: 'Kiida heaks'
+      info: 'Küsi rohkem'
+      preview: Eelvaade
+      queue_empty: 'Midagi pole ootamas.'
+      reason: Põhjus
+      reject: 'Lükka tagasi'
+      remove: Eemalda
+      remove_confirm: 'Kas eemaldada see peatükk?'
+      restore: Taasta
+      signature: Allkirjastatud
+      state_disabled: 'Maha võetud'
+      state_info: 'Ootab infot'
+      state_open: Avatud
+      state_rejected: 'Tagasi lükatud'
+      state_restored: Taastatud
+      title: Modereerimine
+      uploader: Üleslaadija
+      urls: Kus
+      view: Vaata
+      work: Töö
+    n_new: '{count} uus'
     nav: Koomiks
     nav_singular: Koomiks
     new: UUS
+    newest_first: 'Uuemad eespool'
+    oldest_first: 'Vanemad eespool'
     paid: Makstud
+    place: '{chapter} · lehekülg {page} / {pages}'
+    place_short: '{chapter} · {page}/{pages}'
+    rating:
+      all: 'Kõik vanused'
+      teen: Teismeline
     read: Loe
+    read_this: 'Loe {chapter}'
+    reader:
+      background: Taust
+      bg_black: Must
+      bg_theme: Teema
+      download: 'Laadi alla .cbz'
+      edit: 'Muuda peatükki'
+      external_title: 'Majutatud mujal'
+      fit: Mahuta
+      fit_height: Kõrgus
+      fit_original: Algne
+      fit_width: Laius
+      fullscreen: Täisekraan
+      jump: 'Mine peatükki'
+      mode: 'Ligemise režiim'
+      next: 'Järgmine: {chapter}'
+      next_chapter: 'Järgmine peatükk'
+      open_discussion: 'Ava vestlus'
+      page_alt: 'Lehekülg {page}'
+      prev_chapter: 'Eelmine peatükk'
+      settings: 'Lugeja seaded'
+      transcript: Käsikiri
+    refusal:
+      age:
+        title: Täiskasvanutele
+      hidden:
+        body: 'See pole saadaval.'
+        title: 'Pole saadaval'
+      removed:
+        body: 'See peatükk pole enam saadaval.'
+        title: 'Maha võetud'
+      signin:
+        title: 'Lugemiseks logi sisse'
+      unreleased:
+        title: 'Pole veel välja antud'
+    series:
+      feature: 'Tõsta esile'
+      hide: Peida
+      no_chapters: 'Peatükke pole veel.'
+      remove: Eemalda
+      restore: Taasta
+      unfeature: 'Ära tõsta esile'
+      unhide: Näita
+    shelf:
+      label: Riiul
+      none: 'Pole riiulil'
+    short:
+      chapter: 'Ptk. {number}'
+      issue: '#{number}'
+    sort:
+      followers: 'Enim jälgitud'
+      latest: 'Viimane uuendus'
+      latest_heading: 'Viimased uuendused'
+      rating: 'Kõrgeimalt hinnatud'
     sort_label: Sorteeri
+    start_reading: 'Alusta lugemist'
+    state:
+      draft: Mustand
+      pending: 'Ootab heakskiitu'
+      published: Avaldatud
+      removed: Eemaldatud
     status:
       cancelled: Tühistatud
       completed: Lõpetatud
     status_label: Staatus
     unread: Lugemata
+    upload:
+      access: Ligipääs
+      access_free: Tasuta
+      access_paid: 'Tasuline (Kiosk)'
+      add_chapter: 'Lisa peatükk'
+      back_to_draft: 'Tagasi mustanditesse'
+      chapter_title: 'Pealkiri (valikuline)'
+      choose: 'Vali faile'
+      continue: Jätka
+      delete: 'Kustuta mustand'
+      delete_confirm: 'Kas kustutada see mustand ja selle leheküljed?'
+      done_scheduled: Ajastatud.
+      external_url: 'Kuhu see on majutatud'
+      hosted_elsewhere: 'Majutatud mujal…'
+      later: Ajasta
+      move_earlier: 'Liiguta varasemaks'
+      move_later: 'Liiguta hilisemaks'
+      new: 'Uus peatükk'
+      note: 'Autori märkus'
+      now: 'Avalda kohe'
+      number: 'Peatüki number'
+      open_reader: 'Ava lugeja'
+      processing_one: Töötlemine…
+      publish: Avalda
+      rating: Hinnang
+      remove: 'Eemalda lehekülg'
+      schedule: Ajasta
+      sort_name: 'Sorteeri failinime järgi'
+      step_details: Üksikasjad
+      step_pages: Leheküljed
+      step_publish: Avalda
+      switch_upload: 'Laadi hoopis lehed üles'
+      title: 'Laadi üles peatükk'
+      volume: Köide
+      wait: 'Ootab üleslaadimist…'
+    volume: 'Köide {number}'

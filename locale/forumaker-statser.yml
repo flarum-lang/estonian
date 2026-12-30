@@ -3,8 +3,24 @@
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
 forumaker-statser:
+  admin:
+    settings:
+      section_activity: Aktiivsus
   forum:
+    routes:
+      index: 'kõik vestlused'
+      settings: seaded
+      shopping: Ostmine
+      tag: 'silt «{name}»'
+      tags: avaleht
+      user: '{name} profiil'
     widget:
+      daily_label: 'Viimased 24 tundi'
+      empty_online: 'Kedagi pole praegu veebis'
+      guests_label: Külalist
       latest_registration: 'uusim kasutaja'
+      online_guests_count: '{count, plural, one {# külaline} other {# külaline}}'
       online_users: Veebis
       online_users_count: '{count, plural, one {# kasutaja} other {# kasutajat}}'
+      total_users: '{count, plural, one {kasutaja} other {kasutajat}}'
+      viewing_unknown: 'Foorumi sirvimine'

@@ -6,6 +6,29 @@ ernestdefoe-steward:
   admin:
     settings:
       opensearch_index_label: 'Indeksi nimi'
+      opensearch_pass_label: Parool
       opensearch_url_label: 'Klasteri aadress'
+      opensearch_user_label: Kasutajanimi
       relay_url_label: 'Teenuse URL'
       site_key_label: 'Saidi võti'
+    usage:
+      answers: 'Vastatud küsimusi'
+      unmetered: 'Limiiti pole'
+  api:
+    ask_first: 'Küsi kõigepealt küsimus.'
+  forum:
+    ask:
+      ask: Küsi
+      nav: Küsi
+      placeholder: 'Mida sa proovid teha?'
+      title: 'Küsi foorumis'
+    queue:
+      empty_resolved: 'Midagi pole veel lahendatud.'
+      load_more: 'Näita rohkem'
+      nav: 'Modereerimise järjekord'
+      open_post: 'Ava postitus'
+      resolve_ignored: 'Pole probleem'
+      someone: Keegi
+      tab_resolved: Valmis
+      title: 'Modereerimise järjekord'
+      was_removed: Eemaldatud
