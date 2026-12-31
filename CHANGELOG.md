@@ -14,6 +14,8 @@ CHANGELOG
 
 * [`fof/github-autolink`](https://github.com/FriendsOfFlarum/github-autolink) (76% complete)
 * [`huseyinfiliz/flagify`](https://github.com/huseyinfiliz/flagify) (17% complete)
+* [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
+* [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
 
 
 **Updated translations for extensions**:
