@@ -12,6 +12,11 @@ CHANGELOG
 
 **Added support for new extensions**:
 
+* [`datlechin/flarum-anonymous`](https://github.com/datlechin/flarum-anonymous) (40% complete)
+* [`datlechin/flarum-bulk-actions`](https://github.com/datlechin/flarum-bulk-actions) (79% complete)
+* [`datlechin/flarum-katex`](https://github.com/datlechin/flarum-katex) (100% complete)
+* [`datlechin/flarum-mail-health`](https://github.com/datlechin/flarum-mail-health) (32% complete)
+* [`flectar/flarum-fancybox`](https://github.com/flectar/flarum-ext-fancybox) (100% complete)
 * [`fof/github-autolink`](https://github.com/FriendsOfFlarum/github-autolink) (76% complete)
 * [`huseyinfiliz/flagify`](https://github.com/huseyinfiliz/flagify) (17% complete)
 * [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
